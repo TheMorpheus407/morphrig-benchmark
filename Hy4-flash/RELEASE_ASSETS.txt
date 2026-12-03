@@ -1,0 +1,13 @@
+Parts of this run that are not stored in git (the packaged build) are attached to the release
+https://github.com/TheMorpheus407/morphrig-benchmark/releases/tag/hy4-flash
+
+name      MorphRig-build.tar.zst
+contents  MorphRig/build/ (packaged Linux build)
+size      412630876 bytes
+sha256    7e9abf0cf1009aa3125ba92380331c5cfe8dd02bcd0e0b016c1e3ba11e221c75
+download  https://github.com/TheMorpheus407/morphrig-benchmark/releases/download/hy4-flash/MorphRig-build.tar.zst
+
+Unpack an archive inside this folder:  zstd -d < NAME | tar -x
+Unreal runtime folders (Saved/, Intermediate/, DerivedDataCache/) and Unreal Binaries/
+outside the packaged build are not included.
+Blender backup files (.blend1) are not included.

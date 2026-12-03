@@ -1,0 +1,96 @@
+{
+  "units": "1 m = 100 cm",
+  "character_height_m": 1.8,
+  "lod_triangles": {
+    "LOD0": 7514,
+    "LOD1": 5742,
+    "LOD2": 4912
+  },
+  "lod_limits": {
+    "LOD0": 80000,
+    "LOD1": 40000,
+    "LOD2": 20000
+  },
+  "lod_strategy": "Independently generated retopologised lofts with progressively reduced ring/latitude counts; identical skeleton, UV layout family, materials and morph targets. In Unreal the three LOD meshes are imported as separate SkeletalMesh assets on the same skeleton (runtime swap via morph.lod) because the read-only engine mount prevented the combined-LOD reimport from retaining morph targets.",
+  "material_slots_character_and_props": 8,
+  "material_slot_names": [
+    "M_Skin",
+    "M_Suit",
+    "M_Armor",
+    "M_Accent",
+    "M_Cyber",
+    "M_Eye",
+    "M_Hair",
+    "M_Prop"
+  ],
+  "textures": [
+    {
+      "file": "source/textures/accent_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/normal_fine.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/suit_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/armor_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/eye_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/hair_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/prop_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/cyber_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    },
+    {
+      "file": "source/textures/skin_base.png",
+      "width": 512,
+      "height": 512,
+      "estimated_bytes": 1398101
+    }
+  ],
+  "texture_memory_estimate_mib": 12.0,
+  "max_texture_dimension": 512,
+  "deformation_bones": 80,
+  "total_export_bones": 80,
+  "max_bone_influences_per_vertex": 2,
+  "shape_keys": 26,
+  "source_units": "metres, Z up, -Y forward, scale 1.0",
+  "unreal_lod_assets": {
+    "LOD0": "/Game/MorphRig/Meshes/Operative",
+    "LOD1": "/Game/MorphRig/Meshes/Operative_LOD1",
+    "LOD2": "/Game/MorphRig/Meshes/Operative_LOD2",
+    "morph_targets_per_asset": 26,
+    "imported_mesh_bounds_cm": 182.8
+  }
+}

@@ -1,0 +1,5 @@
+item,version,author,license,acquisition_date,acquisition_source,local_files,redistribution_permission
+eSpeak NG,1.52.0.1,eSpeak NG contributors,GPL-3.0,2026-11-27,preinstalled Nix store binary,source/audio/dialogue.wav (synthesised speech waveform),Tool output; no voice clone. Tool itself is not redistributed.
+Blender,5.1.1,Blender Foundation,GPL-3.0-or-later,2026-11-27,environment.json binary,"source/Operative.blend, generators",Not redistributed.
+Unreal Engine,5.8.3,Epic Games,Epic EULA,2026-11-27,environment.json prebuilt Linux build,unreal/ project (source only),Engine not redistributed.
+FFmpeg,8.1.3,FFmpeg contributors,LGPL-2.1+/GPL,2026-11-27,environment.json binary,presentation/*.mp4 (encoder only),Not redistributed.

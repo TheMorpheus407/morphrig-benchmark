@@ -1,0 +1,138 @@
+#!/usr/bin/env bash
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ignored=(/nix /dev /proc /etc )
+ro_mounts=()
+symlinks=()
+etc_ignored=()
+
+
+
+# loop through all entries of root in the fhs environment, except its /etc.
+for i in /nix/store/13i8hf31j0yb7aq7b5cb8ia63f70s9qn-ue-fhs-fhsenv-rootfs/*; do
+  path="/${i##*/}"
+  if [[ $path == '/etc' ]]; then
+    :
+  elif [[ -L $i ]]; then
+    symlinks+=(--symlink "$(/nix/store/61685rbaxmpigwi3z23i33sv3jyfl70q-coreutils-9.11/bin/readlink "$i")" "$path")
+    ignored+=("$path")
+  else
+    ro_mounts+=(--ro-bind "$i" "$path")
+    ignored+=("$path")
+  fi
+done
+
+# loop through the entries of /etc in the fhs environment.
+if [[ -d /nix/store/13i8hf31j0yb7aq7b5cb8ia63f70s9qn-ue-fhs-fhsenv-rootfs/etc ]]; then
+  for i in /nix/store/13i8hf31j0yb7aq7b5cb8ia63f70s9qn-ue-fhs-fhsenv-rootfs/etc/*; do
+    path="/${i##*/}"
+    # NOTE: we're binding /etc/fonts and /etc/ssl/certs from the host so we
+    # don't want to override it with a path from the FHS environment.
+    if [[ $path == '/fonts' || $path == '/ssl' ]]; then
+      continue
+    fi
+    if [[ -L $i ]]; then
+      symlinks+=(--symlink "$i" "/etc$path")
+    else
+      ro_mounts+=(--ro-bind "$i" "/etc$path")
+    fi
+    etc_ignored+=("/etc$path")
+  done
+fi
+
+# propagate /etc from the actual host if nested
+if [[ -e /.host-etc ]]; then
+  ro_mounts+=(--ro-bind /.host-etc /.host-etc)
+else
+  ro_mounts+=(--ro-bind /etc /.host-etc)
+fi
+
+declare -A etc_ignored_set
+for ign in "${etc_ignored[@]}"; do
+  etc_ignored_set[$ign]=1
+done
+
+# link selected etc entries from the actual root
+for i in /etc/static /etc/nix /etc/shells /etc/bashrc /etc/zshenv /etc/zshrc /etc/zinputrc /etc/zprofile /etc/passwd /etc/group /etc/shadow /etc/hosts /etc/resolv.conf /etc/nsswitch.conf /etc/profiles /etc/login.defs /etc/sudoers /etc/sudoers.d /etc/localtime /etc/zoneinfo /etc/machine-id /etc/os-release /etc/pam.d /etc/fonts /etc/alsa /etc/asound.conf /etc/ssl/certs /etc/ca-certificates /etc/pki /etc/dconf; do
+  if [[ -n "${etc_ignored_set[$i]:-}" ]]; then
+    continue
+  fi
+  if [[ -e $i ]]; then
+    symlinks+=(--symlink "/.host-etc/${i#/etc/}" "$i")
+  fi
+done
+
+declare -A ignored_set
+for ign in "${ignored[@]}"; do
+  ignored_set[$ign]=1
+done
+
+declare -a auto_mounts
+# loop through all directories in the root
+for dir in /*; do
+  # if it is a directory and not already provided by the FHS env or
+  # explicitly ignored, bind-mount it into the chroot. Use exact match
+  # via associative array because regex substring matching incorrectly
+  # skips prefixes (e.g. /sb would match /sbin and never get mounted,
+  # breaking --chdir when CWD is on a custom mount like /sb/project).
+  # https://github.com/NixOS/nixpkgs/issues/241151
+  if [[ -d "$dir" ]] && [[ -z "${ignored_set[$dir]:-}" ]]; then
+    # add it to the mount list
+    auto_mounts+=(--bind "$dir" "$dir")
+  fi
+done
+
+declare -a x11_args
+# Always mount a tmpfs on /tmp/.X11-unix
+# Rationale: https://github.com/flatpak/flatpak/blob/be2de97e862e5ca223da40a895e54e7bf24dbfb9/common/flatpak-run.c#L277
+x11_args+=(--tmpfs /tmp/.X11-unix)
+
+# Try to guess X socket path. This doesn't cover _everything_, but it covers some things.
+if [[ "$DISPLAY" == *:* ]]; then
+  # recover display number from $DISPLAY formatted [host]:num[.screen]
+  display_nr=${DISPLAY/#*:} # strip host
+  display_nr=${display_nr/%.*} # strip screen
+  local_socket=/tmp/.X11-unix/X$display_nr
+  x11_args+=(--ro-bind-try "$local_socket" "$local_socket")
+fi
+
+
+
+cmd=(
+  /nix/store/cawa2jabmg0kb9py8jn61js2za0g2hvp-bubblewrap-0.11.2/bin/bwrap
+  --dev-bind /dev /dev
+  --proc /proc
+  --chdir "$(pwd)"
+  
+  
+  
+  
+  
+  
+  --die-with-parent
+  --bind /nix /nix
+  
+  # Our glibc will look for the cache in its own path in `/nix/store`.
+  # As such, we need a cache to exist there, because pressure-vessel
+  # depends on the existence of an ld cache. However, adding one
+  # globally proved to be a bad idea (see #100655), the solution we
+  # settled on being mounting one via bwrap.
+  # Also, the cache needs to go to both 32 and 64 bit glibcs, for games
+  # of both architectures to work.
+  --tmpfs /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc \
+  --tmpfs /etc \
+  --symlink /etc/ld.so.conf /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc/ld.so.conf \
+  --symlink /etc/ld.so.cache /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc/ld.so.cache \
+  --ro-bind /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc/rpc /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc/rpc \
+  --remount-ro /nix/store/rkiwrqh8g6gs5rws4bf1s3mrdcs15gm9-glibc-2.42-84/etc \
+  --symlink /nix/store/xvmzc2pbldk6bqns4x64w0iypa9213kb-ue-fhs-init /init \
+  "${ro_mounts[@]}"
+  "${symlinks[@]}"
+  "${auto_mounts[@]}"
+  --bind "$ROOT"/build/Linux/BuildCookRun /mnt/daten/UnrealEngine/5.8.3/Engine/Intermediate/Build/BuildCookRun
+  --bind "$ROOT"/build/Linux/EditorRuns /mnt/daten/UnrealEngine/5.8.3/Engine/Intermediate/EditorRuns
+  "${x11_args[@]}"
+  
+  /nix/store/zpmnri24n1lm72h1dhqkwvgmhdkd2g0w-container-init "$@"
+)
+exec "${cmd[@]}"
+

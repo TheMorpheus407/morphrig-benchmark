@@ -1,0 +1,3690 @@
+{
+  "schema": "morphrig.animation_manifest.v1",
+  "fps": 30,
+  "units": "metres_blender / centimetres_unreal",
+  "count": 96,
+  "animations": {
+    "idle_relaxed": {
+      "index": 1,
+      "csv_id": "idle_relaxed",
+      "required_behavior": "Relaxed breathing and attentive weight shifts.",
+      "form": "loop",
+      "source_action": "idle_relaxed",
+      "source_face_action": "idle_relaxed_Face",
+      "exported_file": "export/animations/idle_relaxed.fbx",
+      "exported_take": "Operative_Rig|idle_relaxed",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|idle_relaxed",
+      "unreal_asset": "/Game/MorphRig/Animations/idle_relaxed",
+      "frame_start": 1,
+      "frame_end": 120,
+      "sample_rate_fps": 30,
+      "duration_s": 4.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_relaxed"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "idle_combat": {
+      "index": 2,
+      "csv_id": "idle_combat",
+      "required_behavior": "Ready stance with free hands and readable silhouette.",
+      "form": "loop",
+      "source_action": "idle_combat",
+      "source_face_action": "idle_combat_Face",
+      "exported_file": "export/animations/idle_combat.fbx",
+      "exported_take": "Operative_Rig|idle_combat",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|idle_combat",
+      "unreal_asset": "/Game/MorphRig/Animations/idle_combat",
+      "frame_start": 1,
+      "frame_end": 105,
+      "sample_rate_fps": 30,
+      "duration_s": 3.5,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "idle_wounded": {
+      "index": 3,
+      "csv_id": "idle_wounded",
+      "required_behavior": "Injured but alert; no new skeleton or detached limbs.",
+      "form": "loop",
+      "source_action": "idle_wounded",
+      "source_face_action": "idle_wounded_Face",
+      "exported_file": "export/animations/idle_wounded.fbx",
+      "exported_take": "Operative_Rig|idle_wounded",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|idle_wounded",
+      "unreal_asset": "/Game/MorphRig/Animations/idle_wounded",
+      "frame_start": 1,
+      "frame_end": 120,
+      "sample_rate_fps": 30,
+      "duration_s": 4.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_wounded"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_f": {
+      "index": 4,
+      "csv_id": "walk_f",
+      "required_behavior": "Walk forward; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_f",
+      "source_face_action": "walk_f_Face",
+      "exported_file": "export/animations/walk_f.fbx",
+      "exported_take": "Operative_Rig|walk_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_f",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_f",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_f"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_fl": {
+      "index": 5,
+      "csv_id": "walk_fl",
+      "required_behavior": "Walk forward-left; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_fl",
+      "source_face_action": "walk_fl_Face",
+      "exported_file": "export/animations/walk_fl.fbx",
+      "exported_take": "Operative_Rig|walk_fl",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_fl",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_fl",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_fl"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_l": {
+      "index": 6,
+      "csv_id": "walk_l",
+      "required_behavior": "Walk left strafe; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_l",
+      "source_face_action": "walk_l_Face",
+      "exported_file": "export/animations/walk_l.fbx",
+      "exported_take": "Operative_Rig|walk_l",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_l",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_l",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_l"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_bl": {
+      "index": 7,
+      "csv_id": "walk_bl",
+      "required_behavior": "Walk back-left; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_bl",
+      "source_face_action": "walk_bl_Face",
+      "exported_file": "export/animations/walk_bl.fbx",
+      "exported_take": "Operative_Rig|walk_bl",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_bl",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_bl",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_bl"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_b": {
+      "index": 8,
+      "csv_id": "walk_b",
+      "required_behavior": "Walk backward; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_b",
+      "source_face_action": "walk_b_Face",
+      "exported_file": "export/animations/walk_b.fbx",
+      "exported_take": "Operative_Rig|walk_b",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_b",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_b",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_b"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_br": {
+      "index": 9,
+      "csv_id": "walk_br",
+      "required_behavior": "Walk back-right; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_br",
+      "source_face_action": "walk_br_Face",
+      "exported_file": "export/animations/walk_br.fbx",
+      "exported_take": "Operative_Rig|walk_br",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_br",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_br",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_br"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_r": {
+      "index": 10,
+      "csv_id": "walk_r",
+      "required_behavior": "Walk right strafe; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_r",
+      "source_face_action": "walk_r_Face",
+      "exported_file": "export/animations/walk_r.fbx",
+      "exported_take": "Operative_Rig|walk_r",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_r",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_r",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_r"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "walk_fr": {
+      "index": 11,
+      "csv_id": "walk_fr",
+      "required_behavior": "Walk forward-right; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "walk_fr",
+      "source_face_action": "walk_fr_Face",
+      "exported_file": "export/animations/walk_fr.fbx",
+      "exported_take": "Operative_Rig|walk_fr",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|walk_fr",
+      "unreal_asset": "/Game/MorphRig/Animations/walk_fr",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 150.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.5,
+          "frame": 16
+        },
+        {
+          "name": "foot_L",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "walk_fr"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_f": {
+      "index": 12,
+      "csv_id": "run_f",
+      "required_behavior": "Run forward; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_f",
+      "source_face_action": "run_f_Face",
+      "exported_file": "export/animations/run_f.fbx",
+      "exported_take": "Operative_Rig|run_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_f",
+      "unreal_asset": "/Game/MorphRig/Animations/run_f",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_f"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_fl": {
+      "index": 13,
+      "csv_id": "run_fl",
+      "required_behavior": "Run forward-left; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_fl",
+      "source_face_action": "run_fl_Face",
+      "exported_file": "export/animations/run_fl.fbx",
+      "exported_take": "Operative_Rig|run_fl",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_fl",
+      "unreal_asset": "/Game/MorphRig/Animations/run_fl",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_fl"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_l": {
+      "index": 14,
+      "csv_id": "run_l",
+      "required_behavior": "Run left strafe; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_l",
+      "source_face_action": "run_l_Face",
+      "exported_file": "export/animations/run_l.fbx",
+      "exported_take": "Operative_Rig|run_l",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_l",
+      "unreal_asset": "/Game/MorphRig/Animations/run_l",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_l"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_bl": {
+      "index": 15,
+      "csv_id": "run_bl",
+      "required_behavior": "Run back-left; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_bl",
+      "source_face_action": "run_bl_Face",
+      "exported_file": "export/animations/run_bl.fbx",
+      "exported_take": "Operative_Rig|run_bl",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_bl",
+      "unreal_asset": "/Game/MorphRig/Animations/run_bl",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_bl"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_b": {
+      "index": 16,
+      "csv_id": "run_b",
+      "required_behavior": "Run backward; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_b",
+      "source_face_action": "run_b_Face",
+      "exported_file": "export/animations/run_b.fbx",
+      "exported_take": "Operative_Rig|run_b",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_b",
+      "unreal_asset": "/Game/MorphRig/Animations/run_b",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_b"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_br": {
+      "index": 17,
+      "csv_id": "run_br",
+      "required_behavior": "Run back-right; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_br",
+      "source_face_action": "run_br_Face",
+      "exported_file": "export/animations/run_br.fbx",
+      "exported_take": "Operative_Rig|run_br",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_br",
+      "unreal_asset": "/Game/MorphRig/Animations/run_br",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_br"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_r": {
+      "index": 18,
+      "csv_id": "run_r",
+      "required_behavior": "Run right strafe; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_r",
+      "source_face_action": "run_r_Face",
+      "exported_file": "export/animations/run_r.fbx",
+      "exported_take": "Operative_Rig|run_r",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_r",
+      "unreal_asset": "/Game/MorphRig/Animations/run_r",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_r"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "run_fr": {
+      "index": 19,
+      "csv_id": "run_fr",
+      "required_behavior": "Run forward-right; retain facing, synchronized contacts, genuine directional gait.",
+      "form": "loop",
+      "source_action": "run_fr",
+      "source_face_action": "run_fr_Face",
+      "exported_file": "export/animations/run_fr.fbx",
+      "exported_take": "Operative_Rig|run_fr",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|run_fr",
+      "unreal_asset": "/Game/MorphRig/Animations/run_fr",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.72,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 400.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.36,
+          "frame": 12
+        },
+        {
+          "name": "foot_L",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "run_fr"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "sprint_f": {
+      "index": 20,
+      "csv_id": "sprint_f",
+      "required_behavior": "Distinct full-effort forward sprint; not only a faster walk.",
+      "form": "loop",
+      "source_action": "sprint_f",
+      "source_face_action": "sprint_f_Face",
+      "exported_file": "export/animations/sprint_f.fbx",
+      "exported_take": "Operative_Rig|sprint_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|sprint_f",
+      "unreal_asset": "/Game/MorphRig/Animations/sprint_f",
+      "frame_start": 1,
+      "frame_end": 17,
+      "sample_rate_fps": 30,
+      "duration_s": 0.56,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 650.0,
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "foot_R",
+          "time_s": 0.28,
+          "frame": 9
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "sprint_f"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "start_f": {
+      "index": 21,
+      "csv_id": "start_f",
+      "required_behavior": "Accelerate from stand to forward travel.",
+      "form": "one_shot",
+      "source_action": "start_f",
+      "source_face_action": "start_f_Face",
+      "exported_file": "export/animations/start_f.fbx",
+      "exported_take": "Operative_Rig|start_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|start_f",
+      "unreal_asset": "/Game/MorphRig/Animations/start_f",
+      "frame_start": 1,
+      "frame_end": 15,
+      "sample_rate_fps": 30,
+      "duration_s": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "contact",
+          "time_s": 0.1,
+          "frame": 4
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "stop_f": {
+      "index": 22,
+      "csv_id": "stop_f",
+      "required_behavior": "Brake into a planted stance.",
+      "form": "one_shot",
+      "source_action": "stop_f",
+      "source_face_action": "stop_f_Face",
+      "exported_file": "export/animations/stop_f.fbx",
+      "exported_take": "Operative_Rig|stop_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|stop_f",
+      "unreal_asset": "/Game/MorphRig/Animations/stop_f",
+      "frame_start": 1,
+      "frame_end": 16,
+      "sample_rate_fps": 30,
+      "duration_s": 0.55,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "plant",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "turn_l90": {
+      "index": 23,
+      "csv_id": "turn_l90",
+      "required_behavior": "Turn left 90 degrees with foot placement.",
+      "form": "one_shot",
+      "source_action": "turn_l90",
+      "source_face_action": "turn_l90_Face",
+      "exported_file": "export/animations/turn_l90.fbx",
+      "exported_take": "Operative_Rig|turn_l90",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|turn_l90",
+      "unreal_asset": "/Game/MorphRig/Animations/turn_l90",
+      "frame_start": 1,
+      "frame_end": 18,
+      "sample_rate_fps": 30,
+      "duration_s": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "step",
+          "time_s": 0.24,
+          "frame": 8
+        },
+        {
+          "name": "settle",
+          "time_s": 0.55,
+          "frame": 17
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "turn_r90": {
+      "index": 24,
+      "csv_id": "turn_r90",
+      "required_behavior": "Turn right 90 degrees with foot placement.",
+      "form": "one_shot",
+      "source_action": "turn_r90",
+      "source_face_action": "turn_r90_Face",
+      "exported_file": "export/animations/turn_r90.fbx",
+      "exported_take": "Operative_Rig|turn_r90",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|turn_r90",
+      "unreal_asset": "/Game/MorphRig/Animations/turn_r90",
+      "frame_start": 1,
+      "frame_end": 18,
+      "sample_rate_fps": 30,
+      "duration_s": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "step",
+          "time_s": 0.24,
+          "frame": 8
+        },
+        {
+          "name": "settle",
+          "time_s": 0.55,
+          "frame": 17
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "pivot_l180": {
+      "index": 25,
+      "csv_id": "pivot_l180",
+      "required_behavior": "Left 180-degree moving direction change.",
+      "form": "one_shot",
+      "source_action": "pivot_l180",
+      "source_face_action": "pivot_l180_Face",
+      "exported_file": "export/animations/pivot_l180.fbx",
+      "exported_take": "Operative_Rig|pivot_l180",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|pivot_l180",
+      "unreal_asset": "/Game/MorphRig/Animations/pivot_l180",
+      "frame_start": 1,
+      "frame_end": 18,
+      "sample_rate_fps": 30,
+      "duration_s": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "step",
+          "time_s": 0.24,
+          "frame": 8
+        },
+        {
+          "name": "settle",
+          "time_s": 0.55,
+          "frame": 17
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "pivot_r180": {
+      "index": 26,
+      "csv_id": "pivot_r180",
+      "required_behavior": "Right 180-degree moving direction change.",
+      "form": "one_shot",
+      "source_action": "pivot_r180",
+      "source_face_action": "pivot_r180_Face",
+      "exported_file": "export/animations/pivot_r180.fbx",
+      "exported_take": "Operative_Rig|pivot_r180",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|pivot_r180",
+      "unreal_asset": "/Game/MorphRig/Animations/pivot_r180",
+      "frame_start": 1,
+      "frame_end": 18,
+      "sample_rate_fps": 30,
+      "duration_s": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "step",
+          "time_s": 0.24,
+          "frame": 8
+        },
+        {
+          "name": "settle",
+          "time_s": 0.55,
+          "frame": 17
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "jump_start": {
+      "index": 27,
+      "csv_id": "jump_start",
+      "required_behavior": "Visible anticipation and takeoff.",
+      "form": "one_shot",
+      "source_action": "jump_start",
+      "source_face_action": "jump_start_Face",
+      "exported_file": "export/animations/jump_start.fbx",
+      "exported_take": "Operative_Rig|jump_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|jump_start",
+      "unreal_asset": "/Game/MorphRig/Animations/jump_start",
+      "frame_start": 1,
+      "frame_end": 11,
+      "sample_rate_fps": 30,
+      "duration_s": 0.38,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "takeoff",
+          "time_s": 0.34,
+          "frame": 11
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "jump_air": {
+      "index": 28,
+      "csv_id": "jump_air",
+      "required_behavior": "Controllable airborne posture.",
+      "form": "loop",
+      "source_action": "jump_air",
+      "source_face_action": "jump_air_Face",
+      "exported_file": "export/animations/jump_air.fbx",
+      "exported_take": "Operative_Rig|jump_air",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|jump_air",
+      "unreal_asset": "/Game/MorphRig/Animations/jump_air",
+      "frame_start": 1,
+      "frame_end": 18,
+      "sample_rate_fps": 30,
+      "duration_s": 0.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "jump_air"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "jump_land": {
+      "index": 29,
+      "csv_id": "jump_land",
+      "required_behavior": "Soft landing with compression and recovery.",
+      "form": "one_shot",
+      "source_action": "jump_land",
+      "source_face_action": "jump_land_Face",
+      "exported_file": "export/animations/jump_land.fbx",
+      "exported_take": "Operative_Rig|jump_land",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|jump_land",
+      "unreal_asset": "/Game/MorphRig/Animations/jump_land",
+      "frame_start": 1,
+      "frame_end": 15,
+      "sample_rate_fps": 30,
+      "duration_s": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "land",
+          "time_s": 0.14,
+          "frame": 5
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "fall": {
+      "index": 30,
+      "csv_id": "fall",
+      "required_behavior": "Long-fall posture, distinct from the jump apex.",
+      "form": "loop",
+      "source_action": "fall",
+      "source_face_action": "fall_Face",
+      "exported_file": "export/animations/fall.fbx",
+      "exported_take": "Operative_Rig|fall",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|fall",
+      "unreal_asset": "/Game/MorphRig/Animations/fall",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "fall"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "land_heavy": {
+      "index": 31,
+      "csv_id": "land_heavy",
+      "required_behavior": "Hard landing with clear weight and recovery.",
+      "form": "one_shot",
+      "source_action": "land_heavy",
+      "source_face_action": "land_heavy_Face",
+      "exported_file": "export/animations/land_heavy.fbx",
+      "exported_take": "Operative_Rig|land_heavy",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|land_heavy",
+      "unreal_asset": "/Game/MorphRig/Animations/land_heavy",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.12,
+          "frame": 5
+        },
+        {
+          "name": "recover",
+          "time_s": 0.55,
+          "frame": 17
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dash_f": {
+      "index": 32,
+      "csv_id": "dash_f",
+      "required_behavior": "Ground dash forward, 2 m nominal horizontal displacement; controller/capsule tracks motion.",
+      "form": "one_shot",
+      "source_action": "dash_f",
+      "source_face_action": "dash_f_Face",
+      "exported_file": "export/animations/dash_f.fbx",
+      "exported_take": "Operative_Rig|dash_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dash_f",
+      "unreal_asset": "/Game/MorphRig/Animations/dash_f",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "root_motion_2m_capsule_driven",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 476.1904761904762,
+      "event_markers": [
+        {
+          "name": "dash_start",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "dash_end",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dash_b": {
+      "index": 33,
+      "csv_id": "dash_b",
+      "required_behavior": "Ground dash backward, 2 m nominal horizontal displacement; controller/capsule tracks motion.",
+      "form": "one_shot",
+      "source_action": "dash_b",
+      "source_face_action": "dash_b_Face",
+      "exported_file": "export/animations/dash_b.fbx",
+      "exported_take": "Operative_Rig|dash_b",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dash_b",
+      "unreal_asset": "/Game/MorphRig/Animations/dash_b",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "root_motion_2m_capsule_driven",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 476.1904761904762,
+      "event_markers": [
+        {
+          "name": "dash_start",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "dash_end",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dash_l": {
+      "index": 34,
+      "csv_id": "dash_l",
+      "required_behavior": "Ground dash left, 2 m nominal horizontal displacement; controller/capsule tracks motion.",
+      "form": "one_shot",
+      "source_action": "dash_l",
+      "source_face_action": "dash_l_Face",
+      "exported_file": "export/animations/dash_l.fbx",
+      "exported_take": "Operative_Rig|dash_l",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dash_l",
+      "unreal_asset": "/Game/MorphRig/Animations/dash_l",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "root_motion_2m_capsule_driven",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 476.1904761904762,
+      "event_markers": [
+        {
+          "name": "dash_start",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "dash_end",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dash_r": {
+      "index": 35,
+      "csv_id": "dash_r",
+      "required_behavior": "Ground dash right, 2 m nominal horizontal displacement; controller/capsule tracks motion.",
+      "form": "one_shot",
+      "source_action": "dash_r",
+      "source_face_action": "dash_r_Face",
+      "exported_file": "export/animations/dash_r.fbx",
+      "exported_take": "Operative_Rig|dash_r",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dash_r",
+      "unreal_asset": "/Game/MorphRig/Animations/dash_r",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "root_motion_2m_capsule_driven",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 476.1904761904762,
+      "event_markers": [
+        {
+          "name": "dash_start",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "dash_end",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "blink_out": {
+      "index": 36,
+      "csv_id": "blink_out",
+      "required_behavior": "Anticipation and disappearance transition; actor teleport is an event, not baked travel.",
+      "form": "one_shot",
+      "source_action": "blink_out",
+      "source_face_action": "blink_out_Face",
+      "exported_file": "export/animations/blink_out.fbx",
+      "exported_take": "Operative_Rig|blink_out",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|blink_out",
+      "unreal_asset": "/Game/MorphRig/Animations/blink_out",
+      "frame_start": 1,
+      "frame_end": 10,
+      "sample_rate_fps": 30,
+      "duration_s": 0.34,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "teleport_event",
+          "time_s": 0.3,
+          "frame": 10
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "blink_in": {
+      "index": 37,
+      "csv_id": "blink_in",
+      "required_behavior": "Reappearance, plant and settle at destination.",
+      "form": "one_shot",
+      "source_action": "blink_in",
+      "source_face_action": "blink_in_Face",
+      "exported_file": "export/animations/blink_in.fbx",
+      "exported_take": "Operative_Rig|blink_in",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|blink_in",
+      "unreal_asset": "/Game/MorphRig/Animations/blink_in",
+      "frame_start": 1,
+      "frame_end": 11,
+      "sample_rate_fps": 30,
+      "duration_s": 0.36,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "land",
+          "time_s": 0.14,
+          "frame": 5
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "melee_1": {
+      "index": 38,
+      "csv_id": "melee_1",
+      "required_behavior": "Diagonal forearm-blade slash. Supply hit-window and recovery markers.",
+      "form": "one_shot",
+      "source_action": "melee_1",
+      "source_face_action": "melee_1_Face",
+      "exported_file": "export/animations/melee_1.fbx",
+      "exported_take": "Operative_Rig|melee_1",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|melee_1",
+      "unreal_asset": "/Game/MorphRig/Animations/melee_1",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit_window",
+          "time_s": 0.34,
+          "frame": 11
+        },
+        {
+          "name": "recovery",
+          "time_s": 0.62,
+          "frame": 20
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "melee_2": {
+      "index": 39,
+      "csv_id": "melee_2",
+      "required_behavior": "Reverse slash with different preparation and weight shift. Supply hit-window and recovery markers.",
+      "form": "one_shot",
+      "source_action": "melee_2",
+      "source_face_action": "melee_2_Face",
+      "exported_file": "export/animations/melee_2.fbx",
+      "exported_take": "Operative_Rig|melee_2",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|melee_2",
+      "unreal_asset": "/Game/MorphRig/Animations/melee_2",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit_window",
+          "time_s": 0.4,
+          "frame": 13
+        },
+        {
+          "name": "recovery",
+          "time_s": 0.62,
+          "frame": 20
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "melee_3": {
+      "index": 40,
+      "csv_id": "melee_3",
+      "required_behavior": "Committed finisher with distinct follow-through. Supply hit-window and recovery markers.",
+      "form": "one_shot",
+      "source_action": "melee_3",
+      "source_face_action": "melee_3_Face",
+      "exported_file": "export/animations/melee_3.fbx",
+      "exported_take": "Operative_Rig|melee_3",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|melee_3",
+      "unreal_asset": "/Game/MorphRig/Animations/melee_3",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit_window",
+          "time_s": 0.34,
+          "frame": 11
+        },
+        {
+          "name": "recovery",
+          "time_s": 0.62,
+          "frame": 20
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "ranged_fire": {
+      "index": 41,
+      "csv_id": "ranged_fire",
+      "required_behavior": "Wrist-emitter single shot, recoil and recovery; supports moving upper-body layering.",
+      "form": "one_shot",
+      "source_action": "ranged_fire",
+      "source_face_action": "ranged_fire_Face",
+      "exported_file": "export/animations/ranged_fire.fbx",
+      "exported_take": "Operative_Rig|ranged_fire",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|ranged_fire",
+      "unreal_asset": "/Game/MorphRig/Animations/ranged_fire",
+      "frame_start": 1,
+      "frame_end": 9,
+      "sample_rate_fps": 30,
+      "duration_s": 0.3,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "muzzle",
+          "time_s": 0.11,
+          "frame": 4
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "ranged_burst": {
+      "index": 42,
+      "csv_id": "ranged_burst",
+      "required_behavior": "Three-shot burst with three distinct muzzle-event markers.",
+      "form": "one_shot",
+      "source_action": "ranged_burst",
+      "source_face_action": "ranged_burst_Face",
+      "exported_file": "export/animations/ranged_burst.fbx",
+      "exported_take": "Operative_Rig|ranged_burst",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|ranged_burst",
+      "unreal_asset": "/Game/MorphRig/Animations/ranged_burst",
+      "frame_start": 1,
+      "frame_end": 19,
+      "sample_rate_fps": 30,
+      "duration_s": 0.62,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "muzzle",
+          "time_s": 0.07,
+          "frame": 3
+        },
+        {
+          "name": "muzzle",
+          "time_s": 0.27,
+          "frame": 9
+        },
+        {
+          "name": "muzzle",
+          "time_s": 0.47,
+          "frame": 15
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "reload": {
+      "index": 43,
+      "csv_id": "reload",
+      "required_behavior": "Physical emitter-cell manipulation with correct hand/object contact.",
+      "form": "one_shot",
+      "source_action": "reload",
+      "source_face_action": "reload_Face",
+      "exported_file": "export/animations/reload.fbx",
+      "exported_take": "Operative_Rig|reload",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|reload",
+      "unreal_asset": "/Game/MorphRig/Animations/reload",
+      "frame_start": 1,
+      "frame_end": 51,
+      "sample_rate_fps": 30,
+      "duration_s": 1.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cell_release",
+          "time_s": 0.48,
+          "frame": 15
+        },
+        {
+          "name": "cell_seat",
+          "time_s": 1.32,
+          "frame": 41
+        },
+        {
+          "name": "ready",
+          "time_s": 1.66,
+          "frame": 51
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "cast_directional": {
+      "index": 44,
+      "csv_id": "cast_directional",
+      "required_behavior": "Readable direction-targeted release.",
+      "form": "one_shot",
+      "source_action": "cast_directional",
+      "source_face_action": "cast_directional_Face",
+      "exported_file": "export/animations/cast_directional.fbx",
+      "exported_take": "Operative_Rig|cast_directional",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|cast_directional",
+      "unreal_asset": "/Game/MorphRig/Animations/cast_directional",
+      "frame_start": 1,
+      "frame_end": 27,
+      "sample_rate_fps": 30,
+      "duration_s": 0.9,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "cast_ground": {
+      "index": 45,
+      "csv_id": "cast_ground",
+      "required_behavior": "Ground-targeted placement/cast with look direction.",
+      "form": "one_shot",
+      "source_action": "cast_ground",
+      "source_face_action": "cast_ground_Face",
+      "exported_file": "export/animations/cast_ground.fbx",
+      "exported_take": "Operative_Rig|cast_ground",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|cast_ground",
+      "unreal_asset": "/Game/MorphRig/Animations/cast_ground",
+      "frame_start": 1,
+      "frame_end": 33,
+      "sample_rate_fps": 30,
+      "duration_s": 1.1,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "cast_self": {
+      "index": 46,
+      "csv_id": "cast_self",
+      "required_behavior": "Self-centered defensive/emission cast.",
+      "form": "one_shot",
+      "source_action": "cast_self",
+      "source_face_action": "cast_self_Face",
+      "exported_file": "export/animations/cast_self.fbx",
+      "exported_take": "Operative_Rig|cast_self",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|cast_self",
+      "unreal_asset": "/Game/MorphRig/Animations/cast_self",
+      "frame_start": 1,
+      "frame_end": 27,
+      "sample_rate_fps": 30,
+      "duration_s": 0.9,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "time_s": 0.72,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "channel_start": {
+      "index": 47,
+      "csv_id": "channel_start",
+      "required_behavior": "Enter sustainable channel pose.",
+      "form": "one_shot",
+      "source_action": "channel_start",
+      "source_face_action": "channel_start_Face",
+      "exported_file": "export/animations/channel_start.fbx",
+      "exported_take": "Operative_Rig|channel_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|channel_start",
+      "unreal_asset": "/Game/MorphRig/Animations/channel_start",
+      "frame_start": 1,
+      "frame_end": 16,
+      "sample_rate_fps": 30,
+      "duration_s": 0.55,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "channel_on",
+          "time_s": 0.3,
+          "frame": 10
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "channel_loop": {
+      "index": 48,
+      "csv_id": "channel_loop",
+      "required_behavior": "Sustained beam-like emission, with restrained motion.",
+      "form": "loop",
+      "source_action": "channel_loop",
+      "source_face_action": "channel_loop_Face",
+      "exported_file": "export/animations/channel_loop.fbx",
+      "exported_take": "Operative_Rig|channel_loop",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|channel_loop",
+      "unreal_asset": "/Game/MorphRig/Animations/channel_loop",
+      "frame_start": 1,
+      "frame_end": 36,
+      "sample_rate_fps": 30,
+      "duration_s": 1.2,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "channel_loop"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "channel_end": {
+      "index": 49,
+      "csv_id": "channel_end",
+      "required_behavior": "Deliberate successful channel release.",
+      "form": "one_shot",
+      "source_action": "channel_end",
+      "source_face_action": "channel_end_Face",
+      "exported_file": "export/animations/channel_end.fbx",
+      "exported_take": "Operative_Rig|channel_end",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|channel_end",
+      "unreal_asset": "/Game/MorphRig/Animations/channel_end",
+      "frame_start": 1,
+      "frame_end": 14,
+      "sample_rate_fps": 30,
+      "duration_s": 0.45,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "channel_off",
+          "time_s": 0.28,
+          "frame": 9
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "channel_interrupt": {
+      "index": 50,
+      "csv_id": "channel_interrupt",
+      "required_behavior": "Forced channel interruption distinct from completion.",
+      "form": "one_shot",
+      "source_action": "channel_interrupt",
+      "source_face_action": "channel_interrupt_Face",
+      "exported_file": "export/animations/channel_interrupt.fbx",
+      "exported_take": "Operative_Rig|channel_interrupt",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|channel_interrupt",
+      "unreal_asset": "/Game/MorphRig/Animations/channel_interrupt",
+      "frame_start": 1,
+      "frame_end": 11,
+      "sample_rate_fps": 30,
+      "duration_s": 0.38,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "interrupt",
+          "time_s": 0.14,
+          "frame": 5
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "charge_start": {
+      "index": 51,
+      "csv_id": "charge_start",
+      "required_behavior": "Wind up and accumulate energy.",
+      "form": "one_shot",
+      "source_action": "charge_start",
+      "source_face_action": "charge_start_Face",
+      "exported_file": "export/animations/charge_start.fbx",
+      "exported_take": "Operative_Rig|charge_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|charge_start",
+      "unreal_asset": "/Game/MorphRig/Animations/charge_start",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "charge_on",
+          "time_s": 0.75,
+          "frame": 23
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "charge_hold": {
+      "index": 52,
+      "csv_id": "charge_hold",
+      "required_behavior": "Hold charge without freezing the whole character.",
+      "form": "loop",
+      "source_action": "charge_hold",
+      "source_face_action": "charge_hold_Face",
+      "exported_file": "export/animations/charge_hold.fbx",
+      "exported_take": "Operative_Rig|charge_hold",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|charge_hold",
+      "unreal_asset": "/Game/MorphRig/Animations/charge_hold",
+      "frame_start": 1,
+      "frame_end": 30,
+      "sample_rate_fps": 30,
+      "duration_s": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "charge_hold"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "charge_release": {
+      "index": 53,
+      "csv_id": "charge_release",
+      "required_behavior": "Forceful release with weight transfer.",
+      "form": "one_shot",
+      "source_action": "charge_release",
+      "source_face_action": "charge_release_Face",
+      "exported_file": "export/animations/charge_release.fbx",
+      "exported_take": "Operative_Rig|charge_release",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|charge_release",
+      "unreal_asset": "/Game/MorphRig/Animations/charge_release",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "release",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "charge_cancel": {
+      "index": 54,
+      "csv_id": "charge_cancel",
+      "required_behavior": "Safely cancel the stored charge.",
+      "form": "one_shot",
+      "source_action": "charge_cancel",
+      "source_face_action": "charge_cancel_Face",
+      "exported_file": "export/animations/charge_cancel.fbx",
+      "exported_take": "Operative_Rig|charge_cancel",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|charge_cancel",
+      "unreal_asset": "/Game/MorphRig/Animations/charge_cancel",
+      "frame_start": 1,
+      "frame_end": 15,
+      "sample_rate_fps": 30,
+      "duration_s": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cancel",
+          "time_s": 0.46,
+          "frame": 15
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "deploy": {
+      "index": 55,
+      "csv_id": "deploy",
+      "required_behavior": "Place a visible small drone/beacon prop using believable contact.",
+      "form": "one_shot",
+      "source_action": "deploy",
+      "source_face_action": "deploy_Face",
+      "exported_file": "export/animations/deploy.fbx",
+      "exported_take": "Operative_Rig|deploy",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|deploy",
+      "unreal_asset": "/Game/MorphRig/Animations/deploy",
+      "frame_start": 1,
+      "frame_end": 33,
+      "sample_rate_fps": 30,
+      "duration_s": 1.1,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "beacon_release",
+          "time_s": 0.55,
+          "frame": 17
+        },
+        {
+          "name": "deploy_settle",
+          "time_s": 1.0,
+          "frame": 31
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "uplink_start": {
+      "index": 56,
+      "csv_id": "uplink_start",
+      "required_behavior": "Begin recall-like console gesture.",
+      "form": "one_shot",
+      "source_action": "uplink_start",
+      "source_face_action": "uplink_start_Face",
+      "exported_file": "export/animations/uplink_start.fbx",
+      "exported_take": "Operative_Rig|uplink_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|uplink_start",
+      "unreal_asset": "/Game/MorphRig/Animations/uplink_start",
+      "frame_start": 1,
+      "frame_end": 21,
+      "sample_rate_fps": 30,
+      "duration_s": 0.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "uplink_on",
+          "time_s": 0.65,
+          "frame": 21
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "uplink_loop": {
+      "index": 57,
+      "csv_id": "uplink_loop",
+      "required_behavior": "Maintain recall gesture; feet remain planted.",
+      "form": "loop",
+      "source_action": "uplink_loop",
+      "source_face_action": "uplink_loop_Face",
+      "exported_file": "export/animations/uplink_loop.fbx",
+      "exported_take": "Operative_Rig|uplink_loop",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|uplink_loop",
+      "unreal_asset": "/Game/MorphRig/Animations/uplink_loop",
+      "frame_start": 1,
+      "frame_end": 42,
+      "sample_rate_fps": 30,
+      "duration_s": 1.4,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "uplink_loop"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "uplink_end": {
+      "index": 58,
+      "csv_id": "uplink_end",
+      "required_behavior": "Successful completion cue; later blink is separate.",
+      "form": "one_shot",
+      "source_action": "uplink_end",
+      "source_face_action": "uplink_end_Face",
+      "exported_file": "export/animations/uplink_end.fbx",
+      "exported_take": "Operative_Rig|uplink_end",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|uplink_end",
+      "unreal_asset": "/Game/MorphRig/Animations/uplink_end",
+      "frame_start": 1,
+      "frame_end": 15,
+      "sample_rate_fps": 30,
+      "duration_s": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "uplink_success",
+          "time_s": 0.45,
+          "frame": 15
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "uplink_cancel": {
+      "index": 59,
+      "csv_id": "uplink_cancel",
+      "required_behavior": "Interrupted/canceled recall, clean return to control.",
+      "form": "one_shot",
+      "source_action": "uplink_cancel",
+      "source_face_action": "uplink_cancel_Face",
+      "exported_file": "export/animations/uplink_cancel.fbx",
+      "exported_take": "Operative_Rig|uplink_cancel",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|uplink_cancel",
+      "unreal_asset": "/Game/MorphRig/Animations/uplink_cancel",
+      "frame_start": 1,
+      "frame_end": 14,
+      "sample_rate_fps": 30,
+      "duration_s": 0.45,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cancel",
+          "time_s": 0.42,
+          "frame": 14
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "hit_f": {
+      "index": 60,
+      "csv_id": "hit_f",
+      "required_behavior": "Reaction to hit from front; layer over idle and motion without snapping planted feet.",
+      "form": "additive",
+      "source_action": "hit_f",
+      "source_face_action": "hit_f_Face",
+      "exported_file": "export/animations/hit_f.fbx",
+      "exported_take": "Operative_Rig|hit_f",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|hit_f",
+      "unreal_asset": "/Game/MorphRig/Animations/hit_f",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "additive",
+      "additive": true,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit",
+          "time_s": 0.08,
+          "frame": 3
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "hit_f"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "hit_b": {
+      "index": 61,
+      "csv_id": "hit_b",
+      "required_behavior": "Reaction to hit from back; layer over idle and motion without snapping planted feet.",
+      "form": "additive",
+      "source_action": "hit_b",
+      "source_face_action": "hit_b_Face",
+      "exported_file": "export/animations/hit_b.fbx",
+      "exported_take": "Operative_Rig|hit_b",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|hit_b",
+      "unreal_asset": "/Game/MorphRig/Animations/hit_b",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "additive",
+      "additive": true,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit",
+          "time_s": 0.08,
+          "frame": 3
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "hit_b"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "hit_l": {
+      "index": 62,
+      "csv_id": "hit_l",
+      "required_behavior": "Reaction to hit from left; layer over idle and motion without snapping planted feet.",
+      "form": "additive",
+      "source_action": "hit_l",
+      "source_face_action": "hit_l_Face",
+      "exported_file": "export/animations/hit_l.fbx",
+      "exported_take": "Operative_Rig|hit_l",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|hit_l",
+      "unreal_asset": "/Game/MorphRig/Animations/hit_l",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "additive",
+      "additive": true,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit",
+          "time_s": 0.08,
+          "frame": 3
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "hit_l"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "hit_r": {
+      "index": 63,
+      "csv_id": "hit_r",
+      "required_behavior": "Reaction to hit from right; layer over idle and motion without snapping planted feet.",
+      "form": "additive",
+      "source_action": "hit_r",
+      "source_face_action": "hit_r_Face",
+      "exported_file": "export/animations/hit_r.fbx",
+      "exported_take": "Operative_Rig|hit_r",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|hit_r",
+      "unreal_asset": "/Game/MorphRig/Animations/hit_r",
+      "frame_start": 1,
+      "frame_end": 13,
+      "sample_rate_fps": 30,
+      "duration_s": 0.42,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "additive",
+      "additive": true,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "hit",
+          "time_s": 0.08,
+          "frame": 3
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "hit_r"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "stun_start": {
+      "index": 64,
+      "csv_id": "stun_start",
+      "required_behavior": "Lose control and enter stun.",
+      "form": "one_shot",
+      "source_action": "stun_start",
+      "source_face_action": "stun_start_Face",
+      "exported_file": "export/animations/stun_start.fbx",
+      "exported_take": "Operative_Rig|stun_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|stun_start",
+      "unreal_asset": "/Game/MorphRig/Animations/stun_start",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "stun_loop": {
+      "index": 65,
+      "csv_id": "stun_loop",
+      "required_behavior": "Disoriented stable pose, alive and breathing.",
+      "form": "loop",
+      "source_action": "stun_loop",
+      "source_face_action": "stun_loop_Face",
+      "exported_file": "export/animations/stun_loop.fbx",
+      "exported_take": "Operative_Rig|stun_loop",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|stun_loop",
+      "unreal_asset": "/Game/MorphRig/Animations/stun_loop",
+      "frame_start": 1,
+      "frame_end": 48,
+      "sample_rate_fps": 30,
+      "duration_s": 1.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "stun_loop"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "stun_end": {
+      "index": 66,
+      "csv_id": "stun_end",
+      "required_behavior": "Regain control without sliding.",
+      "form": "one_shot",
+      "source_action": "stun_end",
+      "source_face_action": "stun_end_Face",
+      "exported_file": "export/animations/stun_end.fbx",
+      "exported_take": "Operative_Rig|stun_end",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|stun_end",
+      "unreal_asset": "/Game/MorphRig/Animations/stun_end",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "knockback": {
+      "index": 67,
+      "csv_id": "knockback",
+      "required_behavior": "Reaction to backward forced travel; travel is controlled by the host.",
+      "form": "one_shot",
+      "source_action": "knockback",
+      "source_face_action": "knockback_Face",
+      "exported_file": "export/animations/knockback.fbx",
+      "exported_take": "Operative_Rig|knockback",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|knockback",
+      "unreal_asset": "/Game/MorphRig/Animations/knockback",
+      "frame_start": 1,
+      "frame_end": 27,
+      "sample_rate_fps": 30,
+      "duration_s": 0.9,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.18,
+          "frame": 6
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "knockup_start": {
+      "index": 68,
+      "csv_id": "knockup_start",
+      "required_behavior": "Forced launch, distinct from voluntary jump.",
+      "form": "one_shot",
+      "source_action": "knockup_start",
+      "source_face_action": "knockup_start_Face",
+      "exported_file": "export/animations/knockup_start.fbx",
+      "exported_take": "Operative_Rig|knockup_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|knockup_start",
+      "unreal_asset": "/Game/MorphRig/Animations/knockup_start",
+      "frame_start": 1,
+      "frame_end": 15,
+      "sample_rate_fps": 30,
+      "duration_s": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "launch",
+          "time_s": 0.2,
+          "frame": 7
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "knockup_air": {
+      "index": 69,
+      "csv_id": "knockup_air",
+      "required_behavior": "Helpless airborne pose.",
+      "form": "loop",
+      "source_action": "knockup_air",
+      "source_face_action": "knockup_air_Face",
+      "exported_file": "export/animations/knockup_air.fbx",
+      "exported_take": "Operative_Rig|knockup_air",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|knockup_air",
+      "unreal_asset": "/Game/MorphRig/Animations/knockup_air",
+      "frame_start": 1,
+      "frame_end": 24,
+      "sample_rate_fps": 30,
+      "duration_s": 0.8,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "knockup_air"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "knockdown_front": {
+      "index": 70,
+      "csv_id": "knockdown_front",
+      "required_behavior": "Fall into a face-down position.",
+      "form": "one_shot",
+      "source_action": "knockdown_front",
+      "source_face_action": "knockdown_front_Face",
+      "exported_file": "export/animations/knockdown_front.fbx",
+      "exported_take": "Operative_Rig|knockdown_front",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|knockdown_front",
+      "unreal_asset": "/Game/MorphRig/Animations/knockdown_front",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.75,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.32,
+          "frame": 11
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "knockdown_back": {
+      "index": 71,
+      "csv_id": "knockdown_back",
+      "required_behavior": "Fall into a face-up position.",
+      "form": "one_shot",
+      "source_action": "knockdown_back",
+      "source_face_action": "knockdown_back_Face",
+      "exported_file": "export/animations/knockdown_back.fbx",
+      "exported_take": "Operative_Rig|knockdown_back",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|knockdown_back",
+      "unreal_asset": "/Game/MorphRig/Animations/knockdown_back",
+      "frame_start": 1,
+      "frame_end": 22,
+      "sample_rate_fps": 30,
+      "duration_s": 0.75,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.32,
+          "frame": 11
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "prone_front": {
+      "index": 72,
+      "csv_id": "prone_front",
+      "required_behavior": "Face-down floor pose with restrained life motion.",
+      "form": "loop",
+      "source_action": "prone_front",
+      "source_face_action": "prone_front_Face",
+      "exported_file": "export/animations/prone_front.fbx",
+      "exported_take": "Operative_Rig|prone_front",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|prone_front",
+      "unreal_asset": "/Game/MorphRig/Animations/prone_front",
+      "frame_start": 1,
+      "frame_end": 72,
+      "sample_rate_fps": 30,
+      "duration_s": 2.4,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "prone_front"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "prone_back": {
+      "index": 73,
+      "csv_id": "prone_back",
+      "required_behavior": "Face-up floor pose with restrained life motion.",
+      "form": "loop",
+      "source_action": "prone_back",
+      "source_face_action": "prone_back_Face",
+      "exported_file": "export/animations/prone_back.fbx",
+      "exported_take": "Operative_Rig|prone_back",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|prone_back",
+      "unreal_asset": "/Game/MorphRig/Animations/prone_back",
+      "frame_start": 1,
+      "frame_end": 72,
+      "sample_rate_fps": 30,
+      "duration_s": 2.4,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "prone_back"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "getup_front": {
+      "index": 74,
+      "csv_id": "getup_front",
+      "required_behavior": "Stand from face-down through plausible supporting contacts.",
+      "form": "one_shot",
+      "source_action": "getup_front",
+      "source_face_action": "getup_front_Face",
+      "exported_file": "export/animations/getup_front.fbx",
+      "exported_take": "Operative_Rig|getup_front",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|getup_front",
+      "unreal_asset": "/Game/MorphRig/Animations/getup_front",
+      "frame_start": 1,
+      "frame_end": 28,
+      "sample_rate_fps": 30,
+      "duration_s": 0.95,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "plant",
+          "time_s": 0.42,
+          "frame": 14
+        },
+        {
+          "name": "upright",
+          "time_s": 0.88,
+          "frame": 27
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "getup_back": {
+      "index": 75,
+      "csv_id": "getup_back",
+      "required_behavior": "Stand from face-up through plausible supporting contacts.",
+      "form": "one_shot",
+      "source_action": "getup_back",
+      "source_face_action": "getup_back_Face",
+      "exported_file": "export/animations/getup_back.fbx",
+      "exported_take": "Operative_Rig|getup_back",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|getup_back",
+      "unreal_asset": "/Game/MorphRig/Animations/getup_back",
+      "frame_start": 1,
+      "frame_end": 28,
+      "sample_rate_fps": 30,
+      "duration_s": 0.95,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "plant",
+          "time_s": 0.42,
+          "frame": 14
+        },
+        {
+          "name": "upright",
+          "time_s": 0.88,
+          "frame": 27
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "sleep_start": {
+      "index": 76,
+      "csv_id": "sleep_start",
+      "required_behavior": "Enter a stable sleep posture.",
+      "form": "one_shot",
+      "source_action": "sleep_start",
+      "source_face_action": "sleep_start_Face",
+      "exported_file": "export/animations/sleep_start.fbx",
+      "exported_take": "Operative_Rig|sleep_start",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|sleep_start",
+      "unreal_asset": "/Game/MorphRig/Animations/sleep_start",
+      "frame_start": 1,
+      "frame_end": 36,
+      "sample_rate_fps": 30,
+      "duration_s": 1.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "sleep_loop": {
+      "index": 77,
+      "csv_id": "sleep_loop",
+      "required_behavior": "Sustained sleeping posture with breathing.",
+      "form": "loop",
+      "source_action": "sleep_loop",
+      "source_face_action": "sleep_loop_Face",
+      "exported_file": "export/animations/sleep_loop.fbx",
+      "exported_take": "Operative_Rig|sleep_loop",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|sleep_loop",
+      "unreal_asset": "/Game/MorphRig/Animations/sleep_loop",
+      "frame_start": 1,
+      "frame_end": 90,
+      "sample_rate_fps": 30,
+      "duration_s": 3.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "sleep_loop"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "sleep_end": {
+      "index": 78,
+      "csv_id": "sleep_end",
+      "required_behavior": "Awaken and return to readiness.",
+      "form": "one_shot",
+      "source_action": "sleep_end",
+      "source_face_action": "sleep_end_Face",
+      "exported_file": "export/animations/sleep_end.fbx",
+      "exported_take": "Operative_Rig|sleep_end",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|sleep_end",
+      "unreal_asset": "/Game/MorphRig/Animations/sleep_end",
+      "frame_start": 1,
+      "frame_end": 36,
+      "sample_rate_fps": 30,
+      "duration_s": 1.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "death_front": {
+      "index": 79,
+      "csv_id": "death_front",
+      "required_behavior": "Front-impact death ending in a clear stable body pose.",
+      "form": "one_shot",
+      "source_action": "death_front",
+      "source_face_action": "death_front_Face",
+      "exported_file": "export/animations/death_front.fbx",
+      "exported_take": "Operative_Rig|death_front",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|death_front",
+      "unreal_asset": "/Game/MorphRig/Animations/death_front",
+      "frame_start": 1,
+      "frame_end": 66,
+      "sample_rate_fps": 30,
+      "duration_s": 2.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.2,
+          "frame": 7
+        },
+        {
+          "name": "settle",
+          "time_s": 0.95,
+          "frame": 29
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "death_back": {
+      "index": 80,
+      "csv_id": "death_back",
+      "required_behavior": "Back-impact death, not a mirrored duplicate with impossible contacts.",
+      "form": "one_shot",
+      "source_action": "death_back",
+      "source_face_action": "death_back_Face",
+      "exported_file": "export/animations/death_back.fbx",
+      "exported_take": "Operative_Rig|death_back",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|death_back",
+      "unreal_asset": "/Game/MorphRig/Animations/death_back",
+      "frame_start": 1,
+      "frame_end": 66,
+      "sample_rate_fps": 30,
+      "duration_s": 2.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "impact",
+          "time_s": 0.2,
+          "frame": 7
+        },
+        {
+          "name": "settle",
+          "time_s": 0.95,
+          "frame": 29
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dead_front": {
+      "index": 81,
+      "csv_id": "dead_front",
+      "required_behavior": "Held final pose of death_front.",
+      "form": "pose",
+      "source_action": "dead_front",
+      "source_face_action": "dead_front_Face",
+      "exported_file": "export/animations/dead_front.fbx",
+      "exported_take": "Operative_Rig|dead_front",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dead_front",
+      "unreal_asset": "/Game/MorphRig/Animations/dead_front",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "pose",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "dead_front"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dead_back": {
+      "index": 82,
+      "csv_id": "dead_back",
+      "required_behavior": "Held final pose of death_back.",
+      "form": "pose",
+      "source_action": "dead_back",
+      "source_face_action": "dead_back_Face",
+      "exported_file": "export/animations/dead_back.fbx",
+      "exported_take": "Operative_Rig|dead_back",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dead_back",
+      "unreal_asset": "/Game/MorphRig/Animations/dead_back",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "pose",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "dead_back"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "respawn": {
+      "index": 83,
+      "csv_id": "respawn",
+      "required_behavior": "Reconstruct/activate and settle into a ready living stance; not reverse playback of a death.",
+      "form": "one_shot",
+      "source_action": "respawn",
+      "source_face_action": "respawn_Face",
+      "exported_file": "export/animations/respawn.fbx",
+      "exported_take": "Operative_Rig|respawn",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|respawn",
+      "unreal_asset": "/Game/MorphRig/Animations/respawn",
+      "frame_start": 1,
+      "frame_end": 60,
+      "sample_rate_fps": 30,
+      "duration_s": 2.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "activate",
+          "time_s": 0.4,
+          "frame": 13
+        },
+        {
+          "name": "ready",
+          "time_s": 1.5,
+          "frame": 46
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "greet": {
+      "index": 84,
+      "csv_id": "greet",
+      "required_behavior": "Short intentional social greeting.",
+      "form": "one_shot",
+      "source_action": "greet",
+      "source_face_action": "greet_Face",
+      "exported_file": "export/animations/greet.fbx",
+      "exported_take": "Operative_Rig|greet",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|greet",
+      "unreal_asset": "/Game/MorphRig/Animations/greet",
+      "frame_start": 1,
+      "frame_end": 48,
+      "sample_rate_fps": 30,
+      "duration_s": 1.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "gesture",
+          "time_s": 0.5,
+          "frame": 16
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "victory": {
+      "index": 85,
+      "csv_id": "victory",
+      "required_behavior": "Confident celebration with readable face and hands.",
+      "form": "one_shot",
+      "source_action": "victory",
+      "source_face_action": "victory_Face",
+      "exported_file": "export/animations/victory.fbx",
+      "exported_take": "Operative_Rig|victory",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|victory",
+      "unreal_asset": "/Game/MorphRig/Animations/victory",
+      "frame_start": 1,
+      "frame_end": 66,
+      "sample_rate_fps": 30,
+      "duration_s": 2.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "cheer",
+          "time_s": 0.5,
+          "frame": 16
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "defeat": {
+      "index": 86,
+      "csv_id": "defeat",
+      "required_behavior": "Disappointment, nonfatal, distinct from death.",
+      "form": "one_shot",
+      "source_action": "defeat",
+      "source_face_action": "defeat_Face",
+      "exported_file": "export/animations/defeat.fbx",
+      "exported_take": "Operative_Rig|defeat",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|defeat",
+      "unreal_asset": "/Game/MorphRig/Animations/defeat",
+      "frame_start": 1,
+      "frame_end": 60,
+      "sample_rate_fps": 30,
+      "duration_s": 2.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "dialogue": {
+      "index": 87,
+      "csv_id": "dialogue",
+      "required_behavior": "Original spoken performance with synchronized lips, eyes, facial expression, hand gestures and body acting; include audio and alignment.",
+      "form": "one_shot",
+      "source_action": "dialogue",
+      "source_face_action": "dialogue_Face",
+      "exported_file": "export/animations/dialogue.fbx",
+      "exported_take": "Operative_Rig|dialogue",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|dialogue",
+      "unreal_asset": "/Game/MorphRig/Animations/dialogue",
+      "frame_start": 1,
+      "frame_end": 533,
+      "sample_rate_fps": 30,
+      "duration_s": 17.7667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "fullbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [
+        {
+          "name": "word_0",
+          "time_s": 0.0,
+          "frame": 1
+        },
+        {
+          "name": "word_1",
+          "time_s": 0.861,
+          "frame": 27
+        },
+        {
+          "name": "word_2",
+          "time_s": 1.521,
+          "frame": 47
+        },
+        {
+          "name": "word_3",
+          "time_s": 2.33,
+          "frame": 71
+        },
+        {
+          "name": "word_4",
+          "time_s": 2.478,
+          "frame": 75
+        },
+        {
+          "name": "word_5",
+          "time_s": 3.163,
+          "frame": 96
+        },
+        {
+          "name": "word_6",
+          "time_s": 3.906,
+          "frame": 118
+        },
+        {
+          "name": "word_7",
+          "time_s": 5.107,
+          "frame": 154
+        },
+        {
+          "name": "word_8",
+          "time_s": 5.767,
+          "frame": 174
+        },
+        {
+          "name": "word_9",
+          "time_s": 6.71,
+          "frame": 202
+        },
+        {
+          "name": "word_10",
+          "time_s": 6.858,
+          "frame": 207
+        },
+        {
+          "name": "word_11",
+          "time_s": 7.665,
+          "frame": 231
+        },
+        {
+          "name": "word_12",
+          "time_s": 8.325,
+          "frame": 251
+        },
+        {
+          "name": "word_13",
+          "time_s": 9.181,
+          "frame": 276
+        },
+        {
+          "name": "word_14",
+          "time_s": 10.025,
+          "frame": 302
+        },
+        {
+          "name": "word_15",
+          "time_s": 10.173,
+          "frame": 306
+        },
+        {
+          "name": "word_16",
+          "time_s": 11.018,
+          "frame": 332
+        },
+        {
+          "name": "word_17",
+          "time_s": 11.818,
+          "frame": 356
+        },
+        {
+          "name": "word_18",
+          "time_s": 11.966,
+          "frame": 360
+        },
+        {
+          "name": "word_19",
+          "time_s": 12.69,
+          "frame": 382
+        },
+        {
+          "name": "word_20",
+          "time_s": 13.463,
+          "frame": 405
+        },
+        {
+          "name": "word_21",
+          "time_s": 14.265,
+          "frame": 429
+        },
+        {
+          "name": "word_22",
+          "time_s": 14.924,
+          "frame": 449
+        },
+        {
+          "name": "word_23",
+          "time_s": 15.657,
+          "frame": 471
+        },
+        {
+          "name": "word_24",
+          "time_s": 16.398,
+          "frame": 493
+        },
+        {
+          "name": "word_25",
+          "time_s": 17.283,
+          "frame": 519
+        }
+      ],
+      "entry_states": [
+        "idle_combat"
+      ],
+      "exit_states": [
+        "idle_combat"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_down_left": {
+      "index": 88,
+      "csv_id": "aim_down_left",
+      "required_behavior": "Aim pose at pitch down / yaw left; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_down_left",
+      "source_face_action": "aim_down_left_Face",
+      "exported_file": "export/animations/aim_down_left.fbx",
+      "exported_take": "Operative_Rig|aim_down_left",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_down_left",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_down_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_down_left"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_down_center": {
+      "index": 89,
+      "csv_id": "aim_down_center",
+      "required_behavior": "Aim pose at pitch down / yaw center; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_down_center",
+      "source_face_action": "aim_down_center_Face",
+      "exported_file": "export/animations/aim_down_center.fbx",
+      "exported_take": "Operative_Rig|aim_down_center",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_down_center",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_down_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_down_center"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_down_right": {
+      "index": 90,
+      "csv_id": "aim_down_right",
+      "required_behavior": "Aim pose at pitch down / yaw right; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_down_right",
+      "source_face_action": "aim_down_right_Face",
+      "exported_file": "export/animations/aim_down_right.fbx",
+      "exported_take": "Operative_Rig|aim_down_right",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_down_right",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_down_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_down_right"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_level_left": {
+      "index": 91,
+      "csv_id": "aim_level_left",
+      "required_behavior": "Aim pose at pitch level / yaw left; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_level_left",
+      "source_face_action": "aim_level_left_Face",
+      "exported_file": "export/animations/aim_level_left.fbx",
+      "exported_take": "Operative_Rig|aim_level_left",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_level_left",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_level_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_level_left"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_level_center": {
+      "index": 92,
+      "csv_id": "aim_level_center",
+      "required_behavior": "Aim pose at pitch level / yaw center; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_level_center",
+      "source_face_action": "aim_level_center_Face",
+      "exported_file": "export/animations/aim_level_center.fbx",
+      "exported_take": "Operative_Rig|aim_level_center",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_level_center",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_level_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_level_center"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_level_right": {
+      "index": 93,
+      "csv_id": "aim_level_right",
+      "required_behavior": "Aim pose at pitch level / yaw right; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_level_right",
+      "source_face_action": "aim_level_right_Face",
+      "exported_file": "export/animations/aim_level_right.fbx",
+      "exported_take": "Operative_Rig|aim_level_right",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_level_right",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_level_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_level_right"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_up_left": {
+      "index": 94,
+      "csv_id": "aim_up_left",
+      "required_behavior": "Aim pose at pitch up / yaw left; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_up_left",
+      "source_face_action": "aim_up_left_Face",
+      "exported_file": "export/animations/aim_up_left.fbx",
+      "exported_take": "Operative_Rig|aim_up_left",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_up_left",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_up_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_up_left"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_up_center": {
+      "index": 95,
+      "csv_id": "aim_up_center",
+      "required_behavior": "Aim pose at pitch up / yaw center; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_up_center",
+      "source_face_action": "aim_up_center_Face",
+      "exported_file": "export/animations/aim_up_center.fbx",
+      "exported_take": "Operative_Rig|aim_up_center",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_up_center",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_up_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_up_center"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    },
+    "aim_up_right": {
+      "index": 96,
+      "csv_id": "aim_up_right",
+      "required_behavior": "Aim pose at pitch up / yaw right; nine calibrated grid samples, stable wrists and shoulders.",
+      "form": "pose",
+      "source_action": "aim_up_right",
+      "source_face_action": "aim_up_right_Face",
+      "exported_file": "export/animations/aim_up_right.fbx",
+      "exported_take": "Operative_Rig|aim_up_right",
+      "main_fbx_take": "Operative_Rig|Operative_Rig|aim_up_right",
+      "unreal_asset": "/Game/MorphRig/Animations/aim_up_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "sample_rate_fps": 30,
+      "duration_s": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "layer": "upperbody",
+      "additive": false,
+      "nominal_speed_cm_s": 0.0,
+      "event_markers": [],
+      "entry_states": [
+        "n/a"
+      ],
+      "exit_states": [
+        "aim_up_right"
+      ],
+      "face_channel": "shape_keys_plus_equivalent_face_bones",
+      "authored": true
+    }
+  }
+}

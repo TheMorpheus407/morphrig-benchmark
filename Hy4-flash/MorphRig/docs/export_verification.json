@@ -1,0 +1,17 @@
+{
+  "imported_bones": 80,
+  "imported_meshes": [
+    "Operative_LOD0"
+  ],
+  "imported_triangles": 7514,
+  "imported_morphs": 27,
+  "imported_material_slots": 8,
+  "takes": 192,
+  "sample_takes": [
+    "Key|Operative_Rig|aim_down_center",
+    "Key|Operative_Rig|aim_down_left",
+    "Key|Operative_Rig|aim_down_right",
+    "Key|Operative_Rig|aim_level_center",
+    "Key|Operative_Rig|aim_level_left"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "text": "Hold the lane. I am stabilizing the network. Keep the signal steady. Anchor here. We will bring the grid back online.",
+  "sample_rate": 22050,
+  "duration": 17.781,
+  "units": "seconds",
+  "viseme_scheme": "documented_8_shape_local",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.811,
+      "word": "Hold",
+      "viseme": "vis_open",
+      "intensity": 0.75
+    },
+    {
+      "start": 0.861,
+      "end": 1.471,
+      "word": "the",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 1.521,
+      "end": 2.28,
+      "word": "lane",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 2.33,
+      "end": 2.338,
+      "word": ".",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 2.478,
+      "end": 3.113,
+      "word": "I",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 3.163,
+      "end": 3.856,
+      "word": "am",
+      "viseme": "vis_MBP",
+      "intensity": 0.55
+    },
+    {
+      "start": 3.906,
+      "end": 5.057,
+      "word": "stabilizing",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 5.107,
+      "end": 5.717,
+      "word": "the",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 5.767,
+      "end": 6.66,
+      "word": "network",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 6.71,
+      "end": 6.718,
+      "word": ".",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 6.858,
+      "end": 7.615,
+      "word": "Keep",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 7.665,
+      "end": 8.275,
+      "word": "the",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 8.325,
+      "end": 9.131,
+      "word": "signal",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 9.181,
+      "end": 9.975,
+      "word": "steady",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 10.025,
+      "end": 10.033,
+      "word": ".",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 10.173,
+      "end": 10.968,
+      "word": "Anchor",
+      "viseme": "vis_open",
+      "intensity": 0.75
+    },
+    {
+      "start": 11.018,
+      "end": 11.768,
+      "word": "here",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 11.818,
+      "end": 11.826,
+      "word": ".",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 11.966,
+      "end": 12.64,
+      "word": "We",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 12.69,
+      "end": 13.413,
+      "word": "will",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 13.463,
+      "end": 14.215,
+      "word": "bring",
+      "viseme": "vis_MBP",
+      "intensity": 0.55
+    },
+    {
+      "start": 14.265,
+      "end": 14.874,
+      "word": "the",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 14.924,
+      "end": 15.607,
+      "word": "grid",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 15.657,
+      "end": 16.348,
+      "word": "back",
+      "viseme": "vis_MBP",
+      "intensity": 0.55
+    },
+    {
+      "start": 16.398,
+      "end": 17.233,
+      "word": "online",
+      "viseme": "vis_wide",
+      "intensity": 0.75
+    },
+    {
+      "start": 17.283,
+      "end": 17.291,
+      "word": ".",
+      "viseme": "vis_consonant",
+      "intensity": 0.55
+    },
+    {
+      "start": 17.431,
+      "end": 17.781,
+      "word": "<silence>",
+      "viseme": "vis_MBP",
+      "intensity": 0.0
+    }
+  ]
+}
