@@ -1,0 +1,139 @@
+{
+  "text": "Keep the lane clear. Hold the frequency, hold the channel steady \u2014 stabilize the network before the sector goes dark. Nobody moves until the numbers are clean.",
+  "duration_seconds": 13.823311,
+  "sample_rate": 22050,
+  "channels": 1,
+  "note": "Word timing is an approximation derived from synthesis duration (espeak-ng emits no per-word timestamps). The clip is timed to the audio duration; jaw oscillation, emotion shift, gaze, hand gestures are authored to this timeline. Not machine-aligned to waveform peaks.",
+  "words": [
+    {
+      "word": "Keep",
+      "start_s": 0.2,
+      "end_s": 0.604
+    },
+    {
+      "word": "the",
+      "start_s": 0.604,
+      "end_s": 1.007
+    },
+    {
+      "word": "lane",
+      "start_s": 1.007,
+      "end_s": 1.41
+    },
+    {
+      "word": "clear",
+      "start_s": 1.41,
+      "end_s": 1.814
+    },
+    {
+      "word": "Hold",
+      "start_s": 2.231,
+      "end_s": 2.634
+    },
+    {
+      "word": "the",
+      "start_s": 2.634,
+      "end_s": 3.038
+    },
+    {
+      "word": "frequency",
+      "start_s": 3.038,
+      "end_s": 3.441
+    },
+    {
+      "word": "hold",
+      "start_s": 3.859,
+      "end_s": 4.262
+    },
+    {
+      "word": "the",
+      "start_s": 4.262,
+      "end_s": 4.665
+    },
+    {
+      "word": "channel",
+      "start_s": 4.665,
+      "end_s": 5.069
+    },
+    {
+      "word": "steady",
+      "start_s": 5.069,
+      "end_s": 5.472
+    },
+    {
+      "word": "stabilize",
+      "start_s": 6.231,
+      "end_s": 6.634
+    },
+    {
+      "word": "the",
+      "start_s": 6.976,
+      "end_s": 7.379
+    },
+    {
+      "word": "network",
+      "start_s": 7.721,
+      "end_s": 8.124
+    },
+    {
+      "word": "before",
+      "start_s": 8.465,
+      "end_s": 8.869
+    },
+    {
+      "word": "the",
+      "start_s": 8.869,
+      "end_s": 9.272
+    },
+    {
+      "word": "sector",
+      "start_s": 9.272,
+      "end_s": 9.675
+    },
+    {
+      "word": "goes",
+      "start_s": 9.675,
+      "end_s": 10.079
+    },
+    {
+      "word": "dark",
+      "start_s": 10.079,
+      "end_s": 10.483
+    },
+    {
+      "word": "Nobody",
+      "start_s": 10.9,
+      "end_s": 11.303
+    },
+    {
+      "word": "moves",
+      "start_s": 11.303,
+      "end_s": 11.707
+    },
+    {
+      "word": "until",
+      "start_s": 11.707,
+      "end_s": 12.11
+    },
+    {
+      "word": "the",
+      "start_s": 12.11,
+      "end_s": 12.513
+    },
+    {
+      "word": "numbers",
+      "start_s": 12.513,
+      "end_s": 12.917
+    },
+    {
+      "word": "are",
+      "start_s": 12.917,
+      "end_s": 13.32
+    },
+    {
+      "word": "clean",
+      "start_s": 13.32,
+      "end_s": 13.723
+    }
+  ]
+}

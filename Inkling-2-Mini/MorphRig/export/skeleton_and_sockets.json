@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "skeleton": "OperativeSkeleton",
+  "bone_count": 61,
+  "coordinate_system": "Z-up, ground origin, forward = -Y, right = +X",
+  "standing_height_meters": 1.80,
+  "bones": [
+    {
+      "index": 0,
+      "name": "root",
+      "parent": null,
+      "children": ["pelvis"],
+      "head_world": [0.0, 0.0, 0.001]
+    },
+    {
+      "index": 1,
+      "name": "pelvis",
+      "parent": "root",
+      "children": ["spine_01", "thigh_l", "thigh_r"],
+      "head_world": [0.0, 0.0, 0.92]
+    },
+    {
+      "index": 2,
+      "name": "spine_01",
+      "parent": "pelvis",
+      "children": ["spine_02"],
+      "head_world": [0.0, 0.0, 0.98]
+    },
+    {
+      "index": 3,
+      "name": "spine_02",
+      "parent": "spine_01",
+      "children": ["chest"],
+      "head_world": [0.0, 0.0, 1.08]
+    },
+    {
+      "index": 4,
+      "name": "chest",
+      "parent": "spine_02",
+      "children": ["neck", "clavicle_l", "clavicle_r"],
+      "head_world": [0.0, 0.0, 1.22]
+    },
+    {
+      "index": 5,
+      "name": "neck",
+      "parent": "chest",
+      "children": ["head"],
+      "head_world": [0.0, 0.0, 1.36]
+    },
+    {
+      "index": 6,
+      "name": "head",
+      "parent": "neck",
+      "children": ["eye_l", "eye_r", "brow_l", "brow_r", "lid_l", "lid_r", "jaw"],
+      "head_world": [0.0, 0.0, 1.47]
+    },
+    {
+      "index": 7,
+      "name": "eye_l",
+      "parent": "head",
+      "children": [],
+      "head_world": [-0.045, -0.05, 1.575]
+    },
+    {
+      "index": 8,
+      "name": "eye_r",
+      "parent": "head",
+      "children": [],
+      "head_world": [0.045, -0.05, 1.575]
+    },
+    {
+      "index": 9,
+      "name": "brow_l",
+      "parent": "head",
+      "children": [],
+      "head_world": [-0.058, -0.055, 1.612]
+    },
+    {
+      "index": 10,
+      "name": "brow_r",
+      "parent": "head",
+      "children": [],
+      "head_world": [0.058, -0.055, 1.612]
+    },
+    {
+      "index": 11,
+      "name": "lid_l",
+      "parent": "head",
+      "children": [],
+      "head_world": [-0.045, -0.062, 1.622]
+    },
+    {
+      "index": 12,
+      "name": "lid_r",
+      "parent": "head",
+      "children": [],
+      "head_world": [0.045, -0.062, 1.622]
+    },
+    {
+      "index": 13,
+      "name": "jaw",
+      "parent": "head",
+      "children": ["tongue"],
+      "head_world": [0.0, -0.02, 1.47]
+    },
+    {
+      "index": 14,
+      "name": "tongue",
+      "parent": "jaw",
+      "children": [],
+      "head_world": [0.0, -0.045, 1.455]
+    },
+    {
+      "index": 15,
+      "name": "clavicle_l",
+      "parent": "chest",
+      "children": ["upper_arm_l"],
+      "head_world": [-0.065, 0.0, 1.35]
+    },
+    {
+      "index": 16,
+      "name": "upper_arm_l",
+      "parent": "clavicle_l",
+      "children": ["lower_arm_l"],
+      "head_world": [-0.18, 0.0, 1.33]
+    },
+    {
+      "index": 17,
+      "name": "lower_arm_l",
+      "parent": "upper_arm_l",
+      "children": ["hand_l"],
+      "head_world": [-0.225, 0.0, 1.08]
+    },
+    {
+      "index": 18,
+      "name": "hand_l",
+      "parent": "lower_arm_l",
+      "children": ["finger_0_l_1", "finger_1_l_1", "finger_2_l_1", "finger_3_l_1", "thumb_l_1"],
+      "head_world": [-0.245, 0.0, 0.905]
+    },
+    {
+      "index": 19,
+      "name": "finger_0_l_1",
+      "parent": "hand_l",
+      "children": ["finger_0_l_2"],
+      "head_world": [-0.215, -0.115, 0.845]
+    },
+    {
+      "index": 20,
+      "name": "finger_0_l_2",
+      "parent": "finger_0_l_1",
+      "children": ["finger_0_l_3"],
+      "head_world": [-0.215, -0.185, 0.812]
+    },
+    {
+      "index": 21,
+      "name": "finger_0_l_3",
+      "parent": "finger_0_l_2",
+      "children": [],
+      "head_world": [-0.215, -0.245, 0.792]
+    },
+    {
+      "index": 22,
+      "name": "finger_1_l_1",
+      "parent": "hand_l",
+      "children": ["finger_1_l_2"],
+      "head_world": [-0.234, -0.115, 0.845]
+    },
+    {
+      "index": 23,
+      "name": "finger_1_l_2",
+      "parent": "finger_1_l_1",
+      "children": ["finger_1_l_3"],
+      "head_world": [-0.234, -0.185, 0.812]
+    },
+    {
+      "index": 24,
+      "name": "finger_1_l_3",
+      "parent": "finger_1_l_2",
+      "children": [],
+      "head_world": [-0.234, -0.245, 0.792]
+    },
+    {
+      "index": 25,
+      "name": "finger_2_l_1",
+      "parent": "hand_l",
+      "children": ["finger_2_l_2"],
+      "head_world": [-0.253, -0.115, 0.845]
+    },
+    {
+      "index": 26,
+      "name": "finger_2_l_2",
+      "parent": "finger_2_l_1",
+      "children": ["finger_2_l_3"],
+      "head_world": [-0.253, -0.185, 0.812]
+    },
+    {
+      "index": 27,
+      "name": "finger_2_l_3",
+      "parent": "finger_2_l_2",
+      "children": [],
+      "head_world": [-0.253, -0.245, 0.792]
+    },
+    {
+      "index": 28,
+      "name": "finger_3_l_1",
+      "parent": "hand_l",
+      "children": ["finger_3_l_2"],
+      "head_world": [-0.272, -0.115, 0.845]
+    },
+    {
+      "index": 29,
+      "name": "finger_3_l_2",
+      "parent": "finger_3_l_1",
+      "children": ["finger_3_l_3"],
+      "head_world": [-0.272, -0.185, 0.812]
+    },
+    {
+      "index": 30,
+      "name": "finger_3_l_3",
+      "parent": "finger_3_l_2",
+      "children": [],
+      "head_world": [-0.272, -0.245, 0.792]
+    },
+    {
+      "index": 31,
+      "name": "thumb_l_1",
+      "parent": "hand_l",
+      "children": ["thumb_l_2"],
+      "head_world": [-0.223, -0.095, 0.84]
+    },
+    {
+      "index": 32,
+      "name": "thumb_l_2",
+      "parent": "thumb_l_1",
+      "children": ["thumb_l_3"],
+      "head_world": [-0.223, -0.15, 0.805]
+    },
+    {
+      "index": 33,
+      "name": "thumb_l_3",
+      "parent": "thumb_l_2",
+      "children": [],
+      "head_world": [-0.223, -0.2, 0.79]
+    },
+    {
+      "index": 34,
+      "name": "clavicle_r",
+      "parent": "chest",
+      "children": ["upper_arm_r"],
+      "head_world": [0.065, 0.0, 1.35]
+    },
+    {
+      "index": 35,
+      "name": "upper_arm_r",
+      "parent": "clavicle_r",
+      "children": ["lower_arm_r"],
+      "head_world": [0.18, 0.0, 1.33]
+    },
+    {
+      "index": 36,
+      "name": "lower_arm_r",
+      "parent": "upper_arm_r",
+      "children": ["hand_r"],
+      "head_world": [0.225, 0.0, 1.08]
+    },
+    {
+      "index": 37,
+      "name": "hand_r",
+      "parent": "lower_arm_r",
+      "children": ["finger_0_r_1", "finger_1_r_1", "finger_2_r_1", "finger_3_r_1", "thumb_r_1"],
+      "head_world": [0.245, 0.0, 0.905]
+    },
+    {
+      "index": 38,
+      "name": "finger_0_r_1",
+      "parent": "hand_r",
+      "children": ["finger_0_r_2"],
+      "head_world": [0.215, -0.115, 0.845]
+    },
+    {
+      "index": 39,
+      "name": "finger_0_r_2",
+      "parent": "finger_0_r_1",
+      "children": ["finger_0_r_3"],
+      "head_world": [0.215, -0.185, 0.812]
+    },
+    {
+      "index": 40,
+      "name": "finger_0_r_3",
+      "parent": "finger_0_r_2",
+      "children": [],
+      "head_world": [0.215, -0.245, 0.792]
+    },
+    {
+      "index": 41,
+      "name": "finger_1_r_1",
+      "parent": "hand_r",
+      "children": ["finger_1_r_2"],
+      "head_world": [0.234, -0.115, 0.845]
+    },
+    {
+      "index": 42,
+      "name": "finger_1_r_2",
+      "parent": "finger_1_r_1",
+      "children": ["finger_1_r_3"],
+      "head_world": [0.234, -0.185, 0.812]
+    },
+    {
+      "index": 43,
+      "name": "finger_1_r_3",
+      "parent": "finger_1_r_2",
+      "children": [],
+      "head_world": [0.234, -0.245, 0.792]
+    },
+    {
+      "index": 44,
+      "name": "finger_2_r_1",
+      "parent": "hand_r",
+      "children": ["finger_2_r_2"],
+      "head_world": [0.253, -0.115, 0.845]
+    },
+    {
+      "index": 45,
+      "name": "finger_2_r_2",
+      "parent": "finger_2_r_1",
+      "children": ["finger_2_r_3"],
+      "head_world": [0.253, -0.185, 0.812]
+    },
+    {
+      "index": 46,
+      "name": "finger_2_r_3",
+      "parent": "finger_2_r_2",
+      "children": [],
+      "head_world": [0.253, -0.245, 0.792]
+    },
+    {
+      "index": 47,
+      "name": "finger_3_r_1",
+      "parent": "hand_r",
+      "children": ["finger_3_r_2"],
+      "head_world": [0.272, -0.115, 0.845]
+    },
+    {
+      "index": 48,
+      "name": "finger_3_r_2",
+      "parent": "finger_3_r_1",
+      "children": ["finger_3_r_3"],
+      "head_world": [0.272, -0.185, 0.812]
+    },
+    {
+      "index": 49,
+      "name": "finger_3_r_3",
+      "parent": "finger_3_r_2",
+      "children": [],
+      "head_world": [0.272, -0.245, 0.792]
+    },
+    {
+      "index": 50,
+      "name": "thumb_r_1",
+      "parent": "hand_r",
+      "children": ["thumb_r_2"],
+      "head_world": [0.223, -0.095, 0.84]
+    },
+    {
+      "index": 51,
+      "name": "thumb_r_2",
+      "parent": "thumb_r_1",
+      "children": ["thumb_r_3"],
+      "head_world": [0.223, -0.15, 0.805]
+    },
+    {
+      "index": 52,
+      "name": "thumb_r_3",
+      "parent": "thumb_r_2",
+      "children": [],
+      "head_world": [0.223, -0.2, 0.79]
+    },
+    {
+      "index": 53,
+      "name": "thigh_l",
+      "parent": "pelvis",
+      "children": ["shin_l"],
+      "head_world": [-0.115, 0.0, 0.92]
+    },
+    {
+      "index": 54,
+      "name": "shin_l",
+      "parent": "thigh_l",
+      "children": ["foot_l"],
+      "head_world": [-0.115, 0.0, 0.5]
+    },
+    {
+      "index": 55,
+      "name": "foot_l",
+      "parent": "shin_l",
+      "children": ["toe_l"],
+      "head_world": [-0.115, 0.0, 0.11]
+    },
+    {
+      "index": 56,
+      "name": "toe_l",
+      "parent": "foot_l",
+      "children": [],
+      "head_world": [-0.115, -0.115, 0.055]
+    },
+    {
+      "index": 57,
+      "name": "thigh_r",
+      "parent": "pelvis",
+      "children": ["shin_r"],
+      "head_world": [0.115, 0.0, 0.92]
+    },
+    {
+      "index": 58,
+      "name": "shin_r",
+      "parent": "thigh_r",
+      "children": ["foot_r"],
+      "head_world": [0.115, 0.0, 0.5]
+    },
+    {
+      "index": 59,
+      "name": "foot_r",
+      "parent": "shin_r",
+      "children": ["toe_r"],
+      "head_world": [0.115, 0.0, 0.11]
+    },
+    {
+      "index": 60,
+      "name": "toe_r",
+      "parent": "foot_r",
+      "children": [],
+      "head_world": [0.115, -0.115, 0.055]
+    }
+  ],
+  "sockets": []
+}

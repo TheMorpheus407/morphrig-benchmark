@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "character": "Operative",
+  "materials": [
+    "Mat_Skin",
+    "Mat_Cloth",
+    "Mat_Armor",
+    "Mat_Cyber",
+    "Mat_Glow",
+    "Mat_Metal",
+    "Mat_White",
+    "Mat_Dark"
+  ],
+  "material_count": 8,
+  "total_triangle_budget": {
+    "LOD0": 80000,
+    "LOD1": 40000,
+    "LOD2": 20000
+  },
+  "actual": {
+    "LOD0": {
+      "verts": 22772,
+      "faces": 32018,
+      "tris": 45120
+    },
+    "LOD1": {
+      "verts": 15476,
+      "faces": 22378,
+      "tris": 30528
+    },
+    "LOD2": {
+      "verts": 8848,
+      "faces": 13076,
+      "tris": 17272
+    }
+  },
+  "bone_count": 61,
+  "bone_influence_max": 8,
+  "textures": {
+    "count": 0,
+    "note": "Materials use flat procedural color, roughness and emissive (no raster textures). Texture memory estimate: 0 bytes."
+  }
+}

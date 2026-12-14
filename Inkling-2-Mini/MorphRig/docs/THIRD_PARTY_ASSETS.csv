@@ -1,0 +1,3 @@
+name,type,source,license,author,acquisition_date,local_file,redistribution
+Null texture set,n/a,authored procedurally,CC0 (workspace-authored),workspace,2026-12-13,source/generators/,yes
+Null audio,n/a,espeak-ng (GPL, local),GPL-2.0,espeak-ng project,2026-12-13,source/audio/dialogue.wav,no

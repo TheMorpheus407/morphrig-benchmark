@@ -1,0 +1,786 @@
+{
+  "version": 1,
+  "character": "Operative",
+  "blend_file": "source/Operative.blend",
+  "fps": 30,
+  "total_animations": 96,
+  "animations": [
+    {
+      "id": "idle_relaxed",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 3.03,
+      "keyframes": 3408,
+      "behavior": "Relaxed breathing and attentive weight shifts."
+    },
+    {
+      "id": "idle_combat",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 3.03,
+      "keyframes": 3822,
+      "behavior": "Ready stance with free hands and readable silhouette."
+    },
+    {
+      "id": "idle_wounded",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 3.53,
+      "keyframes": 5100,
+      "behavior": "Injured but alert; no new skeleton or detached limbs."
+    },
+    {
+      "id": "walk_f",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fl",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_l",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_bl",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_b",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_br",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_r",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fr",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.1,
+      "keyframes": 1644,
+      "behavior": "Walk forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_f",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fl",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_l",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_bl",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_b",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1353,
+      "behavior": "Run backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_br",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_r",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fr",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1359,
+      "behavior": "Run forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "sprint_f",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.53,
+      "keyframes": 1173,
+      "behavior": "Distinct full-effort forward sprint; not only a faster walk."
+    },
+    {
+      "id": "start_f",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 897,
+      "behavior": "Accelerate from stand to forward travel."
+    },
+    {
+      "id": "stop_f",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.53,
+      "keyframes": 945,
+      "behavior": "Brake into a planted stance."
+    },
+    {
+      "id": "turn_l90",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 726,
+      "behavior": "Turn left 90 degrees with foot placement."
+    },
+    {
+      "id": "turn_r90",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 726,
+      "behavior": "Turn right 90 degrees with foot placement."
+    },
+    {
+      "id": "pivot_l180",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.9,
+      "keyframes": 1131,
+      "behavior": "Left 180-degree moving direction change."
+    },
+    {
+      "id": "pivot_r180",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.9,
+      "keyframes": 1131,
+      "behavior": "Right 180-degree moving direction change."
+    },
+    {
+      "id": "jump_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.53,
+      "keyframes": 762,
+      "behavior": "Visible anticipation and takeoff."
+    },
+    {
+      "id": "jump_air",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.83,
+      "keyframes": 1146,
+      "behavior": "Controllable airborne posture."
+    },
+    {
+      "id": "jump_land",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.53,
+      "keyframes": 945,
+      "behavior": "Soft landing with compression and recovery."
+    },
+    {
+      "id": "fall",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.93,
+      "keyframes": 1200,
+      "behavior": "Long-fall posture, distinct from the jump apex."
+    },
+    {
+      "id": "land_heavy",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.53,
+      "keyframes": 951,
+      "behavior": "Hard landing with clear weight and recovery."
+    },
+    {
+      "id": "dash_f",
+      "form": "one_shot",
+      "root_movement": "root_motion",
+      "duration_seconds": 0.47,
+      "keyframes": 912,
+      "behavior": "Ground dash forward, 2 m nominal horizontal displacement."
+    },
+    {
+      "id": "dash_b",
+      "form": "one_shot",
+      "root_movement": "root_motion",
+      "duration_seconds": 0.47,
+      "keyframes": 912,
+      "behavior": "Ground dash backward, 2 m nominal horizontal displacement."
+    },
+    {
+      "id": "dash_l",
+      "form": "one_shot",
+      "root_movement": "root_motion",
+      "duration_seconds": 0.47,
+      "keyframes": 912,
+      "behavior": "Ground dash left, 2 m nominal horizontal displacement."
+    },
+    {
+      "id": "dash_r",
+      "form": "one_shot",
+      "root_movement": "root_motion",
+      "duration_seconds": 0.47,
+      "keyframes": 912,
+      "behavior": "Ground dash right, 2 m nominal horizontal displacement."
+    },
+    {
+      "id": "blink_out",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.33,
+      "keyframes": 582,
+      "behavior": "Anticipation and disappearance transition."
+    },
+    {
+      "id": "blink_in",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 783,
+      "behavior": "Reappearance, plant and settle at destination."
+    },
+    {
+      "id": "melee_1",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.47,
+      "keyframes": 450,
+      "behavior": "Diagonal forearm-blade slash with hit-window and recovery markers."
+    },
+    {
+      "id": "melee_2",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.47,
+      "keyframes": 450,
+      "behavior": "Reverse slash with different preparation and weight shift."
+    },
+    {
+      "id": "melee_3",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.6,
+      "keyframes": 474,
+      "behavior": "Committed finisher with distinct follow-through."
+    },
+    {
+      "id": "ranged_fire",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 420,
+      "behavior": "Wrist-emitter single shot with recoil and recovery."
+    },
+    {
+      "id": "ranged_burst",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 432,
+      "behavior": "Three-shot burst with three distinct muzzle-event markers."
+    },
+    {
+      "id": "reload",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 1.6,
+      "keyframes": 1344,
+      "behavior": "Physical emitter-cell manipulation with correct hand/object contact."
+    },
+    {
+      "id": "cast_directional",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.6,
+      "keyframes": 621,
+      "behavior": "Readable direction-targeted release."
+    },
+    {
+      "id": "cast_ground",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.9,
+      "keyframes": 1146,
+      "behavior": "Ground-targeted placement/cast with look direction."
+    },
+    {
+      "id": "cast_self",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 846,
+      "behavior": "Self-centered defensive/emission cast."
+    },
+    {
+      "id": "channel_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 564,
+      "behavior": "Enter sustainable channel pose."
+    },
+    {
+      "id": "channel_loop",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.43,
+      "keyframes": 1317,
+      "behavior": "Sustained beam-like emission with restrained motion."
+    },
+    {
+      "id": "channel_end",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.33,
+      "keyframes": 717,
+      "behavior": "Deliberate successful channel release."
+    },
+    {
+      "id": "channel_interrupt",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.27,
+      "keyframes": 534,
+      "behavior": "Forced channel interruption distinct from completion."
+    },
+    {
+      "id": "charge_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.5,
+      "keyframes": 702,
+      "behavior": "Wind up and accumulate energy."
+    },
+    {
+      "id": "charge_hold",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.03,
+      "keyframes": 1428,
+      "behavior": "Hold charge without freezing the whole character."
+    },
+    {
+      "id": "charge_release",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.47,
+      "keyframes": 873,
+      "behavior": "Forceful release with weight transfer."
+    },
+    {
+      "id": "charge_cancel",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.33,
+      "keyframes": 582,
+      "behavior": "Safely cancel the stored charge."
+    },
+    {
+      "id": "deploy",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 1.2,
+      "keyframes": 1578,
+      "behavior": "Place a visible small drone/beacon prop using believable contact."
+    },
+    {
+      "id": "uplink_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.5,
+      "keyframes": 660,
+      "behavior": "Begin recall-like console gesture."
+    },
+    {
+      "id": "uplink_loop",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 1.43,
+      "keyframes": 1224,
+      "behavior": "Maintain recall gesture; feet remain planted."
+    },
+    {
+      "id": "uplink_end",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 696,
+      "behavior": "Successful completion cue; later blink is separate."
+    },
+    {
+      "id": "uplink_cancel",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.33,
+      "keyframes": 636,
+      "behavior": "Interrupted/canceled recall, clean return to control."
+    },
+    {
+      "id": "hit_f",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.3,
+      "keyframes": 558,
+      "behavior": "Reaction to hit from front."
+    },
+    {
+      "id": "hit_b",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.3,
+      "keyframes": 558,
+      "behavior": "Reaction to hit from back."
+    },
+    {
+      "id": "hit_l",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.3,
+      "keyframes": 558,
+      "behavior": "Reaction to hit from left."
+    },
+    {
+      "id": "hit_r",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.3,
+      "keyframes": 558,
+      "behavior": "Reaction to hit from right."
+    },
+    {
+      "id": "stun_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.5,
+      "keyframes": 954,
+      "behavior": "Lose control and enter stun."
+    },
+    {
+      "id": "stun_loop",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 2.53,
+      "keyframes": 2286,
+      "behavior": "Disoriented stable pose, alive and breathing."
+    },
+    {
+      "id": "stun_end",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.5,
+      "keyframes": 942,
+      "behavior": "Regain control without sliding."
+    },
+    {
+      "id": "knockback",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.6,
+      "keyframes": 1080,
+      "behavior": "Reaction to backward forced travel; travel is controlled by the host."
+    },
+    {
+      "id": "knockup_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.4,
+      "keyframes": 663,
+      "behavior": "Forced launch, distinct from voluntary jump."
+    },
+    {
+      "id": "knockup_air",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 0.93,
+      "keyframes": 1200,
+      "behavior": "Helpless airborne pose."
+    },
+    {
+      "id": "knockdown_front",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 846,
+      "behavior": "Fall into a face-down position."
+    },
+    {
+      "id": "knockdown_back",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 786,
+      "behavior": "Fall into a face-up position."
+    },
+    {
+      "id": "prone_front",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 2.53,
+      "keyframes": 2286,
+      "behavior": "Face-down floor pose with restrained life motion."
+    },
+    {
+      "id": "prone_back",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 2.53,
+      "keyframes": 2064,
+      "behavior": "Face-up floor pose with restrained life motion."
+    },
+    {
+      "id": "getup_front",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.8,
+      "keyframes": 1470,
+      "behavior": "Stand from face-down through plausible supporting contacts."
+    },
+    {
+      "id": "getup_back",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.8,
+      "keyframes": 1401,
+      "behavior": "Stand from face-up through plausible supporting contacts."
+    },
+    {
+      "id": "sleep_start",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.8,
+      "keyframes": 1332,
+      "behavior": "Enter a stable sleep posture."
+    },
+    {
+      "id": "sleep_loop",
+      "form": "loop",
+      "root_movement": "in_place",
+      "duration_seconds": 3.03,
+      "keyframes": 2601,
+      "behavior": "Sustained sleeping posture with breathing."
+    },
+    {
+      "id": "sleep_end",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.7,
+      "keyframes": 1206,
+      "behavior": "Awaken and return to readiness."
+    },
+    {
+      "id": "death_front",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 2.5,
+      "keyframes": 3696,
+      "behavior": "Front-impact death ending in a clear stable body pose."
+    },
+    {
+      "id": "death_back",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 2.5,
+      "keyframes": 3696,
+      "behavior": "Back-impact death, not a mirrored duplicate."
+    },
+    {
+      "id": "dead_front",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 0.03,
+      "keyframes": 366,
+      "behavior": "Held final pose of death_front."
+    },
+    {
+      "id": "dead_back",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 0.03,
+      "keyframes": 366,
+      "behavior": "Held final pose of death_back."
+    },
+    {
+      "id": "respawn",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 1.6,
+      "keyframes": 2316,
+      "behavior": "Reconstruct/activate and settle into a ready living stance."
+    },
+    {
+      "id": "greet",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 1.5,
+      "keyframes": 1290,
+      "behavior": "Short intentional social greeting."
+    },
+    {
+      "id": "victory",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 0.77,
+      "keyframes": 1227,
+      "behavior": "Confident celebration with readable face and hands."
+    },
+    {
+      "id": "defeat",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 1.4,
+      "keyframes": 1596,
+      "behavior": "Disappointment, nonfatal, distinct from death."
+    },
+    {
+      "id": "dialogue",
+      "form": "one_shot",
+      "root_movement": "in_place",
+      "duration_seconds": 14.73,
+      "keyframes": 13887,
+      "behavior": "Original spoken performance with synchronized lips, eyes, facial expression, hand gestures and body acting."
+    },
+    {
+      "id": "aim_down_left",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch down / yaw left."
+    },
+    {
+      "id": "aim_down_center",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch down / yaw center."
+    },
+    {
+      "id": "aim_down_right",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch down / yaw right."
+    },
+    {
+      "id": "aim_level_left",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch level / yaw left."
+    },
+    {
+      "id": "aim_level_center",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch level / yaw center."
+    },
+    {
+      "id": "aim_level_right",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch level / yaw right."
+    },
+    {
+      "id": "aim_up_left",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch up / yaw left."
+    },
+    {
+      "id": "aim_up_center",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch up / yaw center."
+    },
+    {
+      "id": "aim_up_right",
+      "form": "pose",
+      "root_movement": "in_place",
+      "duration_seconds": 1.0,
+      "keyframes": 801,
+      "behavior": "Aim pose at pitch up / yaw right."
+    }
+  ],
+  "unreal_import_status": "FAILED_AUTOMATED_IMPORT (see docs/known_issues.md); editor GUI import should work",
+  "unreal_asset_path": "not imported yet",
+  "source_action_path": "source/Operative.blend",
+  "export_file_template": "export/animations/<name>.fbx",
+  "markers": "authored inside each action; not exposed in the showcase UI",
+  "event_markers": [
+    "none currently exposed"
+  ],
+  "entry_exit_states": "idle entry; per-clip documented in docs/animation_state_contract.md"
+}
