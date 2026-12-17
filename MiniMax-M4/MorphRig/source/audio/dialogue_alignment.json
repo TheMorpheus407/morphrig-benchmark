@@ -1,0 +1,1428 @@
+{
+  "schema": "morphrig.dialogue/1",
+  "audio": "source/audio/dialogue.wav",
+  "sample_rate": 22050,
+  "channels": 1,
+  "duration_s": 14.197,
+  "text": "Operative online. I'm holding the east lane. Keep the relay dark, and I will stabilize the network before they trace us. If the signal drops, fall back to my beacon. Understood? Good. Let's move.",
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Operative online.",
+      "start_s": 0.091,
+      "end_s": 1.319,
+      "emotion": "calm",
+      "word_start": 0,
+      "word_end": 1
+    },
+    {
+      "index": 1,
+      "text": "I'm holding the east lane.",
+      "start_s": 1.768,
+      "end_s": 3.194,
+      "emotion": "calm",
+      "word_start": 2,
+      "word_end": 6
+    },
+    {
+      "index": 2,
+      "text": "Keep the relay dark, and I will stabilize the network before they trace us.",
+      "start_s": 3.693,
+      "end_s": 7.884,
+      "emotion": "calm",
+      "word_start": 7,
+      "word_end": 20
+    },
+    {
+      "index": 3,
+      "text": "If the signal drops, fall back to my beacon.",
+      "start_s": 8.861,
+      "end_s": 11.505,
+      "emotion": "urgent",
+      "word_start": 21,
+      "word_end": 29
+    },
+    {
+      "index": 4,
+      "text": "Understood?",
+      "start_s": 11.935,
+      "end_s": 12.503,
+      "emotion": "urgent",
+      "word_start": 30,
+      "word_end": 30
+    },
+    {
+      "index": 5,
+      "text": "Good.",
+      "start_s": 12.902,
+      "end_s": 13.072,
+      "emotion": "urgent",
+      "word_start": 31,
+      "word_end": 31
+    },
+    {
+      "index": 6,
+      "text": "Let's move.",
+      "start_s": 13.521,
+      "end_s": 14.0,
+      "emotion": "urgent",
+      "word_start": 32,
+      "word_end": 33
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "word": "Operative",
+      "start_s": 0.091,
+      "end_s": 0.68,
+      "phonemes": [
+        "\u0251",
+        "p",
+        "\u025a",
+        "\u0279",
+        "\u0259",
+        "t",
+        "\u026a",
+        "v"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 1,
+      "word": "online",
+      "start_s": 0.7,
+      "end_s": 1.319,
+      "phonemes": [
+        "\u0251",
+        "n",
+        "l",
+        "a",
+        "\u026a",
+        "n"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 2,
+      "word": "I'm",
+      "start_s": 1.768,
+      "end_s": 1.927,
+      "phonemes": [
+        "a",
+        "\u026a",
+        "m"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 3,
+      "word": "holding",
+      "start_s": 1.937,
+      "end_s": 2.306,
+      "phonemes": [
+        "h",
+        "o",
+        "\u028a",
+        "l",
+        "d",
+        "\u026a",
+        "\u014b"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 4,
+      "word": "the",
+      "start_s": 2.316,
+      "end_s": 2.356,
+      "phonemes": [
+        "\u00f0",
+        "\u0259"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 5,
+      "word": "east",
+      "start_s": 2.366,
+      "end_s": 2.855,
+      "phonemes": [
+        "i",
+        "s",
+        "t"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 6,
+      "word": "lane",
+      "start_s": 2.865,
+      "end_s": 3.194,
+      "phonemes": [
+        "l",
+        "e",
+        "\u026a",
+        "n"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 7,
+      "word": "Keep",
+      "start_s": 3.693,
+      "end_s": 3.883,
+      "phonemes": [
+        "k",
+        "i",
+        "p"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 8,
+      "word": "the",
+      "start_s": 4.003,
+      "end_s": 4.122,
+      "phonemes": [
+        "\u00f0",
+        "\u0259"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 9,
+      "word": "relay",
+      "start_s": 4.132,
+      "end_s": 4.521,
+      "phonemes": [
+        "\u0279",
+        "i",
+        "l",
+        "e",
+        "\u026a"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 10,
+      "word": "dark",
+      "start_s": 4.561,
+      "end_s": 4.831,
+      "phonemes": [
+        "d",
+        "\u0251",
+        "\u0279",
+        "k"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 11,
+      "word": "and",
+      "start_s": 5.16,
+      "end_s": 5.28,
+      "phonemes": [
+        "\u00e6",
+        "n",
+        "d"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 12,
+      "word": "I",
+      "start_s": 5.29,
+      "end_s": 5.419,
+      "phonemes": [
+        "a",
+        "\u026a"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 13,
+      "word": "will",
+      "start_s": 5.429,
+      "end_s": 5.559,
+      "phonemes": [
+        "w",
+        "\u026a",
+        "l"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 14,
+      "word": "stabilize",
+      "start_s": 5.569,
+      "end_s": 6.277,
+      "phonemes": [
+        "s",
+        "t",
+        "e",
+        "\u026a",
+        "b",
+        "\u026a",
+        "l",
+        "a",
+        "\u026a",
+        "z"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 15,
+      "word": "the",
+      "start_s": 6.317,
+      "end_s": 6.407,
+      "phonemes": [
+        "\u00f0",
+        "\u0259"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 16,
+      "word": "network",
+      "start_s": 6.417,
+      "end_s": 6.597,
+      "phonemes": [
+        "n",
+        "\u025b",
+        "t",
+        "w",
+        "\u025c",
+        "k"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 17,
+      "word": "before",
+      "start_s": 6.936,
+      "end_s": 7.255,
+      "phonemes": [
+        "b",
+        "\u1d7b",
+        "f",
+        "o",
+        "\u0279"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 18,
+      "word": "they",
+      "start_s": 7.265,
+      "end_s": 7.395,
+      "phonemes": [
+        "\u00f0",
+        "e",
+        "\u026a"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 19,
+      "word": "trace",
+      "start_s": 7.445,
+      "end_s": 7.834,
+      "phonemes": [
+        "t",
+        "\u0279",
+        "e",
+        "\u026a",
+        "s"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 20,
+      "word": "us",
+      "start_s": 7.844,
+      "end_s": 7.884,
+      "phonemes": [
+        "\u028c",
+        "s"
+      ],
+      "emotion": "calm"
+    },
+    {
+      "index": 21,
+      "word": "If",
+      "start_s": 8.861,
+      "end_s": 9.011,
+      "phonemes": [
+        "\u026a",
+        "f"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 22,
+      "word": "the",
+      "start_s": 9.021,
+      "end_s": 9.101,
+      "phonemes": [
+        "\u00f0",
+        "\u0259"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 23,
+      "word": "signal",
+      "start_s": 9.111,
+      "end_s": 9.44,
+      "phonemes": [
+        "s",
+        "\u026a",
+        "\u0261",
+        "n",
+        "\u0259",
+        "l"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 24,
+      "word": "drops",
+      "start_s": 9.45,
+      "end_s": 9.849,
+      "phonemes": [
+        "d",
+        "\u0279",
+        "\u0251",
+        "p",
+        "s"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 25,
+      "word": "fall",
+      "start_s": 10.179,
+      "end_s": 10.428,
+      "phonemes": [
+        "f",
+        "\u0254",
+        "l"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 26,
+      "word": "back",
+      "start_s": 10.438,
+      "end_s": 10.647,
+      "phonemes": [
+        "b",
+        "\u00e6",
+        "k"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 27,
+      "word": "to",
+      "start_s": 10.887,
+      "end_s": 10.957,
+      "phonemes": [
+        "t",
+        "u"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 28,
+      "word": "my",
+      "start_s": 10.967,
+      "end_s": 11.196,
+      "phonemes": [
+        "m",
+        "a",
+        "\u026a"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 29,
+      "word": "beacon",
+      "start_s": 11.206,
+      "end_s": 11.505,
+      "phonemes": [
+        "b",
+        "i",
+        "k",
+        "\u0259",
+        "n"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 30,
+      "word": "Understood",
+      "start_s": 11.935,
+      "end_s": 12.503,
+      "phonemes": [
+        "\u028c",
+        "n",
+        "d",
+        "\u025a",
+        "s",
+        "t",
+        "\u028a",
+        "d"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 31,
+      "word": "Good",
+      "start_s": 12.902,
+      "end_s": 13.072,
+      "phonemes": [
+        "\u0261",
+        "\u028a",
+        "d"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 32,
+      "word": "Let's",
+      "start_s": 13.521,
+      "end_s": 13.8,
+      "phonemes": [
+        "l",
+        "\u025b",
+        "t",
+        "s"
+      ],
+      "emotion": "urgent"
+    },
+    {
+      "index": 33,
+      "word": "move",
+      "start_s": 13.81,
+      "end_s": 14.0,
+      "phonemes": [
+        "m",
+        "u",
+        "v"
+      ],
+      "emotion": "urgent"
+    }
+  ],
+  "phones": [
+    {
+      "word_index": 0,
+      "phone": "\u0251",
+      "start_s": 0.091,
+      "end_s": 0.124
+    },
+    {
+      "word_index": 0,
+      "phone": "p",
+      "start_s": 0.124,
+      "end_s": 0.157
+    },
+    {
+      "word_index": 0,
+      "phone": "\u025a",
+      "start_s": 0.157,
+      "end_s": 0.19
+    },
+    {
+      "word_index": 0,
+      "phone": "\u0279",
+      "start_s": 0.19,
+      "end_s": 0.323
+    },
+    {
+      "word_index": 0,
+      "phone": "\u0259",
+      "start_s": 0.323,
+      "end_s": 0.455
+    },
+    {
+      "word_index": 0,
+      "phone": "t",
+      "start_s": 0.455,
+      "end_s": 0.488
+    },
+    {
+      "word_index": 0,
+      "phone": "\u026a",
+      "start_s": 0.488,
+      "end_s": 0.62
+    },
+    {
+      "word_index": 0,
+      "phone": "v",
+      "start_s": 0.62,
+      "end_s": 0.68
+    },
+    {
+      "word_index": 1,
+      "phone": "\u0251",
+      "start_s": 0.7,
+      "end_s": 0.742
+    },
+    {
+      "word_index": 1,
+      "phone": "n",
+      "start_s": 0.742,
+      "end_s": 0.842
+    },
+    {
+      "word_index": 1,
+      "phone": "l",
+      "start_s": 0.842,
+      "end_s": 0.884
+    },
+    {
+      "word_index": 1,
+      "phone": "a",
+      "start_s": 0.884,
+      "end_s": 1.051
+    },
+    {
+      "word_index": 1,
+      "phone": "\u026a",
+      "start_s": 1.051,
+      "end_s": 1.219
+    },
+    {
+      "word_index": 1,
+      "phone": "n",
+      "start_s": 1.219,
+      "end_s": 1.319
+    },
+    {
+      "word_index": 2,
+      "phone": "a",
+      "start_s": 1.768,
+      "end_s": 1.829
+    },
+    {
+      "word_index": 2,
+      "phone": "\u026a",
+      "start_s": 1.829,
+      "end_s": 1.89
+    },
+    {
+      "word_index": 2,
+      "phone": "m",
+      "start_s": 1.89,
+      "end_s": 1.927
+    },
+    {
+      "word_index": 3,
+      "phone": "h",
+      "start_s": 1.937,
+      "end_s": 1.963
+    },
+    {
+      "word_index": 3,
+      "phone": "o",
+      "start_s": 1.963,
+      "end_s": 1.988
+    },
+    {
+      "word_index": 3,
+      "phone": "\u028a",
+      "start_s": 1.988,
+      "end_s": 2.091
+    },
+    {
+      "word_index": 3,
+      "phone": "l",
+      "start_s": 2.091,
+      "end_s": 2.116
+    },
+    {
+      "word_index": 3,
+      "phone": "d",
+      "start_s": 2.116,
+      "end_s": 2.142
+    },
+    {
+      "word_index": 3,
+      "phone": "\u026a",
+      "start_s": 2.142,
+      "end_s": 2.244
+    },
+    {
+      "word_index": 3,
+      "phone": "\u014b",
+      "start_s": 2.244,
+      "end_s": 2.306
+    },
+    {
+      "word_index": 4,
+      "phone": "\u00f0",
+      "start_s": 2.316,
+      "end_s": 2.328
+    },
+    {
+      "word_index": 4,
+      "phone": "\u0259",
+      "start_s": 2.328,
+      "end_s": 2.356
+    },
+    {
+      "word_index": 5,
+      "phone": "i",
+      "start_s": 2.366,
+      "end_s": 2.495
+    },
+    {
+      "word_index": 5,
+      "phone": "s",
+      "start_s": 2.495,
+      "end_s": 2.726
+    },
+    {
+      "word_index": 5,
+      "phone": "t",
+      "start_s": 2.726,
+      "end_s": 2.855
+    },
+    {
+      "word_index": 6,
+      "phone": "l",
+      "start_s": 2.865,
+      "end_s": 2.904
+    },
+    {
+      "word_index": 6,
+      "phone": "e",
+      "start_s": 2.904,
+      "end_s": 2.943
+    },
+    {
+      "word_index": 6,
+      "phone": "\u026a",
+      "start_s": 2.943,
+      "end_s": 3.1
+    },
+    {
+      "word_index": 6,
+      "phone": "n",
+      "start_s": 3.1,
+      "end_s": 3.194
+    },
+    {
+      "word_index": 7,
+      "phone": "k",
+      "start_s": 3.693,
+      "end_s": 3.756
+    },
+    {
+      "word_index": 7,
+      "phone": "i",
+      "start_s": 3.756,
+      "end_s": 3.82
+    },
+    {
+      "word_index": 7,
+      "phone": "p",
+      "start_s": 3.82,
+      "end_s": 3.883
+    },
+    {
+      "word_index": 8,
+      "phone": "\u00f0",
+      "start_s": 4.003,
+      "end_s": 4.04
+    },
+    {
+      "word_index": 8,
+      "phone": "\u0259",
+      "start_s": 4.04,
+      "end_s": 4.122
+    },
+    {
+      "word_index": 9,
+      "phone": "\u0279",
+      "start_s": 4.132,
+      "end_s": 4.273
+    },
+    {
+      "word_index": 9,
+      "phone": "i",
+      "start_s": 4.273,
+      "end_s": 4.309
+    },
+    {
+      "word_index": 9,
+      "phone": "l",
+      "start_s": 4.309,
+      "end_s": 4.344
+    },
+    {
+      "word_index": 9,
+      "phone": "e",
+      "start_s": 4.344,
+      "end_s": 4.38
+    },
+    {
+      "word_index": 9,
+      "phone": "\u026a",
+      "start_s": 4.38,
+      "end_s": 4.521
+    },
+    {
+      "word_index": 10,
+      "phone": "d",
+      "start_s": 4.561,
+      "end_s": 4.6
+    },
+    {
+      "word_index": 10,
+      "phone": "\u0251",
+      "start_s": 4.6,
+      "end_s": 4.638
+    },
+    {
+      "word_index": 10,
+      "phone": "\u0279",
+      "start_s": 4.638,
+      "end_s": 4.792
+    },
+    {
+      "word_index": 10,
+      "phone": "k",
+      "start_s": 4.792,
+      "end_s": 4.831
+    },
+    {
+      "word_index": 11,
+      "phone": "\u00e6",
+      "start_s": 5.16,
+      "end_s": 5.225
+    },
+    {
+      "word_index": 11,
+      "phone": "n",
+      "start_s": 5.225,
+      "end_s": 5.264
+    },
+    {
+      "word_index": 11,
+      "phone": "d",
+      "start_s": 5.264,
+      "end_s": 5.28
+    },
+    {
+      "word_index": 12,
+      "phone": "a",
+      "start_s": 5.29,
+      "end_s": 5.354
+    },
+    {
+      "word_index": 12,
+      "phone": "\u026a",
+      "start_s": 5.354,
+      "end_s": 5.419
+    },
+    {
+      "word_index": 13,
+      "phone": "w",
+      "start_s": 5.429,
+      "end_s": 5.451
+    },
+    {
+      "word_index": 13,
+      "phone": "\u026a",
+      "start_s": 5.451,
+      "end_s": 5.537
+    },
+    {
+      "word_index": 13,
+      "phone": "l",
+      "start_s": 5.537,
+      "end_s": 5.559
+    },
+    {
+      "word_index": 14,
+      "phone": "s",
+      "start_s": 5.569,
+      "end_s": 5.623
+    },
+    {
+      "word_index": 14,
+      "phone": "t",
+      "start_s": 5.623,
+      "end_s": 5.653
+    },
+    {
+      "word_index": 14,
+      "phone": "e",
+      "start_s": 5.653,
+      "end_s": 5.683
+    },
+    {
+      "word_index": 14,
+      "phone": "\u026a",
+      "start_s": 5.683,
+      "end_s": 5.803
+    },
+    {
+      "word_index": 14,
+      "phone": "b",
+      "start_s": 5.803,
+      "end_s": 5.833
+    },
+    {
+      "word_index": 14,
+      "phone": "\u026a",
+      "start_s": 5.833,
+      "end_s": 5.953
+    },
+    {
+      "word_index": 14,
+      "phone": "l",
+      "start_s": 5.953,
+      "end_s": 5.983
+    },
+    {
+      "word_index": 14,
+      "phone": "a",
+      "start_s": 5.983,
+      "end_s": 6.103
+    },
+    {
+      "word_index": 14,
+      "phone": "\u026a",
+      "start_s": 6.103,
+      "end_s": 6.223
+    },
+    {
+      "word_index": 14,
+      "phone": "z",
+      "start_s": 6.223,
+      "end_s": 6.277
+    },
+    {
+      "word_index": 15,
+      "phone": "\u00f0",
+      "start_s": 6.317,
+      "end_s": 6.345
+    },
+    {
+      "word_index": 15,
+      "phone": "\u0259",
+      "start_s": 6.345,
+      "end_s": 6.407
+    },
+    {
+      "word_index": 16,
+      "phone": "n",
+      "start_s": 6.417,
+      "end_s": 6.475
+    },
+    {
+      "word_index": 16,
+      "phone": "\u025b",
+      "start_s": 6.475,
+      "end_s": 6.5
+    },
+    {
+      "word_index": 16,
+      "phone": "t",
+      "start_s": 6.5,
+      "end_s": 6.524
+    },
+    {
+      "word_index": 16,
+      "phone": "w",
+      "start_s": 6.524,
+      "end_s": 6.548
+    },
+    {
+      "word_index": 16,
+      "phone": "\u025c",
+      "start_s": 6.548,
+      "end_s": 6.573
+    },
+    {
+      "word_index": 16,
+      "phone": "k",
+      "start_s": 6.573,
+      "end_s": 6.597
+    },
+    {
+      "word_index": 17,
+      "phone": "b",
+      "start_s": 6.936,
+      "end_s": 6.972
+    },
+    {
+      "word_index": 17,
+      "phone": "\u1d7b",
+      "start_s": 6.972,
+      "end_s": 7.008
+    },
+    {
+      "word_index": 17,
+      "phone": "f",
+      "start_s": 7.008,
+      "end_s": 7.074
+    },
+    {
+      "word_index": 17,
+      "phone": "o",
+      "start_s": 7.074,
+      "end_s": 7.11
+    },
+    {
+      "word_index": 17,
+      "phone": "\u0279",
+      "start_s": 7.11,
+      "end_s": 7.255
+    },
+    {
+      "word_index": 18,
+      "phone": "\u00f0",
+      "start_s": 7.265,
+      "end_s": 7.299
+    },
+    {
+      "word_index": 18,
+      "phone": "e",
+      "start_s": 7.299,
+      "end_s": 7.319
+    },
+    {
+      "word_index": 18,
+      "phone": "\u026a",
+      "start_s": 7.319,
+      "end_s": 7.395
+    },
+    {
+      "word_index": 19,
+      "phone": "t",
+      "start_s": 7.445,
+      "end_s": 7.478
+    },
+    {
+      "word_index": 19,
+      "phone": "\u0279",
+      "start_s": 7.478,
+      "end_s": 7.61
+    },
+    {
+      "word_index": 19,
+      "phone": "e",
+      "start_s": 7.61,
+      "end_s": 7.643
+    },
+    {
+      "word_index": 19,
+      "phone": "\u026a",
+      "start_s": 7.643,
+      "end_s": 7.775
+    },
+    {
+      "word_index": 19,
+      "phone": "s",
+      "start_s": 7.775,
+      "end_s": 7.834
+    },
+    {
+      "word_index": 20,
+      "phone": "\u028c",
+      "start_s": 7.844,
+      "end_s": 7.872
+    },
+    {
+      "word_index": 20,
+      "phone": "s",
+      "start_s": 7.872,
+      "end_s": 7.884
+    },
+    {
+      "word_index": 21,
+      "phone": "\u026a",
+      "start_s": 8.861,
+      "end_s": 8.964
+    },
+    {
+      "word_index": 21,
+      "phone": "f",
+      "start_s": 8.964,
+      "end_s": 9.011
+    },
+    {
+      "word_index": 22,
+      "phone": "\u00f0",
+      "start_s": 9.021,
+      "end_s": 9.046
+    },
+    {
+      "word_index": 22,
+      "phone": "\u0259",
+      "start_s": 9.046,
+      "end_s": 9.101
+    },
+    {
+      "word_index": 23,
+      "phone": "s",
+      "start_s": 9.111,
+      "end_s": 9.153
+    },
+    {
+      "word_index": 23,
+      "phone": "\u026a",
+      "start_s": 9.153,
+      "end_s": 9.245
+    },
+    {
+      "word_index": 23,
+      "phone": "\u0261",
+      "start_s": 9.245,
+      "end_s": 9.269
+    },
+    {
+      "word_index": 23,
+      "phone": "n",
+      "start_s": 9.269,
+      "end_s": 9.324
+    },
+    {
+      "word_index": 23,
+      "phone": "\u0259",
+      "start_s": 9.324,
+      "end_s": 9.417
+    },
+    {
+      "word_index": 23,
+      "phone": "l",
+      "start_s": 9.417,
+      "end_s": 9.44
+    },
+    {
+      "word_index": 24,
+      "phone": "d",
+      "start_s": 9.45,
+      "end_s": 9.495
+    },
+    {
+      "word_index": 24,
+      "phone": "\u0279",
+      "start_s": 9.495,
+      "end_s": 9.677
+    },
+    {
+      "word_index": 24,
+      "phone": "\u0251",
+      "start_s": 9.677,
+      "end_s": 9.722
+    },
+    {
+      "word_index": 24,
+      "phone": "p",
+      "start_s": 9.722,
+      "end_s": 9.767
+    },
+    {
+      "word_index": 24,
+      "phone": "s",
+      "start_s": 9.767,
+      "end_s": 9.849
+    },
+    {
+      "word_index": 25,
+      "phone": "f",
+      "start_s": 10.179,
+      "end_s": 10.245
+    },
+    {
+      "word_index": 25,
+      "phone": "\u0254",
+      "start_s": 10.245,
+      "end_s": 10.391
+    },
+    {
+      "word_index": 25,
+      "phone": "l",
+      "start_s": 10.391,
+      "end_s": 10.428
+    },
+    {
+      "word_index": 26,
+      "phone": "b",
+      "start_s": 10.438,
+      "end_s": 10.473
+    },
+    {
+      "word_index": 26,
+      "phone": "\u00e6",
+      "start_s": 10.473,
+      "end_s": 10.612
+    },
+    {
+      "word_index": 26,
+      "phone": "k",
+      "start_s": 10.612,
+      "end_s": 10.647
+    },
+    {
+      "word_index": 27,
+      "phone": "t",
+      "start_s": 10.887,
+      "end_s": 10.922
+    },
+    {
+      "word_index": 27,
+      "phone": "u",
+      "start_s": 10.922,
+      "end_s": 10.957
+    },
+    {
+      "word_index": 28,
+      "phone": "m",
+      "start_s": 10.967,
+      "end_s": 11.02
+    },
+    {
+      "word_index": 28,
+      "phone": "a",
+      "start_s": 11.02,
+      "end_s": 11.108
+    },
+    {
+      "word_index": 28,
+      "phone": "\u026a",
+      "start_s": 11.108,
+      "end_s": 11.196
+    },
+    {
+      "word_index": 29,
+      "phone": "b",
+      "start_s": 11.206,
+      "end_s": 11.238
+    },
+    {
+      "word_index": 29,
+      "phone": "i",
+      "start_s": 11.238,
+      "end_s": 11.27
+    },
+    {
+      "word_index": 29,
+      "phone": "k",
+      "start_s": 11.27,
+      "end_s": 11.301
+    },
+    {
+      "word_index": 29,
+      "phone": "\u0259",
+      "start_s": 11.301,
+      "end_s": 11.429
+    },
+    {
+      "word_index": 29,
+      "phone": "n",
+      "start_s": 11.429,
+      "end_s": 11.505
+    },
+    {
+      "word_index": 30,
+      "phone": "\u028c",
+      "start_s": 11.935,
+      "end_s": 12.075
+    },
+    {
+      "word_index": 30,
+      "phone": "n",
+      "start_s": 12.075,
+      "end_s": 12.159
+    },
+    {
+      "word_index": 30,
+      "phone": "d",
+      "start_s": 12.159,
+      "end_s": 12.194
+    },
+    {
+      "word_index": 30,
+      "phone": "\u025a",
+      "start_s": 12.194,
+      "end_s": 12.23
+    },
+    {
+      "word_index": 30,
+      "phone": "s",
+      "start_s": 12.23,
+      "end_s": 12.293
+    },
+    {
+      "word_index": 30,
+      "phone": "t",
+      "start_s": 12.293,
+      "end_s": 12.328
+    },
+    {
+      "word_index": 30,
+      "phone": "\u028a",
+      "start_s": 12.328,
+      "end_s": 12.468
+    },
+    {
+      "word_index": 30,
+      "phone": "d",
+      "start_s": 12.468,
+      "end_s": 12.503
+    },
+    {
+      "word_index": 31,
+      "phone": "\u0261",
+      "start_s": 12.902,
+      "end_s": 12.93
+    },
+    {
+      "word_index": 31,
+      "phone": "\u028a",
+      "start_s": 12.93,
+      "end_s": 13.044
+    },
+    {
+      "word_index": 31,
+      "phone": "d",
+      "start_s": 13.044,
+      "end_s": 13.072
+    },
+    {
+      "word_index": 32,
+      "phone": "l",
+      "start_s": 13.521,
+      "end_s": 13.579
+    },
+    {
+      "word_index": 32,
+      "phone": "\u025b",
+      "start_s": 13.579,
+      "end_s": 13.637
+    },
+    {
+      "word_index": 32,
+      "phone": "t",
+      "start_s": 13.637,
+      "end_s": 13.695
+    },
+    {
+      "word_index": 32,
+      "phone": "s",
+      "start_s": 13.695,
+      "end_s": 13.8
+    },
+    {
+      "word_index": 33,
+      "phone": "m",
+      "start_s": 13.81,
+      "end_s": 13.898
+    },
+    {
+      "word_index": 33,
+      "phone": "u",
+      "start_s": 13.898,
+      "end_s": 13.934
+    },
+    {
+      "word_index": 33,
+      "phone": "v",
+      "start_s": 13.934,
+      "end_s": 14.0
+    }
+  ],
+  "pauses": [
+    {
+      "start_s": 0.012,
+      "end_s": 0.091
+    },
+    {
+      "start_s": 1.329,
+      "end_s": 1.768
+    },
+    {
+      "start_s": 3.204,
+      "end_s": 3.693
+    },
+    {
+      "start_s": 4.881,
+      "end_s": 5.16
+    },
+    {
+      "start_s": 6.786,
+      "end_s": 6.936
+    },
+    {
+      "start_s": 8.183,
+      "end_s": 8.861
+    },
+    {
+      "start_s": 9.859,
+      "end_s": 10.179
+    },
+    {
+      "start_s": 10.657,
+      "end_s": 10.887
+    },
+    {
+      "start_s": 11.515,
+      "end_s": 11.935
+    },
+    {
+      "start_s": 12.513,
+      "end_s": 12.892
+    },
+    {
+      "start_s": 13.082,
+      "end_s": 13.491
+    },
+    {
+      "start_s": 14.01,
+      "end_s": 14.179
+    }
+  ],
+  "emotion_marks": [
+    {
+      "label": "calm",
+      "start_s": 0.0,
+      "end_s": 8.861
+    },
+    {
+      "label": "urgent",
+      "start_s": 8.861,
+      "end_s": 14.197
+    }
+  ],
+  "method": "Timings are derived from the synthesised waveform itself; no ASR and no neural model is involved. Each of the 34 words was rendered in isolation with the same length_scale and pitch treatment as its sentence group. The isolated renders were concatenated into a reference signal that mirrors the pause structure of the delivered audio (lead-in, 40 ms between words, the comma pause of the source text, the inter-sentence gaps, tail), and the reference length scale was calibrated once so that the reference speech duration matches the speech duration of the delivered audio (a word rendered in isolation is longer than the same word in context). 13-coefficient MFCCs (23.2 ms frames, 10 ms hop, 26 log-mel bands, pre-emphasis 0.97, cepstral mean/variance normalisation over voiced frames, frame energy excluded from the distance) were computed for the reference and for the delivered audio, and a banded dynamic time warp (steps (1,1)/(0,1)/(1,0), band 25%) mapped the reference frame boundaries onto the delivered audio. Each word onset was then refined against the RMS energy envelope: it is placed on the first voiced frame at or after the warped onset, and a word ends on the last voiced frame before the next word starts, so words that run together stay contiguous while a real pause opens a gap (35 dB relative voicing threshold, 23.2 ms analysis resolution). Pauses are the silent runs of the same energy envelope. Phone times inside a word are interpolated proportionally to per-phoneme class duration weights (vowel 2.0, sonorant 1.2, fricative 0.9, affricate 0.6, stop 0.5); stress marks and the length mark are dropped from the phone list.",
+  "verification": {
+    "duration_s": 14.197,
+    "sentences": 7,
+    "words": 34,
+    "words_aligned": 34,
+    "words_inside_audio": 34,
+    "phones": 137,
+    "pauses": 12,
+    "max_intra_sentence_gap_s": 0.339,
+    "max_non_pause_intra_sentence_gap_s": 0.339,
+    "dtw_to_acoustic_onset_dev_mean_s": 0.0018,
+    "dtw_to_acoustic_onset_dev_max_s": 0.01,
+    "onset_vs_energy_rise_mean_s": 0.0087,
+    "onset_vs_energy_rise_max_s": 0.0399,
+    "onsets_matching_energy_rise": 24,
+    "problems": []
+  },
+  "tts": {
+    "engine": "piper 2023.11.14-2",
+    "voice": "en_US-ljspeech-medium",
+    "voice_license": "Public domain - LJ Speech dataset (keithito.com/LJ-Speech-Dataset/); voice model card states \"License: public domain\". Piper engine: MIT.",
+    "voice_source_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx"
+  }
+}

@@ -1,0 +1,4365 @@
+{
+ "schema": "morphrig.animations/1",
+ "sample_rate": 30,
+ "fps": 30,
+ "skeleton": "/Game/Operative/Operative_Skeleton",
+ "additive_base": "/Game/Operative/Anims/additive_base",
+ "face_path": "/Game/Operative/Face",
+ "root_motion_convention": "root bone translation, Blender axes (x left, -y forward, z up)",
+ "event_names": [
+  "BladeExtend",
+  "BladeRetract",
+  "BlinkTeleport",
+  "CastImpact",
+  "CastRelease",
+  "ChannelEnd",
+  "ChannelInterrupt",
+  "ChannelStart",
+  "ChargeCancel",
+  "ChargeFull",
+  "ChargeRelease",
+  "ChargeStart",
+  "DashEnd",
+  "DashStart",
+  "DeathImpact",
+  "DeployAttach",
+  "DeployRelease",
+  "EmotePeak",
+  "FootContactL",
+  "FootContactR",
+  "GetupComplete",
+  "JumpTakeoff",
+  "KnockbackImpact",
+  "KnockdownImpact",
+  "KnockupLaunch",
+  "Land",
+  "MeleeHitEnd",
+  "MeleeHitStart",
+  "MeleeRecovery",
+  "Muzzle",
+  "ReloadCellIn",
+  "ReloadCellOut",
+  "RespawnDone",
+  "SleepEnter",
+  "SleepExit",
+  "SpeechWord",
+  "StunEnd",
+  "StunEnter",
+  "UplinkCancel",
+  "UplinkEnd",
+  "UplinkStart"
+ ],
+ "clips": [
+  {
+   "id": "idle_relaxed",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "idle_relaxed",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/idle_relaxed.fbx",
+   "unreal_asset": "/Game/Operative/Anims/idle_relaxed",
+   "frame_start": 0,
+   "frame_end": 120,
+   "frame_count": 121,
+   "sample_rate": 30,
+   "duration_s": 4.0,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "relaxed breathing, slow weight shift, blinks"
+  },
+  {
+   "id": "idle_combat",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "idle_combat",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/idle_combat.fbx",
+   "unreal_asset": "/Game/Operative/Anims/idle_combat",
+   "frame_start": 0,
+   "frame_end": 72,
+   "frame_count": 73,
+   "sample_rate": 30,
+   "duration_s": 2.4,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "ready stance, free hands, breathing and small bounce"
+  },
+  {
+   "id": "idle_wounded",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "idle_wounded",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/idle_wounded.fbx",
+   "unreal_asset": "/Game/Operative/Anims/idle_wounded",
+   "frame_start": 0,
+   "frame_end": 96,
+   "frame_count": 97,
+   "sample_rate": 30,
+   "duration_s": 3.2,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "injured but alert: weight on the right leg, left side guarded, pained face, shallow breath"
+  },
+  {
+   "id": "walk_f",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_f",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 150.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk forward, 150 cm/s, 0.8 s cycle"
+  },
+  {
+   "id": "walk_fl",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_fl",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_fl.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_fl",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 140.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk forward-left diagonal, 140 cm/s"
+  },
+  {
+   "id": "walk_l",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_l",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_l.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_l",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 130.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "left strafe walk, 130 cm/s, pelvis turned, chest forward"
+  },
+  {
+   "id": "walk_bl",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_bl",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_bl.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_bl",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 125.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk back-left diagonal, 125 cm/s"
+  },
+  {
+   "id": "walk_b",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_b",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_b.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_b",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 120.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk backward, 120 cm/s, weight back"
+  },
+  {
+   "id": "walk_br",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_br",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_br.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_br",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 125.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk back-right diagonal, 125 cm/s"
+  },
+  {
+   "id": "walk_r",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_r",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_r.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_r",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 130.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "right strafe walk, 130 cm/s, pelvis turned, chest forward"
+  },
+  {
+   "id": "walk_fr",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "walk_fr",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/walk_fr.fbx",
+   "unreal_asset": "/Game/Operative/Anims/walk_fr",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 140.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "walk forward-right diagonal, 140 cm/s"
+  },
+  {
+   "id": "run_f",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_f",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 400.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run forward, 400 cm/s, flight phase, deep knee drive"
+  },
+  {
+   "id": "run_fl",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_fl",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_fl.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_fl",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 380.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run forward-left diagonal, 380 cm/s"
+  },
+  {
+   "id": "run_l",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_l",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_l.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_l",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 360.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "left strafe run, 360 cm/s"
+  },
+  {
+   "id": "run_bl",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_bl",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_bl.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_bl",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 347.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run back-left diagonal, 347 cm/s"
+  },
+  {
+   "id": "run_b",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_b",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_b.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_b",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 320.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run backward, 320 cm/s, torso back, driving arms"
+  },
+  {
+   "id": "run_br",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_br",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_br.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_br",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 347.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run back-right diagonal, 347 cm/s"
+  },
+  {
+   "id": "run_r",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_r",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_r.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_r",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 360.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "right strafe run, 360 cm/s"
+  },
+  {
+   "id": "run_fr",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "run_fr",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/run_fr.fbx",
+   "unreal_asset": "/Game/Operative/Anims/run_fr",
+   "frame_start": 0,
+   "frame_end": 20,
+   "frame_count": 21,
+   "sample_rate": 30,
+   "duration_s": 0.6667,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 380.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 10,
+     "time_s": 0.3333,
+     "data": {}
+    }
+   ],
+   "notes": "run forward-right diagonal, 380 cm/s"
+  },
+  {
+   "id": "sprint_f",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "sprint_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/sprint_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/sprint_f",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 650.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 8,
+     "time_s": 0.25,
+     "data": {}
+    }
+   ],
+   "notes": "full-effort sprint, 650 cm/s, long stride, deep forward lean, hard arm drive"
+  },
+  {
+   "id": "start_f",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "start_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/start_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/start_f",
+   "frame_start": 0,
+   "frame_end": 27,
+   "frame_count": 28,
+   "sample_rate": 30,
+   "duration_s": 0.9,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 11,
+     "time_s": 0.38,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 19,
+     "time_s": 0.64,
+     "data": {}
+    }
+   ],
+   "notes": "accelerate from stand into forward travel: load, push off, three steps"
+  },
+  {
+   "id": "stop_f",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "stop_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/stop_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/stop_f",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactR",
+     "frame": 8,
+     "time_s": 0.27,
+     "data": {}
+    },
+    {
+     "name": "FootContactL",
+     "frame": 16,
+     "time_s": 0.55,
+     "data": {}
+    }
+   ],
+   "notes": "brake from forward travel into a planted stance: brake step, gather, settle"
+  },
+  {
+   "id": "turn_l90",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "turn_l90",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/turn_l90.fbx",
+   "unreal_asset": "/Game/Operative/Anims/turn_l90",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 14,
+     "time_s": 0.46,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 22,
+     "time_s": 0.72,
+     "data": {}
+    }
+   ],
+   "notes": "turn left 90 deg: pivot on the right foot, left foot steps around"
+  },
+  {
+   "id": "turn_r90",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "turn_r90",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/turn_r90.fbx",
+   "unreal_asset": "/Game/Operative/Anims/turn_r90",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactR",
+     "frame": 14,
+     "time_s": 0.46,
+     "data": {}
+    },
+    {
+     "name": "FootContactL",
+     "frame": 22,
+     "time_s": 0.72,
+     "data": {}
+    }
+   ],
+   "notes": "turn right 90 deg: pivot on the left foot, right foot steps around"
+  },
+  {
+   "id": "pivot_l180",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "pivot_l180",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/pivot_l180.fbx",
+   "unreal_asset": "/Game/Operative/Anims/pivot_l180",
+   "frame_start": 0,
+   "frame_end": 30,
+   "frame_count": 31,
+   "sample_rate": 30,
+   "duration_s": 1.0,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactL",
+     "frame": 19,
+     "time_s": 0.62,
+     "data": {}
+    },
+    {
+     "name": "FootContactR",
+     "frame": 26,
+     "time_s": 0.88,
+     "data": {}
+    }
+   ],
+   "notes": "180 deg pivot left: right foot spins on the ball, left foot steps around"
+  },
+  {
+   "id": "pivot_r180",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "pivot_r180",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/pivot_r180.fbx",
+   "unreal_asset": "/Game/Operative/Anims/pivot_r180",
+   "frame_start": 0,
+   "frame_end": 30,
+   "frame_count": 31,
+   "sample_rate": 30,
+   "duration_s": 1.0,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "FootContactR",
+     "frame": 19,
+     "time_s": 0.62,
+     "data": {}
+    },
+    {
+     "name": "FootContactL",
+     "frame": 26,
+     "time_s": 0.88,
+     "data": {}
+    }
+   ],
+   "notes": "180 deg pivot right: left foot spins on the ball, right foot steps around"
+  },
+  {
+   "id": "jump_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "jump_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/jump_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/jump_start",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "JumpTakeoff",
+     "frame": 12,
+     "time_s": 0.4,
+     "data": {}
+    }
+   ],
+   "notes": "jump start: load and coil, drive off both feet, leave the ground"
+  },
+  {
+   "id": "jump_air",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "jump_air",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/jump_air.fbx",
+   "unreal_asset": "/Game/Operative/Anims/jump_air",
+   "frame_start": 0,
+   "frame_end": 18,
+   "frame_count": 19,
+   "sample_rate": 30,
+   "duration_s": 0.6,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "airborne loop: controlled tuck, arms out for balance, slow float"
+  },
+  {
+   "id": "jump_land",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "jump_land",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/jump_land.fbx",
+   "unreal_asset": "/Game/Operative/Anims/jump_land",
+   "frame_start": 0,
+   "frame_end": 18,
+   "frame_count": 19,
+   "sample_rate": 30,
+   "duration_s": 0.6,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "Land",
+     "frame": 6,
+     "time_s": 0.2,
+     "data": {}
+    }
+   ],
+   "notes": "soft landing: feet contact, knees and hips absorb, settle back to the ready stance"
+  },
+  {
+   "id": "fall",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "fall",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/fall.fbx",
+   "unreal_asset": "/Game/Operative/Anims/fall",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "long fall: body open and tilted back, arms up and out, legs trailing"
+  },
+  {
+   "id": "land_heavy",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "land_heavy",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/land_heavy.fbx",
+   "unreal_asset": "/Game/Operative/Anims/land_heavy",
+   "frame_start": 0,
+   "frame_end": 24,
+   "frame_count": 25,
+   "sample_rate": 30,
+   "duration_s": 0.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "Land",
+     "frame": 3,
+     "time_s": 0.1,
+     "data": {}
+    }
+   ],
+   "notes": "hard landing: the body slams down, deep knee and hip compression, slow recovery"
+  },
+  {
+   "id": "dash_f",
+   "form": "one_shot",
+   "root_motion": "root_motion",
+   "source_action": "dash_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dash_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dash_f",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 2.0,
+   "root_direction_blender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 400.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DashStart",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "DashEnd",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    }
+   ],
+   "notes": "ground dash forward, 2 m root motion, low drive with a long stride"
+  },
+  {
+   "id": "dash_b",
+   "form": "one_shot",
+   "root_motion": "root_motion",
+   "source_action": "dash_b",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dash_b.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dash_b",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 2.0,
+   "root_direction_blender": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 400.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DashStart",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "DashEnd",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    }
+   ],
+   "notes": "ground dash backward, 2 m root motion, chest counter-rotated, short steps"
+  },
+  {
+   "id": "dash_l",
+   "form": "one_shot",
+   "root_motion": "root_motion",
+   "source_action": "dash_l",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dash_l.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dash_l",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 2.0,
+   "root_direction_blender": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 400.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DashStart",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "DashEnd",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    }
+   ],
+   "notes": "ground dash left, 2 m root motion, hips open toward the travel"
+  },
+  {
+   "id": "dash_r",
+   "form": "one_shot",
+   "root_motion": "root_motion",
+   "source_action": "dash_r",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dash_r.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dash_r",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 2.0,
+   "root_direction_blender": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 400.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DashStart",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    },
+    {
+     "name": "DashEnd",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    }
+   ],
+   "notes": "ground dash right, 2 m root motion, hips open toward the travel"
+  },
+  {
+   "id": "blink_out",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "blink_out",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/blink_out.fbx",
+   "unreal_asset": "/Game/Operative/Anims/blink_out",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "BlinkTeleport",
+     "frame": 9,
+     "time_s": 0.3,
+     "data": {}
+    }
+   ],
+   "notes": "blink out: the body contracts into a compact crouch, the operative vanishes"
+  },
+  {
+   "id": "blink_in",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "blink_in",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/blink_in.fbx",
+   "unreal_asset": "/Game/Operative/Anims/blink_in",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "BlinkTeleport",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    }
+   ],
+   "notes": "blink in: the operative reappears out of the crouch, plants and settles to the ready stance"
+  },
+  {
+   "id": "melee_1",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "melee_1",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/melee_1.fbx",
+   "unreal_asset": "/Game/Operative/Anims/melee_1",
+   "frame_start": 0,
+   "frame_end": 28,
+   "frame_count": 29,
+   "sample_rate": 30,
+   "duration_s": 0.9333,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "BladeExtend",
+     "frame": 7,
+     "time_s": 0.24,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitStart",
+     "frame": 10,
+     "time_s": 0.33,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitEnd",
+     "frame": 14,
+     "time_s": 0.47,
+     "data": {}
+    },
+    {
+     "name": "MeleeRecovery",
+     "frame": 18,
+     "time_s": 0.6,
+     "data": {}
+    },
+    {
+     "name": "BladeRetract",
+     "frame": 25,
+     "time_s": 0.84,
+     "data": {}
+    }
+   ],
+   "notes": "diagonal forearm-blade slash, high right to low left, hips uncoil into it"
+  },
+  {
+   "id": "melee_2",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "melee_2",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/melee_2.fbx",
+   "unreal_asset": "/Game/Operative/Anims/melee_2",
+   "frame_start": 0,
+   "frame_end": 28,
+   "frame_count": 29,
+   "sample_rate": 30,
+   "duration_s": 0.9333,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "BladeExtend",
+     "frame": 6,
+     "time_s": 0.2,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitStart",
+     "frame": 9,
+     "time_s": 0.3,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitEnd",
+     "frame": 13,
+     "time_s": 0.44,
+     "data": {}
+    },
+    {
+     "name": "MeleeRecovery",
+     "frame": 17,
+     "time_s": 0.58,
+     "data": {}
+    },
+    {
+     "name": "BladeRetract",
+     "frame": 25,
+     "time_s": 0.84,
+     "data": {}
+    }
+   ],
+   "notes": "reverse forearm-blade slash, low left to high right, weight rolls front foot to back"
+  },
+  {
+   "id": "melee_3",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "melee_3",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/melee_3.fbx",
+   "unreal_asset": "/Game/Operative/Anims/melee_3",
+   "frame_start": 0,
+   "frame_end": 32,
+   "frame_count": 33,
+   "sample_rate": 30,
+   "duration_s": 1.0667,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "BladeExtend",
+     "frame": 8,
+     "time_s": 0.26,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitStart",
+     "frame": 10,
+     "time_s": 0.32,
+     "data": {}
+    },
+    {
+     "name": "MeleeHitEnd",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    },
+    {
+     "name": "MeleeRecovery",
+     "frame": 20,
+     "time_s": 0.68,
+     "data": {}
+    },
+    {
+     "name": "BladeRetract",
+     "frame": 29,
+     "time_s": 0.96,
+     "data": {}
+    }
+   ],
+   "notes": "committed forearm-blade finisher, overhead chop with forward weight shift and long follow-through"
+  },
+  {
+   "id": "ranged_fire",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "ranged_fire",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/ranged_fire.fbx",
+   "unreal_asset": "/Game/Operative/Anims/ranged_fire",
+   "frame_start": 0,
+   "frame_end": 12,
+   "frame_count": 13,
+   "sample_rate": 30,
+   "duration_s": 0.4,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "Muzzle",
+     "frame": 3,
+     "time_s": 0.11,
+     "data": {}
+    }
+   ],
+   "notes": "wrist-emitter single shot: raise, fire, recoil, recover; legs stay on the base stance"
+  },
+  {
+   "id": "ranged_burst",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "ranged_burst",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/ranged_burst.fbx",
+   "unreal_asset": "/Game/Operative/Anims/ranged_burst",
+   "frame_start": 0,
+   "frame_end": 22,
+   "frame_count": 23,
+   "sample_rate": 30,
+   "duration_s": 0.7333,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "Muzzle",
+     "frame": 4,
+     "time_s": 0.12,
+     "data": {}
+    },
+    {
+     "name": "Muzzle",
+     "frame": 9,
+     "time_s": 0.29,
+     "data": {}
+    },
+    {
+     "name": "Muzzle",
+     "frame": 14,
+     "time_s": 0.46,
+     "data": {}
+    }
+   ],
+   "notes": "three-shot wrist-emitter burst, one recoil per shot; legs stay on the base stance"
+  },
+  {
+   "id": "reload",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "reload",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/reload.fbx",
+   "unreal_asset": "/Game/Operative/Anims/reload",
+   "frame_start": 0,
+   "frame_end": 54,
+   "frame_count": 55,
+   "sample_rate": 30,
+   "duration_s": 1.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ReloadCellOut",
+     "frame": 14,
+     "time_s": 0.45,
+     "data": {}
+    },
+    {
+     "name": "ReloadCellIn",
+     "frame": 39,
+     "time_s": 1.3,
+     "data": {}
+    }
+   ],
+   "notes": "right-forearm power cell swap: the left palm grips the cell, pulls it out, seats it back"
+  },
+  {
+   "id": "cast_directional",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "cast_directional",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/cast_directional.fbx",
+   "unreal_asset": "/Game/Operative/Anims/cast_directional",
+   "frame_start": 0,
+   "frame_end": 27,
+   "frame_count": 28,
+   "sample_rate": 30,
+   "duration_s": 0.9,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "CastRelease",
+     "frame": 17,
+     "time_s": 0.58,
+     "data": {}
+    }
+   ],
+   "notes": "directional cast: charge at the right hip, release with an open palm towards the target"
+  },
+  {
+   "id": "cast_ground",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "cast_ground",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/cast_ground.fbx",
+   "unreal_asset": "/Game/Operative/Anims/cast_ground",
+   "frame_start": 0,
+   "frame_end": 36,
+   "frame_count": 37,
+   "sample_rate": 30,
+   "duration_s": 1.2,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "CastRelease",
+     "frame": 16,
+     "time_s": 0.55,
+     "data": {}
+    },
+    {
+     "name": "CastImpact",
+     "frame": 21,
+     "time_s": 0.7,
+     "data": {}
+    }
+   ],
+   "notes": "ground cast: fold over, point the palm at the ground, release, then take the impact"
+  },
+  {
+   "id": "cast_self",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "cast_self",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/cast_self.fbx",
+   "unreal_asset": "/Game/Operative/Anims/cast_self",
+   "frame_start": 0,
+   "frame_end": 26,
+   "frame_count": 27,
+   "sample_rate": 30,
+   "duration_s": 0.8667,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "CastRelease",
+     "frame": 16,
+     "time_s": 0.54,
+     "data": {}
+    }
+   ],
+   "notes": "self cast: both hands gather at the chest core and burst outwards"
+  },
+  {
+   "id": "channel_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "channel_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/channel_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/channel_start",
+   "frame_start": 0,
+   "frame_end": 18,
+   "frame_count": 19,
+   "sample_rate": 30,
+   "duration_s": 0.6,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChannelStart",
+     "frame": 15,
+     "time_s": 0.5,
+     "data": {}
+    }
+   ],
+   "notes": "channel start: the right emitter comes up and levels, the body squares and braces"
+  },
+  {
+   "id": "channel_loop",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "channel_loop",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/channel_loop.fbx",
+   "unreal_asset": "/Game/Operative/Anims/channel_loop",
+   "frame_start": 0,
+   "frame_end": 36,
+   "frame_count": 37,
+   "sample_rate": 30,
+   "duration_s": 1.2,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "channel loop: the beam is sustained, the body holds with a slow drift and a micro tremor"
+  },
+  {
+   "id": "channel_end",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "channel_end",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/channel_end.fbx",
+   "unreal_asset": "/Game/Operative/Anims/channel_end",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChannelEnd",
+     "frame": 4,
+     "time_s": 0.133,
+     "data": {}
+    }
+   ],
+   "notes": "channel end: the emitter is closed deliberately, the arms drop back to the guard"
+  },
+  {
+   "id": "channel_interrupt",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "channel_interrupt",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/channel_interrupt.fbx",
+   "unreal_asset": "/Game/Operative/Anims/channel_interrupt",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChannelInterrupt",
+     "frame": 2,
+     "time_s": 0.067,
+     "data": {}
+    }
+   ],
+   "notes": "channel interrupt: the beam is broken off, the body is jolted and stumbles back to control"
+  },
+  {
+   "id": "charge_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "charge_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/charge_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/charge_start",
+   "frame_start": 0,
+   "frame_end": 18,
+   "frame_count": 19,
+   "sample_rate": 30,
+   "duration_s": 0.6,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChargeStart",
+     "frame": 4,
+     "time_s": 0.12,
+     "data": {}
+    }
+   ],
+   "notes": "charge start: the body compresses and the hands close around the gathering core"
+  },
+  {
+   "id": "charge_hold",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "charge_hold",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/charge_hold.fbx",
+   "unreal_asset": "/Game/Operative/Anims/charge_hold",
+   "frame_start": 0,
+   "frame_end": 30,
+   "frame_count": 31,
+   "sample_rate": 30,
+   "duration_s": 1.0,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChargeFull",
+     "frame": 0,
+     "time_s": 0.0,
+     "data": {}
+    }
+   ],
+   "notes": "charge hold loop: the core is held full, the body breathes and trembles"
+  },
+  {
+   "id": "charge_release",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "charge_release",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/charge_release.fbx",
+   "unreal_asset": "/Game/Operative/Anims/charge_release",
+   "frame_start": 0,
+   "frame_end": 22,
+   "frame_count": 23,
+   "sample_rate": 30,
+   "duration_s": 0.7333,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChargeRelease",
+     "frame": 8,
+     "time_s": 0.26,
+     "data": {}
+    }
+   ],
+   "notes": "charge release: the coil uncoils, the hands drive the energy forward, the weight shifts"
+  },
+  {
+   "id": "charge_cancel",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "charge_cancel",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/charge_cancel.fbx",
+   "unreal_asset": "/Game/Operative/Anims/charge_cancel",
+   "frame_start": 0,
+   "frame_end": 13,
+   "frame_count": 14,
+   "sample_rate": 30,
+   "duration_s": 0.4333,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "ChargeCancel",
+     "frame": 2,
+     "time_s": 0.08,
+     "data": {}
+    }
+   ],
+   "notes": "charge cancel: the stored charge is let go, the hands open and the guard is recovered"
+  },
+  {
+   "id": "deploy",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "deploy",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/deploy.fbx",
+   "unreal_asset": "/Game/Operative/Anims/deploy",
+   "frame_start": 0,
+   "frame_end": 45,
+   "frame_count": 46,
+   "sample_rate": 30,
+   "duration_s": 1.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DeployAttach",
+     "frame": 9,
+     "time_s": 0.3,
+     "data": {}
+    },
+    {
+     "name": "DeployRelease",
+     "frame": 26,
+     "time_s": 0.86,
+     "data": {}
+    }
+   ],
+   "notes": "deploy: the beacon is taken from the hip dock, carried forward and set down on the ground"
+  },
+  {
+   "id": "uplink_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "uplink_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/uplink_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/uplink_start",
+   "frame_start": 0,
+   "frame_end": 15,
+   "frame_count": 16,
+   "sample_rate": 30,
+   "duration_s": 0.5,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "UplinkStart",
+     "frame": 5,
+     "time_s": 0.16,
+     "data": {}
+    }
+   ],
+   "notes": "uplink start: the body straightens, the right hand goes to the ear, the left hand starts tapping"
+  },
+  {
+   "id": "uplink_loop",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "uplink_loop",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/uplink_loop.fbx",
+   "unreal_asset": "/Game/Operative/Anims/uplink_loop",
+   "frame_start": 0,
+   "frame_end": 42,
+   "frame_count": 43,
+   "sample_rate": 30,
+   "duration_s": 1.4,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "uplink loop: the comms pose is held, the index finger taps, the body breathes"
+  },
+  {
+   "id": "uplink_end",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "uplink_end",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/uplink_end.fbx",
+   "unreal_asset": "/Game/Operative/Anims/uplink_end",
+   "frame_start": 0,
+   "frame_end": 12,
+   "frame_count": 13,
+   "sample_rate": 30,
+   "duration_s": 0.4,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "UplinkEnd",
+     "frame": 2,
+     "time_s": 0.08,
+     "data": {}
+    }
+   ],
+   "notes": "uplink end: the hand comes off the ear, the head nods, the call is answered"
+  },
+  {
+   "id": "uplink_cancel",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "uplink_cancel",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/uplink_cancel.fbx",
+   "unreal_asset": "/Game/Operative/Anims/uplink_cancel",
+   "frame_start": 0,
+   "frame_end": 12,
+   "frame_count": 13,
+   "sample_rate": 30,
+   "duration_s": 0.4,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "UplinkCancel",
+     "frame": 2,
+     "time_s": 0.06,
+     "data": {}
+    }
+   ],
+   "notes": "uplink cancel: the hand is pulled off the ear, the head shakes it off, control returns"
+  },
+  {
+   "id": "hit_f",
+   "form": "additive",
+   "root_motion": "in_place",
+   "source_action": "hit_f",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/hit_f.fbx",
+   "unreal_asset": "/Game/Operative/Anims/hit_f",
+   "frame_start": 0,
+   "frame_end": 9,
+   "frame_count": 10,
+   "sample_rate": 30,
+   "duration_s": 0.3,
+   "loop": false,
+   "layer": "additive",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": "additive_base",
+   "events": [],
+   "notes": "additive reaction to a hit from the front: torso driven back, arms flinch up"
+  },
+  {
+   "id": "hit_b",
+   "form": "additive",
+   "root_motion": "in_place",
+   "source_action": "hit_b",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/hit_b.fbx",
+   "unreal_asset": "/Game/Operative/Anims/hit_b",
+   "frame_start": 0,
+   "frame_end": 9,
+   "frame_count": 10,
+   "sample_rate": 30,
+   "duration_s": 0.3,
+   "loop": false,
+   "layer": "additive",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": "additive_base",
+   "events": [],
+   "notes": "additive reaction to a hit from the back: torso folds forward, arms fly out"
+  },
+  {
+   "id": "hit_l",
+   "form": "additive",
+   "root_motion": "in_place",
+   "source_action": "hit_l",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/hit_l.fbx",
+   "unreal_asset": "/Game/Operative/Anims/hit_l",
+   "frame_start": 0,
+   "frame_end": 9,
+   "frame_count": 10,
+   "sample_rate": 30,
+   "duration_s": 0.3,
+   "loop": false,
+   "layer": "additive",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": "additive_base",
+   "events": [],
+   "notes": "additive reaction to a hit from the character's left: body shoved right, chest twists away"
+  },
+  {
+   "id": "hit_r",
+   "form": "additive",
+   "root_motion": "in_place",
+   "source_action": "hit_r",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/hit_r.fbx",
+   "unreal_asset": "/Game/Operative/Anims/hit_r",
+   "frame_start": 0,
+   "frame_end": 9,
+   "frame_count": 10,
+   "sample_rate": 30,
+   "duration_s": 0.3,
+   "loop": false,
+   "layer": "additive",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": "additive_base",
+   "events": [],
+   "notes": "additive reaction to a hit from the character's right: body shoved left, chest twists away"
+  },
+  {
+   "id": "stun_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "stun_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/stun_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/stun_start",
+   "frame_start": 0,
+   "frame_end": 33,
+   "frame_count": 34,
+   "sample_rate": 30,
+   "duration_s": 1.1,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "StunEnter",
+     "frame": 33,
+     "time_s": 1.1,
+     "data": {}
+    }
+   ],
+   "notes": "control lost: impact jolt, knees buckle, the body slumps into the stun stance"
+  },
+  {
+   "id": "stun_loop",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "stun_loop",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/stun_loop.fbx",
+   "unreal_asset": "/Game/Operative/Anims/stun_loop",
+   "frame_start": 0,
+   "frame_end": 72,
+   "frame_count": 73,
+   "sample_rate": 30,
+   "duration_s": 2.4,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "stunned: disoriented stance, dazed face, slow sway and breathing"
+  },
+  {
+   "id": "stun_end",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "stun_end",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/stun_end.fbx",
+   "unreal_asset": "/Game/Operative/Anims/stun_end",
+   "frame_start": 0,
+   "frame_end": 30,
+   "frame_count": 31,
+   "sample_rate": 30,
+   "duration_s": 1.0,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "StunEnd",
+     "frame": 30,
+     "time_s": 1.0,
+     "data": {}
+    }
+   ],
+   "notes": "regain control: the head clears, the torso straightens, the feet stay planted"
+  },
+  {
+   "id": "knockback",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "knockback",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/knockback.fbx",
+   "unreal_asset": "/Game/Operative/Anims/knockback",
+   "frame_start": 0,
+   "frame_end": 33,
+   "frame_count": 34,
+   "sample_rate": 30,
+   "duration_s": 1.1,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "KnockbackImpact",
+     "frame": 3,
+     "time_s": 0.1,
+     "data": {}
+    }
+   ],
+   "notes": "forced backward travel: impact arch, feet skid and re-plant, stagger recovery"
+  },
+  {
+   "id": "knockup_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "knockup_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/knockup_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/knockup_start",
+   "frame_start": 0,
+   "frame_end": 27,
+   "frame_count": 28,
+   "sample_rate": 30,
+   "duration_s": 0.9,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "KnockupLaunch",
+     "frame": 2,
+     "time_s": 0.08,
+     "data": {}
+    }
+   ],
+   "notes": "forced launch: struck and lifted, no anticipation crouch, body leaves the floor"
+  },
+  {
+   "id": "knockup_air",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "knockup_air",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/knockup_air.fbx",
+   "unreal_asset": "/Game/Operative/Anims/knockup_air",
+   "frame_start": 0,
+   "frame_end": 36,
+   "frame_count": 37,
+   "sample_rate": 30,
+   "duration_s": 1.2,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "helpless airborne: limp arch, arms and legs drifting, dazed face"
+  },
+  {
+   "id": "knockdown_front",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "knockdown_front",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/knockdown_front.fbx",
+   "unreal_asset": "/Game/Operative/Anims/knockdown_front",
+   "frame_start": 0,
+   "frame_end": 54,
+   "frame_count": 55,
+   "sample_rate": 30,
+   "duration_s": 1.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "KnockdownImpact",
+     "frame": 5,
+     "time_s": 0.16,
+     "data": {}
+    }
+   ],
+   "notes": "hit from the front: the body pitches forward, the hands slap the floor, lands face down"
+  },
+  {
+   "id": "knockdown_back",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "knockdown_back",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/knockdown_back.fbx",
+   "unreal_asset": "/Game/Operative/Anims/knockdown_back",
+   "frame_start": 0,
+   "frame_end": 54,
+   "frame_count": 55,
+   "sample_rate": 30,
+   "duration_s": 1.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "KnockdownImpact",
+     "frame": 5,
+     "time_s": 0.16,
+     "data": {}
+    }
+   ],
+   "notes": "hit from behind: the body is thrown backward and lands face up"
+  },
+  {
+   "id": "prone_front",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "prone_front",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/prone_front.fbx",
+   "unreal_asset": "/Game/Operative/Anims/prone_front",
+   "frame_start": 0,
+   "frame_end": 72,
+   "frame_count": 73,
+   "sample_rate": 30,
+   "duration_s": 2.4,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "lying face down: shallow breathing, a slow head shift and finger twitch"
+  },
+  {
+   "id": "prone_back",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "prone_back",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/prone_back.fbx",
+   "unreal_asset": "/Game/Operative/Anims/prone_back",
+   "frame_start": 0,
+   "frame_end": 72,
+   "frame_count": 73,
+   "sample_rate": 30,
+   "duration_s": 2.4,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "lying face up: slow chest breathing, a drifting hand and eyelid movement"
+  },
+  {
+   "id": "getup_front",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "getup_front",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/getup_front.fbx",
+   "unreal_asset": "/Game/Operative/Anims/getup_front",
+   "frame_start": 0,
+   "frame_end": 69,
+   "frame_count": 70,
+   "sample_rate": 30,
+   "duration_s": 2.3,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "GetupComplete",
+     "frame": 69,
+     "time_s": 2.3,
+     "data": {}
+    }
+   ],
+   "notes": "rise from face down: hands press the floor, a knee comes under, the feet plant, stand up"
+  },
+  {
+   "id": "getup_back",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "getup_back",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/getup_back.fbx",
+   "unreal_asset": "/Game/Operative/Anims/getup_back",
+   "frame_start": 0,
+   "frame_end": 69,
+   "frame_count": 70,
+   "sample_rate": 30,
+   "duration_s": 2.3,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "GetupComplete",
+     "frame": 69,
+     "time_s": 2.3,
+     "data": {}
+    }
+   ],
+   "notes": "rise from face up: the knees tuck in, the torso curls up, the hands push on the thighs, stand up"
+  },
+  {
+   "id": "sleep_start",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "sleep_start",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/sleep_start.fbx",
+   "unreal_asset": "/Game/Operative/Anims/sleep_start",
+   "frame_start": 0,
+   "frame_end": 54,
+   "frame_count": 55,
+   "sample_rate": 30,
+   "duration_s": 1.8,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "SleepEnter",
+     "frame": 54,
+     "time_s": 1.8,
+     "data": {}
+    }
+   ],
+   "notes": "fall asleep: the knees buckle, the body sinks to the floor and reclines"
+  },
+  {
+   "id": "sleep_loop",
+   "form": "loop",
+   "root_motion": "in_place",
+   "source_action": "sleep_loop",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/sleep_loop.fbx",
+   "unreal_asset": "/Game/Operative/Anims/sleep_loop",
+   "frame_start": 0,
+   "frame_end": 90,
+   "frame_count": 91,
+   "sample_rate": 30,
+   "duration_s": 3.0,
+   "loop": true,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "asleep on the floor: slow chest breathing, a drifting hand and a soft face"
+  },
+  {
+   "id": "sleep_end",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "sleep_end",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/sleep_end.fbx",
+   "unreal_asset": "/Game/Operative/Anims/sleep_end",
+   "frame_start": 0,
+   "frame_end": 69,
+   "frame_count": 70,
+   "sample_rate": 30,
+   "duration_s": 2.3,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "SleepExit",
+     "frame": 69,
+     "time_s": 2.3,
+     "data": {}
+    }
+   ],
+   "notes": "wake up: the eyes open, the head lifts, the body rolls up and stands"
+  },
+  {
+   "id": "death_front",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "death_front",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/death_front.fbx",
+   "unreal_asset": "/Game/Operative/Anims/death_front",
+   "frame_start": 0,
+   "frame_end": 66,
+   "frame_count": 67,
+   "sample_rate": 30,
+   "duration_s": 2.2,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DeathImpact",
+     "frame": 6,
+     "time_s": 0.2,
+     "data": {}
+    }
+   ],
+   "notes": "front impact death: the body is punched, folds forward and lands face down"
+  },
+  {
+   "id": "death_back",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "death_back",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/death_back.fbx",
+   "unreal_asset": "/Game/Operative/Anims/death_back",
+   "frame_start": 0,
+   "frame_end": 66,
+   "frame_count": 67,
+   "sample_rate": 30,
+   "duration_s": 2.2,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "DeathImpact",
+     "frame": 6,
+     "time_s": 0.2,
+     "data": {}
+    }
+   ],
+   "notes": "rear impact death: the body is thrown back and lands face up, rolled on its side"
+  },
+  {
+   "id": "dead_front",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "dead_front",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dead_front.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dead_front",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "held final pose of death_front"
+  },
+  {
+   "id": "dead_back",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "dead_back",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dead_back.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dead_back",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "held final pose of death_back"
+  },
+  {
+   "id": "respawn",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "respawn",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/respawn.fbx",
+   "unreal_asset": "/Game/Operative/Anims/respawn",
+   "frame_start": 0,
+   "frame_end": 63,
+   "frame_count": 64,
+   "sample_rate": 30,
+   "duration_s": 2.1,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "RespawnDone",
+     "frame": 57,
+     "time_s": 1.9,
+     "data": {}
+    }
+   ],
+   "notes": "reconstruct and activate: a dormant crouch unfolds into the ready stance"
+  },
+  {
+   "id": "greet",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "greet",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/greet.fbx",
+   "unreal_asset": "/Game/Operative/Anims/greet",
+   "frame_start": 0,
+   "frame_end": 66,
+   "frame_count": 67,
+   "sample_rate": 30,
+   "duration_s": 2.2,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "EmotePeak",
+     "frame": 31,
+     "time_s": 1.02,
+     "data": {}
+    }
+   ],
+   "notes": "raised-hand two-finger wave with a nod and a warm face; feet stay planted"
+  },
+  {
+   "id": "victory",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "victory",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/victory.fbx",
+   "unreal_asset": "/Game/Operative/Anims/victory",
+   "frame_start": 0,
+   "frame_end": 72,
+   "frame_count": 73,
+   "sample_rate": 30,
+   "duration_s": 2.4,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "EmotePeak",
+     "frame": 26,
+     "time_s": 0.85,
+     "data": {}
+    }
+   ],
+   "notes": "confident fist pump with a readable smile; feet stay planted"
+  },
+  {
+   "id": "defeat",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "defeat",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/defeat.fbx",
+   "unreal_asset": "/Game/Operative/Anims/defeat",
+   "frame_start": 0,
+   "frame_end": 78,
+   "frame_count": 79,
+   "sample_rate": 30,
+   "duration_s": 2.6,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "EmotePeak",
+     "frame": 34,
+     "time_s": 1.15,
+     "data": {}
+    }
+   ],
+   "notes": "disappointment: the shoulders drop, the head goes down, a hand to the face"
+  },
+  {
+   "id": "dialogue",
+   "form": "one_shot",
+   "root_motion": "in_place",
+   "source_action": "dialogue",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/dialogue.fbx",
+   "unreal_asset": "/Game/Operative/Anims/dialogue",
+   "frame_start": 0,
+   "frame_end": 438,
+   "frame_count": 439,
+   "sample_rate": 30,
+   "duration_s": 14.6,
+   "loop": false,
+   "layer": "full_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [
+    {
+     "name": "SpeechWord",
+     "frame": 3,
+     "time_s": 0.091,
+     "data": {
+      "word": "Operative",
+      "index": 0
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 21,
+     "time_s": 0.7,
+     "data": {
+      "word": "online",
+      "index": 1
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 53,
+     "time_s": 1.768,
+     "data": {
+      "word": "I'm",
+      "index": 2
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 58,
+     "time_s": 1.937,
+     "data": {
+      "word": "holding",
+      "index": 3
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 69,
+     "time_s": 2.316,
+     "data": {
+      "word": "the",
+      "index": 4
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 71,
+     "time_s": 2.366,
+     "data": {
+      "word": "east",
+      "index": 5
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 86,
+     "time_s": 2.865,
+     "data": {
+      "word": "lane",
+      "index": 6
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 111,
+     "time_s": 3.693,
+     "data": {
+      "word": "Keep",
+      "index": 7
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 120,
+     "time_s": 4.003,
+     "data": {
+      "word": "the",
+      "index": 8
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 124,
+     "time_s": 4.132,
+     "data": {
+      "word": "relay",
+      "index": 9
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 137,
+     "time_s": 4.561,
+     "data": {
+      "word": "dark",
+      "index": 10
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 155,
+     "time_s": 5.16,
+     "data": {
+      "word": "and",
+      "index": 11
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 159,
+     "time_s": 5.29,
+     "data": {
+      "word": "I",
+      "index": 12
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 163,
+     "time_s": 5.429,
+     "data": {
+      "word": "will",
+      "index": 13
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 167,
+     "time_s": 5.569,
+     "data": {
+      "word": "stabilize",
+      "index": 14
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 190,
+     "time_s": 6.317,
+     "data": {
+      "word": "the",
+      "index": 15
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 193,
+     "time_s": 6.417,
+     "data": {
+      "word": "network",
+      "index": 16
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 208,
+     "time_s": 6.936,
+     "data": {
+      "word": "before",
+      "index": 17
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 218,
+     "time_s": 7.265,
+     "data": {
+      "word": "they",
+      "index": 18
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 223,
+     "time_s": 7.445,
+     "data": {
+      "word": "trace",
+      "index": 19
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 235,
+     "time_s": 7.844,
+     "data": {
+      "word": "us",
+      "index": 20
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 266,
+     "time_s": 8.861,
+     "data": {
+      "word": "If",
+      "index": 21
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 271,
+     "time_s": 9.021,
+     "data": {
+      "word": "the",
+      "index": 22
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 273,
+     "time_s": 9.111,
+     "data": {
+      "word": "signal",
+      "index": 23
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 284,
+     "time_s": 9.45,
+     "data": {
+      "word": "drops",
+      "index": 24
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 305,
+     "time_s": 10.179,
+     "data": {
+      "word": "fall",
+      "index": 25
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 313,
+     "time_s": 10.438,
+     "data": {
+      "word": "back",
+      "index": 26
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 327,
+     "time_s": 10.887,
+     "data": {
+      "word": "to",
+      "index": 27
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 329,
+     "time_s": 10.967,
+     "data": {
+      "word": "my",
+      "index": 28
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 336,
+     "time_s": 11.206,
+     "data": {
+      "word": "beacon",
+      "index": 29
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 358,
+     "time_s": 11.935,
+     "data": {
+      "word": "Understood",
+      "index": 30
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 387,
+     "time_s": 12.902,
+     "data": {
+      "word": "Good",
+      "index": 31
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 406,
+     "time_s": 13.521,
+     "data": {
+      "word": "Let's",
+      "index": 32
+     }
+    },
+    {
+     "name": "SpeechWord",
+     "frame": 414,
+     "time_s": 13.81,
+     "data": {
+      "word": "move",
+      "index": 33
+     }
+    }
+   ],
+   "notes": "spoken performance: phone-driven lip sync, calm -> urgent shift at 8.861 s, seven body beats, feet planted"
+  },
+  {
+   "id": "aim_down_left",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_down_left",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_down_left.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_down_left",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_down_center",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_down_center",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_down_center.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_down_center",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_down_right",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_down_right",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_down_right.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_down_right",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_level_left",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_level_left",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_level_left.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_level_left",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_level_center",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_level_center",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_level_center.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_level_center",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_level_right",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_level_right",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_level_right.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_level_right",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_up_left",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_up_left",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_up_left.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_up_left",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_up_center",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_up_center",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_up_center.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_up_center",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  },
+  {
+   "id": "aim_up_right",
+   "form": "pose",
+   "root_motion": "in_place",
+   "source_action": "aim_up_right",
+   "source_file": "source/Operative.blend",
+   "export_file": "export/animations/aim_up_right.fbx",
+   "unreal_asset": "/Game/Operative/Anims/aim_up_right",
+   "frame_start": 0,
+   "frame_end": 0,
+   "frame_count": 1,
+   "sample_rate": 30,
+   "duration_s": 0.0,
+   "loop": false,
+   "layer": "upper_body",
+   "root_distance_m": 0.0,
+   "root_direction_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nominal_speed_cm_s": 0.0,
+   "playback_rate_range": [
+    0.5,
+    1.5
+   ],
+   "blend_in_s": 0.15,
+   "blend_out_s": 0.2,
+   "entry_state": "any",
+   "exit_state": "any",
+   "additive_base": null,
+   "events": [],
+   "notes": "calibrated aim pose: emitter on target, base legs, stable wrists and shoulders"
+  }
+ ]
+}

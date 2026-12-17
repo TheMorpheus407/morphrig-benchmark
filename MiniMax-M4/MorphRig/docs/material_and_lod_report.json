@@ -1,0 +1,256 @@
+{
+ "schema": "morphrig.materials/1",
+ "material_slots": [
+  "Skin",
+  "Suit",
+  "Armor",
+  "Hair",
+  "Eyes"
+ ],
+ "textures": [
+  {
+   "file": "source/textures/T_Skin_BC.png",
+   "material": "Skin",
+   "map": "BC",
+   "size": 2048,
+   "png_bytes": 1865594,
+   "compressed_bytes_est": 2796202,
+   "uv_coverage": 0.7791
+  },
+  {
+   "file": "source/textures/T_Skin_ORM.png",
+   "material": "Skin",
+   "map": "ORM",
+   "size": 2048,
+   "png_bytes": 1386508,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Skin_N.png",
+   "material": "Skin",
+   "map": "N",
+   "size": 2048,
+   "png_bytes": 2737642,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Skin_E.png",
+   "material": "Skin",
+   "map": "E",
+   "size": 2048,
+   "png_bytes": 4145,
+   "compressed_bytes_est": 2796202
+  },
+  {
+   "file": "source/textures/T_Suit_BC.png",
+   "material": "Suit",
+   "map": "BC",
+   "size": 2048,
+   "png_bytes": 2731212,
+   "compressed_bytes_est": 2796202,
+   "uv_coverage": 0.8426
+  },
+  {
+   "file": "source/textures/T_Suit_ORM.png",
+   "material": "Suit",
+   "map": "ORM",
+   "size": 2048,
+   "png_bytes": 1088771,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Suit_N.png",
+   "material": "Suit",
+   "map": "N",
+   "size": 2048,
+   "png_bytes": 5438389,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Suit_E.png",
+   "material": "Suit",
+   "map": "E",
+   "size": 2048,
+   "png_bytes": 21246,
+   "compressed_bytes_est": 2796202
+  },
+  {
+   "file": "source/textures/T_Armor_BC.png",
+   "material": "Armor",
+   "map": "BC",
+   "size": 2048,
+   "png_bytes": 681038,
+   "compressed_bytes_est": 2796202,
+   "uv_coverage": 0.6031
+  },
+  {
+   "file": "source/textures/T_Armor_ORM.png",
+   "material": "Armor",
+   "map": "ORM",
+   "size": 2048,
+   "png_bytes": 1077344,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Armor_N.png",
+   "material": "Armor",
+   "map": "N",
+   "size": 2048,
+   "png_bytes": 974747,
+   "compressed_bytes_est": 5592405
+  },
+  {
+   "file": "source/textures/T_Armor_E.png",
+   "material": "Armor",
+   "map": "E",
+   "size": 2048,
+   "png_bytes": 6790,
+   "compressed_bytes_est": 2796202
+  },
+  {
+   "file": "source/textures/T_Hair_BC.png",
+   "material": "Hair",
+   "map": "BC",
+   "size": 1024,
+   "png_bytes": 239351,
+   "compressed_bytes_est": 699050,
+   "uv_coverage": 0.7092
+  },
+  {
+   "file": "source/textures/T_Hair_ORM.png",
+   "material": "Hair",
+   "map": "ORM",
+   "size": 1024,
+   "png_bytes": 186383,
+   "compressed_bytes_est": 1398101
+  },
+  {
+   "file": "source/textures/T_Hair_N.png",
+   "material": "Hair",
+   "map": "N",
+   "size": 1024,
+   "png_bytes": 297998,
+   "compressed_bytes_est": 1398101
+  },
+  {
+   "file": "source/textures/T_Hair_E.png",
+   "material": "Hair",
+   "map": "E",
+   "size": 1024,
+   "png_bytes": 1097,
+   "compressed_bytes_est": 699050
+  },
+  {
+   "file": "source/textures/T_Eyes_BC.png",
+   "material": "Eyes",
+   "map": "BC",
+   "size": 1024,
+   "png_bytes": 138128,
+   "compressed_bytes_est": 699050,
+   "uv_coverage": 0.6585
+  },
+  {
+   "file": "source/textures/T_Eyes_ORM.png",
+   "material": "Eyes",
+   "map": "ORM",
+   "size": 1024,
+   "png_bytes": 42463,
+   "compressed_bytes_est": 1398101
+  },
+  {
+   "file": "source/textures/T_Eyes_N.png",
+   "material": "Eyes",
+   "map": "N",
+   "size": 1024,
+   "png_bytes": 5572,
+   "compressed_bytes_est": 1398101
+  },
+  {
+   "file": "source/textures/T_Eyes_E.png",
+   "material": "Eyes",
+   "map": "E",
+   "size": 1024,
+   "png_bytes": 7493,
+   "compressed_bytes_est": 699050
+  },
+  {
+   "file": "source/textures/T_Accent_Icon.png",
+   "material": "Team",
+   "map": "Icon",
+   "size": 256,
+   "png_bytes": 2333,
+   "compressed_bytes_est": 43690
+  },
+  {
+   "file": "source/textures/T_Accent_Icon_B.png",
+   "material": "Team",
+   "map": "Icon",
+   "size": 256,
+   "png_bytes": 8661,
+   "compressed_bytes_est": 43690
+  }
+ ],
+ "texture_memory_estimate_mb": 56.0,
+ "texture_convention": {
+  "BC": "sRGB base colour",
+  "ORM": "R=ambient occlusion, G=roughness, B=metallic (linear)",
+  "N": "tangent space, OpenGL (+Y = +V); flip green on Unreal import",
+  "E": "emissive mask (linear), multiplied by the team accent colour"
+ },
+ "deformation_bones": 91,
+ "exported_bones": 102,
+ "face_bones": 22,
+ "face_channels": 31,
+ "lods": [
+  {
+   "level": 0,
+   "object": "LOD0_Operative",
+   "triangles": 26640,
+   "vertices": 13835,
+   "budget": 80000,
+   "within_budget": true,
+   "max_influences": 5
+  },
+  {
+   "level": 1,
+   "object": "LOD1_Operative",
+   "triangles": 13866,
+   "vertices": 7354,
+   "budget": 40000,
+   "within_budget": true,
+   "max_influences": 5
+  },
+  {
+   "level": 2,
+   "object": "LOD2_Operative",
+   "triangles": 8975,
+   "vertices": 4842,
+   "budget": 20000,
+   "within_budget": true,
+   "max_influences": 5
+  }
+ ],
+ "props": [
+  {
+   "object": "SM_Cell",
+   "socket": "socket_cell",
+   "triangles": 160,
+   "pivot_blender": [
+    -0.47826889297716446,
+    0.02,
+    1.1723918677533351
+   ]
+  },
+  {
+   "object": "SM_Beacon",
+   "socket": "socket_beacon_dock",
+   "triangles": 368,
+   "pivot_blender": [
+    0.178,
+    0.02,
+    0.955
+   ]
+  }
+ ],
+ "missing_clips": []
+}

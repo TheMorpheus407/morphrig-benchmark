@@ -1,0 +1,3 @@
+a50cb45f355b7af1f6d758c1b360717877ba0a398cc8cbe6d2a7a3a26e225992  piper_linux_x86_64.tar.gz
+6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22  voices/en_US-ljspeech-medium/en_US-ljspeech-medium.onnx
+141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860  voices/en_US-ljspeech-medium/en_US-ljspeech-medium.onnx.json

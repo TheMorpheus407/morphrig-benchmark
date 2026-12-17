@@ -1,0 +1,5 @@
+A
+// Design note (spec 9): an editor AnimBlueprint graph is not buildable from
+// scripts, so the whole controller is implemented in C++ as a UAnimInstance
+// subclass with a custom FAnimInstanceProxy that evaluates the clip set
+// itself.  See MorphRigAnimProxy.cpp for the blend graph.
