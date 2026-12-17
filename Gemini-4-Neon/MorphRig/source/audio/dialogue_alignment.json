@@ -1,0 +1,1498 @@
+{
+  "audio_file": "source/audio/dialogue.wav",
+  "transcript_file": "source/audio/dialogue.txt",
+  "transcript": "Relay three is drifting off-phase. Hold the center lane. Wait, feedback spike on the north trunk! Rerouting power through the backup conduit now. There! Signal locked, network stabilized. This sector is ours. Push forward on my mark.",
+  "sample_rate_hz": 44100,
+  "duration_seconds": 16.4106,
+  "fps": 30,
+  "total_frames": 492,
+  "voice_source": {
+    "engine": "piper-tts 1.4.2",
+    "model": "en_US-ljspeech-medium",
+    "dataset_license": "Public Domain (LJ Speech)",
+    "model_license": "MIT",
+    "phonemizer": "espeak-ng 1.52.0.1 (--ipa=1) + acoustic RMS energy alignment"
+  },
+  "viseme_inventory": [
+    "vis_sil",
+    "vis_PP",
+    "vis_FF",
+    "vis_TH",
+    "vis_DD",
+    "vis_kk",
+    "vis_CH",
+    "vis_SS",
+    "vis_RR",
+    "vis_AA",
+    "vis_EE",
+    "vis_OO"
+  ],
+  "phrases": [
+    {
+      "index": 0,
+      "text": "Relay three is drifting off-phase. Hold the center lane.",
+      "start": 0.35,
+      "end": 3.9073,
+      "emotion": "focus",
+      "gaze": "emitter_check",
+      "gesture": "hold_palm"
+    },
+    {
+      "index": 1,
+      "text": "Wait, feedback spike on the north trunk!",
+      "start": 4.2273,
+      "end": 6.365,
+      "emotion": "surprise",
+      "gaze": "look_left_alert",
+      "gesture": "alert_recoil"
+    },
+    {
+      "index": 2,
+      "text": "Rerouting power through the backup conduit now.",
+      "start": 6.645,
+      "end": 9.0577,
+      "emotion": "concern_sadness",
+      "gaze": "emitter_work",
+      "gesture": "console_swipe"
+    },
+    {
+      "index": 3,
+      "text": "There! Signal locked, network stabilized.",
+      "start": 9.3777,
+      "end": 12.4458,
+      "emotion": "joy_confidence",
+      "gaze": "camera_confident",
+      "gesture": "confirm_fist"
+    },
+    {
+      "index": 4,
+      "text": "This sector is ours. Push forward on my mark.",
+      "start": 12.7258,
+      "end": 15.7606,
+      "emotion": "joy_confidence",
+      "gaze": "camera_direct",
+      "gesture": "forward_point"
+    }
+  ],
+  "words": [
+    {
+      "word": "Relay",
+      "start": 0.37,
+      "end": 0.5895
+    },
+    {
+      "word": "three",
+      "start": 0.5975,
+      "end": 0.9295
+    },
+    {
+      "word": "is",
+      "start": 0.9423,
+      "end": 1.1181
+    },
+    {
+      "word": "drifting",
+      "start": 1.1816,
+      "end": 1.8525
+    },
+    {
+      "word": "off-phase.",
+      "start": 1.8639,
+      "end": 2.244
+    },
+    {
+      "word": "Hold",
+      "start": 2.5592,
+      "end": 2.8826
+    },
+    {
+      "word": "the",
+      "start": 2.8962,
+      "end": 3.1182
+    },
+    {
+      "word": "center",
+      "start": 3.1429,
+      "end": 3.5662
+    },
+    {
+      "word": "lane.",
+      "start": 3.5774,
+      "end": 3.87
+    },
+    {
+      "word": "Wait,",
+      "start": 4.2473,
+      "end": 4.5304
+    },
+    {
+      "word": "feedback",
+      "start": 4.7273,
+      "end": 5.191
+    },
+    {
+      "word": "spike",
+      "start": 5.1984,
+      "end": 5.4258
+    },
+    {
+      "word": "on",
+      "start": 5.4331,
+      "end": 5.5441
+    },
+    {
+      "word": "the",
+      "start": 5.5512,
+      "end": 5.6663
+    },
+    {
+      "word": "north",
+      "start": 5.6758,
+      "end": 5.8104
+    },
+    {
+      "word": "trunk!",
+      "start": 5.8526,
+      "end": 6.3273
+    },
+    {
+      "word": "Rerouting",
+      "start": 6.66,
+      "end": 7.0473
+    },
+    {
+      "word": "power",
+      "start": 7.0608,
+      "end": 7.3541
+    },
+    {
+      "word": "through",
+      "start": 7.3715,
+      "end": 7.7063
+    },
+    {
+      "word": "the",
+      "start": 7.7291,
+      "end": 7.8942
+    },
+    {
+      "word": "backup",
+      "start": 7.9011,
+      "end": 8.3335
+    },
+    {
+      "word": "conduit",
+      "start": 8.3436,
+      "end": 8.8242
+    },
+    {
+      "word": "now.",
+      "start": 8.8365,
+      "end": 9.005
+    },
+    {
+      "word": "There!",
+      "start": 9.3927,
+      "end": 9.5113
+    },
+    {
+      "word": "Signal",
+      "start": 9.6314,
+      "end": 10.0978
+    },
+    {
+      "word": "locked,",
+      "start": 10.1111,
+      "end": 10.3351
+    },
+    {
+      "word": "network",
+      "start": 10.4604,
+      "end": 11.5173
+    },
+    {
+      "word": "stabilized.",
+      "start": 11.5303,
+      "end": 12.4177
+    },
+    {
+      "word": "This",
+      "start": 12.7408,
+      "end": 12.9476
+    },
+    {
+      "word": "sector",
+      "start": 12.9615,
+      "end": 13.5268
+    },
+    {
+      "word": "is",
+      "start": 13.5419,
+      "end": 13.6919
+    },
+    {
+      "word": "ours.",
+      "start": 13.716,
+      "end": 14.2819
+    },
+    {
+      "word": "Push",
+      "start": 14.4644,
+      "end": 14.6586
+    },
+    {
+      "word": "forward",
+      "start": 14.667,
+      "end": 15.0562
+    },
+    {
+      "word": "on",
+      "start": 15.0768,
+      "end": 15.2235
+    },
+    {
+      "word": "my",
+      "start": 15.2379,
+      "end": 15.4026
+    },
+    {
+      "word": "mark.",
+      "start": 15.4132,
+      "end": 15.7358
+    }
+  ],
+  "phonemes": [
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 0.0,
+      "end": 0.35,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "Relay",
+      "start": 0.37,
+      "end": 0.4426,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "i",
+      "viseme": "vis_EE",
+      "word": "Relay",
+      "start": 0.4426,
+      "end": 0.498,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "l",
+      "viseme": "vis_DD",
+      "word": "Relay",
+      "start": 0.498,
+      "end": 0.5257,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "e\u026a",
+      "viseme": "vis_EE",
+      "word": "Relay",
+      "start": 0.5257,
+      "end": 0.5895,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u03b8",
+      "viseme": "vis_TH",
+      "word": "three",
+      "start": 0.5975,
+      "end": 0.6272,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "three",
+      "start": 0.6272,
+      "end": 0.7222,
+      "amplitude": 0.936
+    },
+    {
+      "phoneme": "i",
+      "viseme": "vis_EE",
+      "word": "three",
+      "start": 0.7222,
+      "end": 0.9295,
+      "amplitude": 0.486
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "is",
+      "start": 0.9423,
+      "end": 1.0415,
+      "amplitude": 0.712
+    },
+    {
+      "phoneme": "z",
+      "viseme": "vis_SS",
+      "word": "is",
+      "start": 1.0415,
+      "end": 1.1181,
+      "amplitude": 0.389
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "drifting",
+      "start": 1.1816,
+      "end": 1.2466,
+      "amplitude": 0.519
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "drifting",
+      "start": 1.2466,
+      "end": 1.4155,
+      "amplitude": 0.462
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "drifting",
+      "start": 1.4155,
+      "end": 1.5029,
+      "amplitude": 0.994
+    },
+    {
+      "phoneme": "f",
+      "viseme": "vis_FF",
+      "word": "drifting",
+      "start": 1.5029,
+      "end": 1.6434,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "drifting",
+      "start": 1.6434,
+      "end": 1.6805,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "drifting",
+      "start": 1.6805,
+      "end": 1.8029,
+      "amplitude": 0.542
+    },
+    {
+      "phoneme": "\u014b",
+      "viseme": "vis_kk",
+      "word": "drifting",
+      "start": 1.8029,
+      "end": 1.8525,
+      "amplitude": 0.851
+    },
+    {
+      "phoneme": "\u0254",
+      "viseme": "vis_OO",
+      "word": "off-phase.",
+      "start": 1.8639,
+      "end": 1.9521,
+      "amplitude": 0.857
+    },
+    {
+      "phoneme": "f",
+      "viseme": "vis_FF",
+      "word": "off-phase.",
+      "start": 1.9521,
+      "end": 2.0983,
+      "amplitude": 0.487
+    },
+    {
+      "phoneme": "f",
+      "viseme": "vis_FF",
+      "word": "off-phase.",
+      "start": 2.0983,
+      "end": 2.1282,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "e\u026a",
+      "viseme": "vis_EE",
+      "word": "off-phase.",
+      "start": 2.1282,
+      "end": 2.2,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "z",
+      "viseme": "vis_SS",
+      "word": "off-phase.",
+      "start": 2.2,
+      "end": 2.244,
+      "amplitude": 0.832
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 2.244,
+      "end": 2.5592,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "h",
+      "viseme": "vis_kk",
+      "word": "Hold",
+      "start": 2.5592,
+      "end": 2.77,
+      "amplitude": 0.385
+    },
+    {
+      "phoneme": "o\u028a",
+      "viseme": "vis_OO",
+      "word": "Hold",
+      "start": 2.77,
+      "end": 2.8211,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "l",
+      "viseme": "vis_DD",
+      "word": "Hold",
+      "start": 2.8211,
+      "end": 2.8495,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "Hold",
+      "start": 2.8495,
+      "end": 2.8826,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u00f0",
+      "viseme": "vis_TH",
+      "word": "the",
+      "start": 2.8962,
+      "end": 2.9961,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "\u0259",
+      "viseme": "vis_AA",
+      "word": "the",
+      "start": 2.9961,
+      "end": 3.1182,
+      "amplitude": 0.555
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "center",
+      "start": 3.1429,
+      "end": 3.1947,
+      "amplitude": 0.943
+    },
+    {
+      "phoneme": "\u025b",
+      "viseme": "vis_EE",
+      "word": "center",
+      "start": 3.1947,
+      "end": 3.3408,
+      "amplitude": 0.491
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "center",
+      "start": 3.3408,
+      "end": 3.3924,
+      "amplitude": 0.767
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "center",
+      "start": 3.3924,
+      "end": 3.4496,
+      "amplitude": 0.553
+    },
+    {
+      "phoneme": "\u025a",
+      "viseme": "vis_RR",
+      "word": "center",
+      "start": 3.4496,
+      "end": 3.5662,
+      "amplitude": 0.697
+    },
+    {
+      "phoneme": "l",
+      "viseme": "vis_DD",
+      "word": "lane.",
+      "start": 3.5774,
+      "end": 3.6176,
+      "amplitude": 0.972
+    },
+    {
+      "phoneme": "e\u026a",
+      "viseme": "vis_EE",
+      "word": "lane.",
+      "start": 3.6176,
+      "end": 3.7361,
+      "amplitude": 0.53
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "lane.",
+      "start": 3.7361,
+      "end": 3.87,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 3.9073,
+      "end": 4.2273,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "w",
+      "viseme": "vis_OO",
+      "word": "Wait,",
+      "start": 4.2473,
+      "end": 4.316,
+      "amplitude": 0.906
+    },
+    {
+      "phoneme": "e\u026a",
+      "viseme": "vis_EE",
+      "word": "Wait,",
+      "start": 4.316,
+      "end": 4.3811,
+      "amplitude": 0.964
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "Wait,",
+      "start": 4.3811,
+      "end": 4.5304,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 4.5304,
+      "end": 4.7273,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "f",
+      "viseme": "vis_FF",
+      "word": "feedback",
+      "start": 4.7273,
+      "end": 4.7849,
+      "amplitude": 0.484
+    },
+    {
+      "phoneme": "i",
+      "viseme": "vis_EE",
+      "word": "feedback",
+      "start": 4.7849,
+      "end": 4.885,
+      "amplitude": 0.868
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "feedback",
+      "start": 4.885,
+      "end": 4.9155,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "b",
+      "viseme": "vis_PP",
+      "word": "feedback",
+      "start": 4.9155,
+      "end": 4.9828,
+      "amplitude": 0.484
+    },
+    {
+      "phoneme": "\u00e6",
+      "viseme": "vis_AA",
+      "word": "feedback",
+      "start": 4.9828,
+      "end": 5.1122,
+      "amplitude": 0.439
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "feedback",
+      "start": 5.1122,
+      "end": 5.191,
+      "amplitude": 0.702
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "spike",
+      "start": 5.1984,
+      "end": 5.2244,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "p",
+      "viseme": "vis_PP",
+      "word": "spike",
+      "start": 5.2244,
+      "end": 5.2545,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "a\u026a",
+      "viseme": "vis_AA",
+      "word": "spike",
+      "start": 5.2545,
+      "end": 5.4003,
+      "amplitude": 0.431
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "spike",
+      "start": 5.4003,
+      "end": 5.4258,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0254",
+      "viseme": "vis_OO",
+      "word": "on",
+      "start": 5.4331,
+      "end": 5.5167,
+      "amplitude": 0.636
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "on",
+      "start": 5.5167,
+      "end": 5.5441,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u00f0",
+      "viseme": "vis_TH",
+      "word": "the",
+      "start": 5.5512,
+      "end": 5.5887,
+      "amplitude": 0.739
+    },
+    {
+      "phoneme": "\u0259",
+      "viseme": "vis_AA",
+      "word": "the",
+      "start": 5.5887,
+      "end": 5.6663,
+      "amplitude": 0.745
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "north",
+      "start": 5.6758,
+      "end": 5.7063,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0254\u0279",
+      "viseme": "vis_OO",
+      "word": "north",
+      "start": 5.7063,
+      "end": 5.7677,
+      "amplitude": 0.985
+    },
+    {
+      "phoneme": "\u03b8",
+      "viseme": "vis_TH",
+      "word": "north",
+      "start": 5.7677,
+      "end": 5.8104,
+      "amplitude": 0.629
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "trunk!",
+      "start": 5.8526,
+      "end": 5.988,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "trunk!",
+      "start": 5.988,
+      "end": 6.0771,
+      "amplitude": 0.927
+    },
+    {
+      "phoneme": "\u028c",
+      "viseme": "vis_AA",
+      "word": "trunk!",
+      "start": 6.0771,
+      "end": 6.1363,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u014b",
+      "viseme": "vis_kk",
+      "word": "trunk!",
+      "start": 6.1363,
+      "end": 6.1863,
+      "amplitude": 0.47
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "trunk!",
+      "start": 6.1863,
+      "end": 6.3273,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 6.365,
+      "end": 6.645,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "Rerouting",
+      "start": 6.66,
+      "end": 6.7179,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u1d7b",
+      "viseme": "vis_AA",
+      "word": "Rerouting",
+      "start": 6.7179,
+      "end": 6.7738,
+      "amplitude": 0.955
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "Rerouting",
+      "start": 6.7738,
+      "end": 6.8389,
+      "amplitude": 0.863
+    },
+    {
+      "phoneme": "a\u028a",
+      "viseme": "vis_AA",
+      "word": "Rerouting",
+      "start": 6.8389,
+      "end": 6.8784,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u027e",
+      "viseme": "vis_DD",
+      "word": "Rerouting",
+      "start": 6.8784,
+      "end": 6.9039,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "Rerouting",
+      "start": 6.9039,
+      "end": 7.0074,
+      "amplitude": 0.486
+    },
+    {
+      "phoneme": "\u014b",
+      "viseme": "vis_kk",
+      "word": "Rerouting",
+      "start": 7.0074,
+      "end": 7.0473,
+      "amplitude": 0.571
+    },
+    {
+      "phoneme": "p",
+      "viseme": "vis_PP",
+      "word": "power",
+      "start": 7.0608,
+      "end": 7.1508,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "a\u028a",
+      "viseme": "vis_AA",
+      "word": "power",
+      "start": 7.1508,
+      "end": 7.2699,
+      "amplitude": 0.396
+    },
+    {
+      "phoneme": "\u025a",
+      "viseme": "vis_RR",
+      "word": "power",
+      "start": 7.2699,
+      "end": 7.3541,
+      "amplitude": 0.505
+    },
+    {
+      "phoneme": "\u03b8",
+      "viseme": "vis_TH",
+      "word": "through",
+      "start": 7.3715,
+      "end": 7.4251,
+      "amplitude": 0.355
+    },
+    {
+      "phoneme": "\u0279",
+      "viseme": "vis_RR",
+      "word": "through",
+      "start": 7.4251,
+      "end": 7.6408,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "u",
+      "viseme": "vis_OO",
+      "word": "through",
+      "start": 7.6408,
+      "end": 7.7063,
+      "amplitude": 0.714
+    },
+    {
+      "phoneme": "\u00f0",
+      "viseme": "vis_TH",
+      "word": "the",
+      "start": 7.7291,
+      "end": 7.7788,
+      "amplitude": 0.507
+    },
+    {
+      "phoneme": "\u0259",
+      "viseme": "vis_AA",
+      "word": "the",
+      "start": 7.7788,
+      "end": 7.8942,
+      "amplitude": 0.644
+    },
+    {
+      "phoneme": "b",
+      "viseme": "vis_PP",
+      "word": "backup",
+      "start": 7.9011,
+      "end": 7.9252,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u00e6",
+      "viseme": "vis_AA",
+      "word": "backup",
+      "start": 7.9252,
+      "end": 7.9912,
+      "amplitude": 0.748
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "backup",
+      "start": 7.9912,
+      "end": 8.0841,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "\u028c",
+      "viseme": "vis_AA",
+      "word": "backup",
+      "start": 8.0841,
+      "end": 8.2811,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "p",
+      "viseme": "vis_PP",
+      "word": "backup",
+      "start": 8.2811,
+      "end": 8.3335,
+      "amplitude": 0.491
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "conduit",
+      "start": 8.3436,
+      "end": 8.3811,
+      "amplitude": 0.629
+    },
+    {
+      "phoneme": "\u0251",
+      "viseme": "vis_AA",
+      "word": "conduit",
+      "start": 8.3811,
+      "end": 8.4953,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "conduit",
+      "start": 8.4953,
+      "end": 8.5276,
+      "amplitude": 0.78
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "conduit",
+      "start": 8.5276,
+      "end": 8.5682,
+      "amplitude": 0.514
+    },
+    {
+      "phoneme": "u",
+      "viseme": "vis_OO",
+      "word": "conduit",
+      "start": 8.5682,
+      "end": 8.6448,
+      "amplitude": 0.558
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "conduit",
+      "start": 8.6448,
+      "end": 8.7879,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "conduit",
+      "start": 8.7879,
+      "end": 8.8242,
+      "amplitude": 0.626
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "now.",
+      "start": 8.8365,
+      "end": 8.8776,
+      "amplitude": 0.543
+    },
+    {
+      "phoneme": "a\u028a",
+      "viseme": "vis_AA",
+      "word": "now.",
+      "start": 8.8776,
+      "end": 9.005,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 9.0577,
+      "end": 9.3777,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "\u00f0",
+      "viseme": "vis_TH",
+      "word": "There!",
+      "start": 9.3927,
+      "end": 9.4351,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u025b\u0279",
+      "viseme": "vis_EE",
+      "word": "There!",
+      "start": 9.4351,
+      "end": 9.5113,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 9.5113,
+      "end": 9.6314,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "Signal",
+      "start": 9.6314,
+      "end": 9.6695,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "Signal",
+      "start": 9.6695,
+      "end": 9.8828,
+      "amplitude": 0.48
+    },
+    {
+      "phoneme": "\u0261",
+      "viseme": "vis_AA",
+      "word": "Signal",
+      "start": 9.8828,
+      "end": 9.9574,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "Signal",
+      "start": 9.9574,
+      "end": 10.0067,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0259l",
+      "viseme": "vis_AA",
+      "word": "Signal",
+      "start": 10.0067,
+      "end": 10.0978,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "l",
+      "viseme": "vis_DD",
+      "word": "locked,",
+      "start": 10.1111,
+      "end": 10.1549,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0251",
+      "viseme": "vis_AA",
+      "word": "locked,",
+      "start": 10.1549,
+      "end": 10.2281,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "locked,",
+      "start": 10.2281,
+      "end": 10.2917,
+      "amplitude": 0.554
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "locked,",
+      "start": 10.2917,
+      "end": 10.3351,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 10.3351,
+      "end": 10.4604,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "network",
+      "start": 10.4604,
+      "end": 10.5725,
+      "amplitude": 0.352
+    },
+    {
+      "phoneme": "\u025b",
+      "viseme": "vis_EE",
+      "word": "network",
+      "start": 10.5725,
+      "end": 11.0647,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "network",
+      "start": 11.0647,
+      "end": 11.1011,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "w",
+      "viseme": "vis_OO",
+      "word": "network",
+      "start": 11.1011,
+      "end": 11.2902,
+      "amplitude": 0.528
+    },
+    {
+      "phoneme": "\u025c",
+      "viseme": "vis_AA",
+      "word": "network",
+      "start": 11.2902,
+      "end": 11.4191,
+      "amplitude": 0.694
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "network",
+      "start": 11.4191,
+      "end": 11.5173,
+      "amplitude": 0.464
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "stabilized.",
+      "start": 11.5303,
+      "end": 11.5865,
+      "amplitude": 0.809
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "stabilized.",
+      "start": 11.5865,
+      "end": 11.6752,
+      "amplitude": 0.576
+    },
+    {
+      "phoneme": "e\u026a",
+      "viseme": "vis_EE",
+      "word": "stabilized.",
+      "start": 11.6752,
+      "end": 11.7822,
+      "amplitude": 0.74
+    },
+    {
+      "phoneme": "b",
+      "viseme": "vis_PP",
+      "word": "stabilized.",
+      "start": 11.7822,
+      "end": 11.8535,
+      "amplitude": 0.638
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "stabilized.",
+      "start": 11.8535,
+      "end": 11.949,
+      "amplitude": 0.833
+    },
+    {
+      "phoneme": "l",
+      "viseme": "vis_DD",
+      "word": "stabilized.",
+      "start": 11.949,
+      "end": 12.0016,
+      "amplitude": 0.766
+    },
+    {
+      "phoneme": "a\u026a",
+      "viseme": "vis_AA",
+      "word": "stabilized.",
+      "start": 12.0016,
+      "end": 12.166,
+      "amplitude": 0.393
+    },
+    {
+      "phoneme": "z",
+      "viseme": "vis_SS",
+      "word": "stabilized.",
+      "start": 12.166,
+      "end": 12.2939,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "stabilized.",
+      "start": 12.2939,
+      "end": 12.4177,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 12.4458,
+      "end": 12.7258,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "\u00f0",
+      "viseme": "vis_TH",
+      "word": "This",
+      "start": 12.7408,
+      "end": 12.7897,
+      "amplitude": 0.881
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "This",
+      "start": 12.7897,
+      "end": 12.9042,
+      "amplitude": 0.685
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "This",
+      "start": 12.9042,
+      "end": 12.9476,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "s",
+      "viseme": "vis_SS",
+      "word": "sector",
+      "start": 12.9615,
+      "end": 13.0203,
+      "amplitude": 0.711
+    },
+    {
+      "phoneme": "\u025b",
+      "viseme": "vis_EE",
+      "word": "sector",
+      "start": 13.0203,
+      "end": 13.0909,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "sector",
+      "start": 13.0909,
+      "end": 13.2527,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "t",
+      "viseme": "vis_DD",
+      "word": "sector",
+      "start": 13.2527,
+      "end": 13.3427,
+      "amplitude": 0.409
+    },
+    {
+      "phoneme": "\u025a",
+      "viseme": "vis_RR",
+      "word": "sector",
+      "start": 13.3427,
+      "end": 13.5268,
+      "amplitude": 0.39
+    },
+    {
+      "phoneme": "\u026a",
+      "viseme": "vis_EE",
+      "word": "is",
+      "start": 13.5419,
+      "end": 13.6344,
+      "amplitude": 0.844
+    },
+    {
+      "phoneme": "z",
+      "viseme": "vis_SS",
+      "word": "is",
+      "start": 13.6344,
+      "end": 13.6919,
+      "amplitude": 0.633
+    },
+    {
+      "phoneme": "a\u028a",
+      "viseme": "vis_AA",
+      "word": "ours.",
+      "start": 13.716,
+      "end": 13.9807,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "\u025a",
+      "viseme": "vis_RR",
+      "word": "ours.",
+      "start": 13.9807,
+      "end": 14.2576,
+      "amplitude": 0.57
+    },
+    {
+      "phoneme": "z",
+      "viseme": "vis_SS",
+      "word": "ours.",
+      "start": 14.2576,
+      "end": 14.2819,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 14.2819,
+      "end": 14.4644,
+      "amplitude": 0.0
+    },
+    {
+      "phoneme": "p",
+      "viseme": "vis_PP",
+      "word": "Push",
+      "start": 14.4644,
+      "end": 14.572,
+      "amplitude": 0.453
+    },
+    {
+      "phoneme": "\u028a",
+      "viseme": "vis_OO",
+      "word": "Push",
+      "start": 14.572,
+      "end": 14.6293,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0283",
+      "viseme": "vis_CH",
+      "word": "Push",
+      "start": 14.6293,
+      "end": 14.6586,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "f",
+      "viseme": "vis_FF",
+      "word": "forward",
+      "start": 14.667,
+      "end": 14.6973,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0254\u0279",
+      "viseme": "vis_OO",
+      "word": "forward",
+      "start": 14.6973,
+      "end": 14.7794,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "w",
+      "viseme": "vis_OO",
+      "word": "forward",
+      "start": 14.7794,
+      "end": 14.8802,
+      "amplitude": 0.746
+    },
+    {
+      "phoneme": "\u025a",
+      "viseme": "vis_RR",
+      "word": "forward",
+      "start": 14.8802,
+      "end": 15.0003,
+      "amplitude": 0.678
+    },
+    {
+      "phoneme": "d",
+      "viseme": "vis_DD",
+      "word": "forward",
+      "start": 15.0003,
+      "end": 15.0562,
+      "amplitude": 0.698
+    },
+    {
+      "phoneme": "\u0254",
+      "viseme": "vis_OO",
+      "word": "on",
+      "start": 15.0768,
+      "end": 15.1786,
+      "amplitude": 0.825
+    },
+    {
+      "phoneme": "n",
+      "viseme": "vis_DD",
+      "word": "on",
+      "start": 15.1786,
+      "end": 15.2235,
+      "amplitude": 0.893
+    },
+    {
+      "phoneme": "m",
+      "viseme": "vis_PP",
+      "word": "my",
+      "start": 15.2379,
+      "end": 15.2958,
+      "amplitude": 0.601
+    },
+    {
+      "phoneme": "a\u026a",
+      "viseme": "vis_AA",
+      "word": "my",
+      "start": 15.2958,
+      "end": 15.4026,
+      "amplitude": 0.79
+    },
+    {
+      "phoneme": "m",
+      "viseme": "vis_PP",
+      "word": "mark.",
+      "start": 15.4132,
+      "end": 15.4521,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "\u0251\u0279",
+      "viseme": "vis_AA",
+      "word": "mark.",
+      "start": 15.4521,
+      "end": 15.5353,
+      "amplitude": 1.0
+    },
+    {
+      "phoneme": "k",
+      "viseme": "vis_kk",
+      "word": "mark.",
+      "start": 15.5353,
+      "end": 15.7358,
+      "amplitude": 0.35
+    },
+    {
+      "phoneme": "sil",
+      "viseme": "vis_sil",
+      "word": "",
+      "start": 15.7606,
+      "end": 16.4106,
+      "amplitude": 0.0
+    }
+  ]
+}

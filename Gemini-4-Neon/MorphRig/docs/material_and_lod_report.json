@@ -1,0 +1,292 @@
+{
+  "asset_name": "Operative (Kestrel)",
+  "material_slot_count": 7,
+  "spec_material_slot_cap": 8,
+  "material_slots": [
+    "MI_Operative_Skin",
+    "MI_Operative_Eyes",
+    "MI_Operative_Hair",
+    "MI_Operative_Mouth",
+    "MI_Operative_Suit",
+    "MI_Operative_ArmorCyber",
+    "MI_Operative_TeamAccent"
+  ],
+  "team_variants": [
+    {
+      "id": "TeamA",
+      "name": "Vanguard Cyan",
+      "color_hex": "#00E0FF",
+      "emblem": "Double-Chevron / Diamond",
+      "material": "MI_Operative_TeamAccent"
+    },
+    {
+      "id": "TeamB",
+      "name": "Solar Amber",
+      "color_hex": "#FF6C16",
+      "emblem": "Split-Hex / Triple-Bar",
+      "material": "MI_Operative_TeamAccent_B"
+    }
+  ],
+  "deformation_bone_count": 75,
+  "lods": [
+    {
+      "lod_index": 0,
+      "object_name": "Operative_LOD0",
+      "vertices": 14431,
+      "polygons": 14843,
+      "triangles": 27798,
+      "spec_triangle_budget": 80000,
+      "within_budget": true,
+      "material_slots": 7,
+      "shape_key_count": 57,
+      "max_bone_influences_per_vertex": 4,
+      "bounds_z_min_m": 0.0,
+      "bounds_z_max_m": 1.79793,
+      "standing_height_m": 1.79793
+    },
+    {
+      "lod_index": 1,
+      "object_name": "Operative_LOD1",
+      "vertices": 8771,
+      "polygons": 9053,
+      "triangles": 16634,
+      "spec_triangle_budget": 40000,
+      "within_budget": true,
+      "material_slots": 7,
+      "shape_key_count": 57,
+      "max_bone_influences_per_vertex": 4,
+      "bounds_z_min_m": 0.0,
+      "bounds_z_max_m": 1.79793,
+      "standing_height_m": 1.79793
+    },
+    {
+      "lod_index": 2,
+      "object_name": "Operative_LOD2",
+      "vertices": 5069,
+      "polygons": 5163,
+      "triangles": 9416,
+      "spec_triangle_budget": 20000,
+      "within_budget": true,
+      "material_slots": 7,
+      "shape_key_count": 57,
+      "max_bone_influences_per_vertex": 4,
+      "bounds_z_min_m": 0.0,
+      "bounds_z_max_m": 1.79793,
+      "standing_height_m": 1.79793
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/T_Armor_BaseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 1530.8,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Armor_Emissive.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 14.0,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Armor_Normal.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 66.3,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Armor_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 556.0,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Eyes_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 265.2,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Eyes_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 40.2,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Hair_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 106.6,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Hair_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 113.1,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Hair_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 63.9,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Mouth_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 226.8,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Mouth_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 4.5,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Skin_BaseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 1223.7,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Skin_Normal.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 2640.2,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Skin_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 1467.5,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Suit_BaseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 1340.1,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Suit_Normal.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 49.2,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_Suit_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "within_4096_cap": true,
+      "disk_kb": 344.6,
+      "uncompressed_rgba8_mb": 16.0,
+      "estimated_gpu_bc7_mipmapped_mb": 5.33
+    },
+    {
+      "file": "textures/T_TeamA_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 14.0,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_TeamA_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 32.6,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_TeamB_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 10.7,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_TeamB_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 27.0,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Team_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 5.2,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    },
+    {
+      "file": "textures/T_Team_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "within_4096_cap": true,
+      "disk_kb": 4.4,
+      "uncompressed_rgba8_mb": 4.0,
+      "estimated_gpu_bc7_mipmapped_mb": 1.33
+    }
+  ],
+  "texture_memory_summary": {
+    "texture_count": 23,
+    "uncompressed_rgba8_total_mb": 212.0,
+    "estimated_gpu_bc7_mipmapped_total_mb": 70.59
+  }
+}
