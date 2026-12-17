@@ -1,0 +1,1066 @@
+{
+  "units": "Blender metres, FBX and Unreal centimetres",
+  "axes": "Blender -Y forward, +Z up, +X anatomical left. All rest coordinates are armature space.",
+  "unreal_mesh_axes": "Convert Blender rest positions (x,y,z) to UE mesh-local centimetres (100*x,-100*y,100*z). Component yaw -90 degrees maps mesh forward +Y to actor forward +X. Root and actor have unit scale.",
+  "deformation_bones": 62,
+  "bones": [
+    {
+      "name": "root",
+      "unreal_name": "root",
+      "head": [
+        0,
+        0,
+        0
+      ],
+      "tail": [
+        0,
+        0.12,
+        0
+      ],
+      "parent": null
+    },
+    {
+      "name": "pelvis",
+      "unreal_name": "pelvis",
+      "head": [
+        0,
+        0,
+        0.94
+      ],
+      "tail": [
+        0,
+        0,
+        1.06
+      ],
+      "parent": "root"
+    },
+    {
+      "name": "spine",
+      "unreal_name": "spine",
+      "head": [
+        0,
+        0,
+        1.06
+      ],
+      "tail": [
+        0,
+        0,
+        1.25
+      ],
+      "parent": "pelvis"
+    },
+    {
+      "name": "chest",
+      "unreal_name": "chest",
+      "head": [
+        0,
+        0,
+        1.25
+      ],
+      "tail": [
+        0,
+        0,
+        1.48
+      ],
+      "parent": "spine"
+    },
+    {
+      "name": "neck",
+      "unreal_name": "neck",
+      "head": [
+        0,
+        0,
+        1.48
+      ],
+      "tail": [
+        0,
+        0,
+        1.56
+      ],
+      "parent": "chest"
+    },
+    {
+      "name": "head",
+      "unreal_name": "head",
+      "head": [
+        0,
+        0,
+        1.56
+      ],
+      "tail": [
+        0,
+        0,
+        1.785
+      ],
+      "parent": "neck"
+    },
+    {
+      "name": "jaw",
+      "unreal_name": "jaw",
+      "head": [
+        0,
+        -0.018,
+        1.631
+      ],
+      "tail": [
+        0,
+        -0.092,
+        1.579
+      ],
+      "parent": "head"
+    },
+    {
+      "name": "eye.L",
+      "unreal_name": "eye_L",
+      "head": [
+        0.034,
+        -0.073,
+        1.681
+      ],
+      "tail": [
+        0.034,
+        -0.115,
+        1.681
+      ],
+      "parent": "head"
+    },
+    {
+      "name": "clavicle.L",
+      "unreal_name": "clavicle_L",
+      "head": [
+        0.025,
+        0,
+        1.425
+      ],
+      "tail": [
+        0.204,
+        0,
+        1.43
+      ],
+      "parent": "chest"
+    },
+    {
+      "name": "upper_arm.L",
+      "unreal_name": "upper_arm_L",
+      "head": [
+        0.204,
+        0,
+        1.43
+      ],
+      "tail": [
+        0.335,
+        -0.004,
+        1.175
+      ],
+      "parent": "clavicle.L"
+    },
+    {
+      "name": "forearm.L",
+      "unreal_name": "forearm_L",
+      "head": [
+        0.335,
+        -0.004,
+        1.175
+      ],
+      "tail": [
+        0.442,
+        -0.028,
+        0.956
+      ],
+      "parent": "upper_arm.L"
+    },
+    {
+      "name": "forearm_twist.L",
+      "unreal_name": "forearm_twist_L",
+      "head": [
+        0.39,
+        -0.016,
+        1.063
+      ],
+      "tail": [
+        0.441,
+        -0.028,
+        0.957
+      ],
+      "parent": "forearm.L"
+    },
+    {
+      "name": "hand.L",
+      "unreal_name": "hand_L",
+      "head": [
+        0.442,
+        -0.028,
+        0.956
+      ],
+      "tail": [
+        0.483,
+        -0.037,
+        0.871
+      ],
+      "parent": "forearm.L"
+    },
+    {
+      "name": "thigh.L",
+      "unreal_name": "thigh_L",
+      "head": [
+        0.105,
+        0,
+        0.948
+      ],
+      "tail": [
+        0.109,
+        -0.034,
+        0.536
+      ],
+      "parent": "pelvis"
+    },
+    {
+      "name": "shin.L",
+      "unreal_name": "shin_L",
+      "head": [
+        0.109,
+        -0.034,
+        0.536
+      ],
+      "tail": [
+        0.112,
+        0.013,
+        0.098
+      ],
+      "parent": "thigh.L"
+    },
+    {
+      "name": "foot.L",
+      "unreal_name": "foot_L",
+      "head": [
+        0.112,
+        0.013,
+        0.098
+      ],
+      "tail": [
+        0.112,
+        -0.12,
+        0.05
+      ],
+      "parent": "shin.L"
+    },
+    {
+      "name": "toe.L",
+      "unreal_name": "toe_L",
+      "head": [
+        0.112,
+        -0.12,
+        0.05
+      ],
+      "tail": [
+        0.112,
+        -0.205,
+        0.044
+      ],
+      "parent": "foot.L"
+    },
+    {
+      "name": "index.01.L",
+      "unreal_name": "index_01_L",
+      "head": [
+        0.483,
+        -0.065,
+        0.874
+      ],
+      "tail": [
+        0.491316,
+        -0.066,
+        0.83935
+      ],
+      "parent": "hand.L"
+    },
+    {
+      "name": "index.02.L",
+      "unreal_name": "index_02_L",
+      "head": [
+        0.491316,
+        -0.066,
+        0.83935
+      ],
+      "tail": [
+        0.4944191,
+        -0.067,
+        0.8154800000000001
+      ],
+      "parent": "index.01.L"
+    },
+    {
+      "name": "index.03.L",
+      "unreal_name": "index_03_L",
+      "head": [
+        0.4944191,
+        -0.067,
+        0.8154800000000001
+      ],
+      "tail": [
+        0.4947887,
+        -0.068,
+        0.797
+      ],
+      "parent": "index.02.L"
+    },
+    {
+      "name": "middle.01.L",
+      "unreal_name": "middle_01_L",
+      "head": [
+        0.483,
+        -0.044,
+        0.869
+      ],
+      "tail": [
+        0.492288,
+        -0.045,
+        0.8303
+      ],
+      "parent": "hand.L"
+    },
+    {
+      "name": "middle.02.L",
+      "unreal_name": "middle_02_L",
+      "head": [
+        0.492288,
+        -0.045,
+        0.8303
+      ],
+      "tail": [
+        0.4957538,
+        -0.046,
+        0.80364
+      ],
+      "parent": "middle.01.L"
+    },
+    {
+      "name": "middle.03.L",
+      "unreal_name": "middle_03_L",
+      "head": [
+        0.4957538,
+        -0.046,
+        0.80364
+      ],
+      "tail": [
+        0.4961666,
+        -0.047,
+        0.783
+      ],
+      "parent": "middle.02.L"
+    },
+    {
+      "name": "ring.01.L",
+      "unreal_name": "ring_01_L",
+      "head": [
+        0.483,
+        -0.024,
+        0.874
+      ],
+      "tail": [
+        0.49142399999999997,
+        -0.025,
+        0.8389
+      ],
+      "parent": "hand.L"
+    },
+    {
+      "name": "ring.02.L",
+      "unreal_name": "ring_02_L",
+      "head": [
+        0.49142399999999997,
+        -0.025,
+        0.8389
+      ],
+      "tail": [
+        0.4945674,
+        -0.026000000000000002,
+        0.81472
+      ],
+      "parent": "ring.01.L"
+    },
+    {
+      "name": "ring.03.L",
+      "unreal_name": "ring_03_L",
+      "head": [
+        0.4945674,
+        -0.026000000000000002,
+        0.81472
+      ],
+      "tail": [
+        0.4949418,
+        -0.027000000000000003,
+        0.796
+      ],
+      "parent": "ring.02.L"
+    },
+    {
+      "name": "pinky.01.L",
+      "unreal_name": "pinky_01_L",
+      "head": [
+        0.483,
+        -0.005,
+        0.883
+      ],
+      "tail": [
+        0.48947999999999997,
+        -0.006,
+        0.856
+      ],
+      "parent": "hand.L"
+    },
+    {
+      "name": "pinky.02.L",
+      "unreal_name": "pinky_02_L",
+      "head": [
+        0.48947999999999997,
+        -0.006,
+        0.856
+      ],
+      "tail": [
+        0.49189799999999995,
+        -0.007,
+        0.8374
+      ],
+      "parent": "pinky.01.L"
+    },
+    {
+      "name": "pinky.03.L",
+      "unreal_name": "pinky_03_L",
+      "head": [
+        0.49189799999999995,
+        -0.007,
+        0.8374
+      ],
+      "tail": [
+        0.49218599999999996,
+        -0.008,
+        0.8230000000000001
+      ],
+      "parent": "pinky.02.L"
+    },
+    {
+      "name": "thumb.01.L",
+      "unreal_name": "thumb_01_L",
+      "head": [
+        0.454,
+        -0.054,
+        0.926
+      ],
+      "tail": [
+        0.454,
+        -0.077,
+        0.904
+      ],
+      "parent": "hand.L"
+    },
+    {
+      "name": "thumb.02.L",
+      "unreal_name": "thumb_02_L",
+      "head": [
+        0.454,
+        -0.077,
+        0.904
+      ],
+      "tail": [
+        0.455,
+        -0.091,
+        0.883
+      ],
+      "parent": "thumb.01.L"
+    },
+    {
+      "name": "thumb.03.L",
+      "unreal_name": "thumb_03_L",
+      "head": [
+        0.455,
+        -0.091,
+        0.883
+      ],
+      "tail": [
+        0.451,
+        -0.095,
+        0.865
+      ],
+      "parent": "thumb.02.L"
+    },
+    {
+      "name": "eye.R",
+      "unreal_name": "eye_R",
+      "head": [
+        -0.034,
+        -0.073,
+        1.681
+      ],
+      "tail": [
+        -0.034,
+        -0.115,
+        1.681
+      ],
+      "parent": "head"
+    },
+    {
+      "name": "clavicle.R",
+      "unreal_name": "clavicle_R",
+      "head": [
+        -0.025,
+        0,
+        1.425
+      ],
+      "tail": [
+        -0.204,
+        0,
+        1.43
+      ],
+      "parent": "chest"
+    },
+    {
+      "name": "upper_arm.R",
+      "unreal_name": "upper_arm_R",
+      "head": [
+        -0.204,
+        0,
+        1.43
+      ],
+      "tail": [
+        -0.335,
+        -0.004,
+        1.175
+      ],
+      "parent": "clavicle.R"
+    },
+    {
+      "name": "forearm.R",
+      "unreal_name": "forearm_R",
+      "head": [
+        -0.335,
+        -0.004,
+        1.175
+      ],
+      "tail": [
+        -0.442,
+        -0.028,
+        0.956
+      ],
+      "parent": "upper_arm.R"
+    },
+    {
+      "name": "forearm_twist.R",
+      "unreal_name": "forearm_twist_R",
+      "head": [
+        -0.39,
+        -0.016,
+        1.063
+      ],
+      "tail": [
+        -0.441,
+        -0.028,
+        0.957
+      ],
+      "parent": "forearm.R"
+    },
+    {
+      "name": "hand.R",
+      "unreal_name": "hand_R",
+      "head": [
+        -0.442,
+        -0.028,
+        0.956
+      ],
+      "tail": [
+        -0.483,
+        -0.037,
+        0.871
+      ],
+      "parent": "forearm.R"
+    },
+    {
+      "name": "thigh.R",
+      "unreal_name": "thigh_R",
+      "head": [
+        -0.105,
+        0,
+        0.948
+      ],
+      "tail": [
+        -0.109,
+        -0.034,
+        0.536
+      ],
+      "parent": "pelvis"
+    },
+    {
+      "name": "shin.R",
+      "unreal_name": "shin_R",
+      "head": [
+        -0.109,
+        -0.034,
+        0.536
+      ],
+      "tail": [
+        -0.112,
+        0.013,
+        0.098
+      ],
+      "parent": "thigh.R"
+    },
+    {
+      "name": "foot.R",
+      "unreal_name": "foot_R",
+      "head": [
+        -0.112,
+        0.013,
+        0.098
+      ],
+      "tail": [
+        -0.112,
+        -0.12,
+        0.05
+      ],
+      "parent": "shin.R"
+    },
+    {
+      "name": "toe.R",
+      "unreal_name": "toe_R",
+      "head": [
+        -0.112,
+        -0.12,
+        0.05
+      ],
+      "tail": [
+        -0.112,
+        -0.205,
+        0.044
+      ],
+      "parent": "foot.R"
+    },
+    {
+      "name": "index.01.R",
+      "unreal_name": "index_01_R",
+      "head": [
+        -0.483,
+        -0.065,
+        0.874
+      ],
+      "tail": [
+        -0.491316,
+        -0.066,
+        0.83935
+      ],
+      "parent": "hand.R"
+    },
+    {
+      "name": "index.02.R",
+      "unreal_name": "index_02_R",
+      "head": [
+        -0.491316,
+        -0.066,
+        0.83935
+      ],
+      "tail": [
+        -0.4944191,
+        -0.067,
+        0.8154800000000001
+      ],
+      "parent": "index.01.R"
+    },
+    {
+      "name": "index.03.R",
+      "unreal_name": "index_03_R",
+      "head": [
+        -0.4944191,
+        -0.067,
+        0.8154800000000001
+      ],
+      "tail": [
+        -0.4947887,
+        -0.068,
+        0.797
+      ],
+      "parent": "index.02.R"
+    },
+    {
+      "name": "middle.01.R",
+      "unreal_name": "middle_01_R",
+      "head": [
+        -0.483,
+        -0.044,
+        0.869
+      ],
+      "tail": [
+        -0.492288,
+        -0.045,
+        0.8303
+      ],
+      "parent": "hand.R"
+    },
+    {
+      "name": "middle.02.R",
+      "unreal_name": "middle_02_R",
+      "head": [
+        -0.492288,
+        -0.045,
+        0.8303
+      ],
+      "tail": [
+        -0.4957538,
+        -0.046,
+        0.80364
+      ],
+      "parent": "middle.01.R"
+    },
+    {
+      "name": "middle.03.R",
+      "unreal_name": "middle_03_R",
+      "head": [
+        -0.4957538,
+        -0.046,
+        0.80364
+      ],
+      "tail": [
+        -0.4961666,
+        -0.047,
+        0.783
+      ],
+      "parent": "middle.02.R"
+    },
+    {
+      "name": "ring.01.R",
+      "unreal_name": "ring_01_R",
+      "head": [
+        -0.483,
+        -0.024,
+        0.874
+      ],
+      "tail": [
+        -0.49142399999999997,
+        -0.025,
+        0.8389
+      ],
+      "parent": "hand.R"
+    },
+    {
+      "name": "ring.02.R",
+      "unreal_name": "ring_02_R",
+      "head": [
+        -0.49142399999999997,
+        -0.025,
+        0.8389
+      ],
+      "tail": [
+        -0.4945674,
+        -0.026000000000000002,
+        0.81472
+      ],
+      "parent": "ring.01.R"
+    },
+    {
+      "name": "ring.03.R",
+      "unreal_name": "ring_03_R",
+      "head": [
+        -0.4945674,
+        -0.026000000000000002,
+        0.81472
+      ],
+      "tail": [
+        -0.4949418,
+        -0.027000000000000003,
+        0.796
+      ],
+      "parent": "ring.02.R"
+    },
+    {
+      "name": "pinky.01.R",
+      "unreal_name": "pinky_01_R",
+      "head": [
+        -0.483,
+        -0.005,
+        0.883
+      ],
+      "tail": [
+        -0.48947999999999997,
+        -0.006,
+        0.856
+      ],
+      "parent": "hand.R"
+    },
+    {
+      "name": "pinky.02.R",
+      "unreal_name": "pinky_02_R",
+      "head": [
+        -0.48947999999999997,
+        -0.006,
+        0.856
+      ],
+      "tail": [
+        -0.49189799999999995,
+        -0.007,
+        0.8374
+      ],
+      "parent": "pinky.01.R"
+    },
+    {
+      "name": "pinky.03.R",
+      "unreal_name": "pinky_03_R",
+      "head": [
+        -0.49189799999999995,
+        -0.007,
+        0.8374
+      ],
+      "tail": [
+        -0.49218599999999996,
+        -0.008,
+        0.8230000000000001
+      ],
+      "parent": "pinky.02.R"
+    },
+    {
+      "name": "thumb.01.R",
+      "unreal_name": "thumb_01_R",
+      "head": [
+        -0.454,
+        -0.054,
+        0.926
+      ],
+      "tail": [
+        -0.454,
+        -0.077,
+        0.904
+      ],
+      "parent": "hand.R"
+    },
+    {
+      "name": "thumb.02.R",
+      "unreal_name": "thumb_02_R",
+      "head": [
+        -0.454,
+        -0.077,
+        0.904
+      ],
+      "tail": [
+        -0.455,
+        -0.091,
+        0.883
+      ],
+      "parent": "thumb.01.R"
+    },
+    {
+      "name": "thumb.03.R",
+      "unreal_name": "thumb_03_R",
+      "head": [
+        -0.455,
+        -0.091,
+        0.883
+      ],
+      "tail": [
+        -0.451,
+        -0.095,
+        0.865
+      ],
+      "parent": "thumb.02.R"
+    },
+    {
+      "name": "cable.01",
+      "unreal_name": "cable_01",
+      "head": [
+        0.115,
+        0.098,
+        1.395
+      ],
+      "tail": [
+        0.13,
+        0.12,
+        1.298
+      ],
+      "parent": "chest"
+    },
+    {
+      "name": "cable.02",
+      "unreal_name": "cable_02",
+      "head": [
+        0.13,
+        0.12,
+        1.298
+      ],
+      "tail": [
+        0.12,
+        0.128,
+        1.212
+      ],
+      "parent": "cable.01"
+    },
+    {
+      "name": "cell",
+      "unreal_name": "cell",
+      "head": [
+        -0.41,
+        -0.048,
+        1.06
+      ],
+      "tail": [
+        -0.428,
+        -0.052,
+        1.018
+      ],
+      "parent": "forearm.R"
+    },
+    {
+      "name": "beacon",
+      "unreal_name": "beacon",
+      "head": [
+        0.157,
+        -0.052,
+        1.012
+      ],
+      "tail": [
+        0.157,
+        -0.052,
+        1.062
+      ],
+      "parent": "pelvis"
+    },
+    {
+      "name": "blade",
+      "unreal_name": "blade",
+      "head": [
+        -0.388,
+        0.021,
+        1.081
+      ],
+      "tail": [
+        -0.483,
+        0.025,
+        0.879
+      ],
+      "parent": "forearm.R"
+    }
+  ],
+  "sockets": [
+    {
+      "name": "hand_left",
+      "bone": "hand.L",
+      "position_m": [
+        0.458,
+        -0.047,
+        0.851
+      ],
+      "offset_from_head_m": [
+        0.016,
+        -0.019,
+        -0.105
+      ]
+    },
+    {
+      "name": "hand_right",
+      "bone": "hand.R",
+      "position_m": [
+        -0.474,
+        -0.046,
+        0.892
+      ],
+      "offset_from_head_m": [
+        -0.032,
+        -0.018,
+        -0.064
+      ]
+    },
+    {
+      "name": "emitter_muzzle",
+      "bone": "forearm.R",
+      "position_m": [
+        -0.46,
+        -0.06,
+        0.9489
+      ],
+      "offset_from_head_m": [
+        -0.125,
+        -0.056,
+        -0.2261
+      ]
+    },
+    {
+      "name": "blade_base",
+      "bone": "blade",
+      "position_m": [
+        -0.414,
+        0.038,
+        1.084
+      ],
+      "offset_from_head_m": [
+        -0.026,
+        0.017,
+        0.003
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "bone": "blade",
+      "position_m": [
+        -0.483,
+        0.025,
+        0.879
+      ],
+      "offset_from_head_m": [
+        -0.095,
+        0.004,
+        -0.202
+      ]
+    },
+    {
+      "name": "cell_grip",
+      "bone": "cell",
+      "position_m": [
+        -0.419,
+        -0.076,
+        1.039
+      ],
+      "offset_from_head_m": [
+        -0.009,
+        -0.028,
+        -0.021
+      ]
+    },
+    {
+      "name": "beacon_anchor",
+      "bone": "beacon",
+      "position_m": [
+        0.166,
+        -0.052,
+        1.037
+      ],
+      "offset_from_head_m": [
+        0.009,
+        0.0,
+        0.025
+      ]
+    },
+    {
+      "name": "fx_ground",
+      "bone": "root",
+      "position_m": [
+        0,
+        0,
+        0.008
+      ],
+      "offset_from_head_m": [
+        0,
+        0,
+        0.008
+      ]
+    },
+    {
+      "name": "fx_chest",
+      "bone": "chest",
+      "position_m": [
+        0,
+        -0.1,
+        1.364
+      ],
+      "offset_from_head_m": [
+        0,
+        -0.1,
+        0.114
+      ]
+    }
+  ]
+}

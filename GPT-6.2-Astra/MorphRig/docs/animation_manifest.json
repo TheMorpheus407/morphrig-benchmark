@@ -1,0 +1,2730 @@
+{
+  "schema_version": 1,
+  "timing": "30 Hz. Frame 1 = 0 seconds. The final sample is the clip boundary; poses repeat their sole authored transform across one sample interval for FBX.",
+  "aim_convention": "Yaw positive anatomical right; pitch positive up. Yaw [-60,0,60], pitch [-35,0,35] in degrees.",
+  "clips": [
+    {
+      "id": "idle_relaxed",
+      "form": "loop",
+      "source_action": "idle_relaxed",
+      "export_file": "export/animations/idle_relaxed.fbx",
+      "export_take": "idle_relaxed",
+      "unreal_asset": "/Game/Operative/Animations/idle_relaxed",
+      "frame_range": [
+        1,
+        109
+      ],
+      "frame_count": 109,
+      "fps": 30,
+      "duration_seconds": 3.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Relaxed breathing and attentive weight shifts."
+    },
+    {
+      "id": "idle_combat",
+      "form": "loop",
+      "source_action": "idle_combat",
+      "export_file": "export/animations/idle_combat.fbx",
+      "export_take": "idle_combat",
+      "unreal_asset": "/Game/Operative/Animations/idle_combat",
+      "frame_range": [
+        1,
+        81
+      ],
+      "frame_count": 81,
+      "fps": 30,
+      "duration_seconds": 2.6666666666666665,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Ready stance with free hands and readable silhouette."
+    },
+    {
+      "id": "idle_wounded",
+      "form": "loop",
+      "source_action": "idle_wounded",
+      "export_file": "export/animations/idle_wounded.fbx",
+      "export_take": "idle_wounded",
+      "unreal_asset": "/Game/Operative/Animations/idle_wounded",
+      "frame_range": [
+        1,
+        97
+      ],
+      "frame_count": 97,
+      "fps": 30,
+      "duration_seconds": 3.2,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Injured but alert; no new skeleton or detached limbs."
+    },
+    {
+      "id": "walk_f",
+      "form": "loop",
+      "source_action": "walk_f",
+      "export_file": "export/animations/walk_f.fbx",
+      "export_take": "walk_f",
+      "unreal_asset": "/Game/Operative/Animations/walk_f",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fl",
+      "form": "loop",
+      "source_action": "walk_fl",
+      "export_file": "export/animations/walk_fl.fbx",
+      "export_take": "walk_fl",
+      "unreal_asset": "/Game/Operative/Animations/walk_fl",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_l",
+      "form": "loop",
+      "source_action": "walk_l",
+      "export_file": "export/animations/walk_l.fbx",
+      "export_take": "walk_l",
+      "unreal_asset": "/Game/Operative/Animations/walk_l",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_bl",
+      "form": "loop",
+      "source_action": "walk_bl",
+      "export_file": "export/animations/walk_bl.fbx",
+      "export_take": "walk_bl",
+      "unreal_asset": "/Game/Operative/Animations/walk_bl",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_b",
+      "form": "loop",
+      "source_action": "walk_b",
+      "export_file": "export/animations/walk_b.fbx",
+      "export_take": "walk_b",
+      "unreal_asset": "/Game/Operative/Animations/walk_b",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_br",
+      "form": "loop",
+      "source_action": "walk_br",
+      "export_file": "export/animations/walk_br.fbx",
+      "export_take": "walk_br",
+      "unreal_asset": "/Game/Operative/Animations/walk_br",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_r",
+      "form": "loop",
+      "source_action": "walk_r",
+      "export_file": "export/animations/walk_r.fbx",
+      "export_take": "walk_r",
+      "unreal_asset": "/Game/Operative/Animations/walk_r",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fr",
+      "form": "loop",
+      "source_action": "walk_fr",
+      "export_file": "export/animations/walk_fr.fbx",
+      "export_take": "walk_fr",
+      "unreal_asset": "/Game/Operative/Animations/walk_fr",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Walk forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_f",
+      "form": "loop",
+      "source_action": "run_f",
+      "export_file": "export/animations/run_f.fbx",
+      "export_take": "run_f",
+      "unreal_asset": "/Game/Operative/Animations/run_f",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fl",
+      "form": "loop",
+      "source_action": "run_fl",
+      "export_file": "export/animations/run_fl.fbx",
+      "export_take": "run_fl",
+      "unreal_asset": "/Game/Operative/Animations/run_fl",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_l",
+      "form": "loop",
+      "source_action": "run_l",
+      "export_file": "export/animations/run_l.fbx",
+      "export_take": "run_l",
+      "unreal_asset": "/Game/Operative/Animations/run_l",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_bl",
+      "form": "loop",
+      "source_action": "run_bl",
+      "export_file": "export/animations/run_bl.fbx",
+      "export_take": "run_bl",
+      "unreal_asset": "/Game/Operative/Animations/run_bl",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_b",
+      "form": "loop",
+      "source_action": "run_b",
+      "export_file": "export/animations/run_b.fbx",
+      "export_take": "run_b",
+      "unreal_asset": "/Game/Operative/Animations/run_b",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_br",
+      "form": "loop",
+      "source_action": "run_br",
+      "export_file": "export/animations/run_br.fbx",
+      "export_take": "run_br",
+      "unreal_asset": "/Game/Operative/Animations/run_br",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_r",
+      "form": "loop",
+      "source_action": "run_r",
+      "export_file": "export/animations/run_r.fbx",
+      "export_take": "run_r",
+      "unreal_asset": "/Game/Operative/Animations/run_r",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fr",
+      "form": "loop",
+      "source_action": "run_fr",
+      "export_file": "export/animations/run_fr.fbx",
+      "export_take": "run_fr",
+      "unreal_asset": "/Game/Operative/Animations/run_fr",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "behavior": "Run forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "sprint_f",
+      "form": "loop",
+      "source_action": "sprint_f",
+      "export_file": "export/animations/sprint_f.fbx",
+      "export_take": "sprint_f",
+      "unreal_asset": "/Game/Operative/Animations/sprint_f",
+      "frame_range": [
+        1,
+        19
+      ],
+      "frame_count": 19,
+      "fps": 30,
+      "duration_seconds": 0.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 650,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 10,
+          "time_seconds": 0.3
+        }
+      ],
+      "behavior": "Distinct full-effort forward sprint; not only a faster walk."
+    },
+    {
+      "id": "start_f",
+      "form": "one_shot",
+      "source_action": "start_f",
+      "export_file": "export/animations/start_f.fbx",
+      "export_take": "start_f",
+      "unreal_asset": "/Game/Operative/Animations/start_f",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "travel",
+      "events": [
+        {
+          "name": "foot_R",
+          "frame": 8,
+          "time_seconds": 0.23333333333333334
+        },
+        {
+          "name": "foot_L",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "behavior": "Accelerate from stand to forward travel."
+    },
+    {
+      "id": "stop_f",
+      "form": "one_shot",
+      "source_action": "stop_f",
+      "export_file": "export/animations/stop_f.fbx",
+      "export_take": "stop_f",
+      "unreal_asset": "/Game/Operative/Animations/stop_f",
+      "frame_range": [
+        1,
+        26
+      ],
+      "frame_count": 26,
+      "fps": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "travel",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 7,
+          "time_seconds": 0.2
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Brake into a planted stance."
+    },
+    {
+      "id": "turn_l90",
+      "form": "one_shot",
+      "source_action": "turn_l90",
+      "export_file": "export/animations/turn_l90.fbx",
+      "export_take": "turn_l90",
+      "unreal_asset": "/Game/Operative/Animations/turn_l90",
+      "frame_range": [
+        1,
+        26
+      ],
+      "frame_count": 26,
+      "fps": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_R",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        }
+      ],
+      "behavior": "Turn left 90 degrees with foot placement."
+    },
+    {
+      "id": "turn_r90",
+      "form": "one_shot",
+      "source_action": "turn_r90",
+      "export_file": "export/animations/turn_r90.fbx",
+      "export_take": "turn_r90",
+      "unreal_asset": "/Game/Operative/Animations/turn_r90",
+      "frame_range": [
+        1,
+        26
+      ],
+      "frame_count": 26,
+      "fps": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_R",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        }
+      ],
+      "behavior": "Turn right 90 degrees with foot placement."
+    },
+    {
+      "id": "pivot_l180",
+      "form": "one_shot",
+      "source_action": "pivot_l180",
+      "export_file": "export/animations/pivot_l180.fbx",
+      "export_take": "pivot_l180",
+      "unreal_asset": "/Game/Operative/Animations/pivot_l180",
+      "frame_range": [
+        1,
+        30
+      ],
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 0.9666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "foot_R",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "behavior": "Left 180-degree moving direction change."
+    },
+    {
+      "id": "pivot_r180",
+      "form": "one_shot",
+      "source_action": "pivot_r180",
+      "export_file": "export/animations/pivot_r180.fbx",
+      "export_take": "pivot_r180",
+      "unreal_asset": "/Game/Operative/Animations/pivot_r180",
+      "frame_range": [
+        1,
+        30
+      ],
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 0.9666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "foot_R",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "behavior": "Right 180-degree moving direction change."
+    },
+    {
+      "id": "jump_start",
+      "form": "one_shot",
+      "source_action": "jump_start",
+      "export_file": "export/animations/jump_start.fbx",
+      "export_take": "jump_start",
+      "unreal_asset": "/Game/Operative/Animations/jump_start",
+      "frame_range": [
+        1,
+        21
+      ],
+      "frame_count": 21,
+      "fps": 30,
+      "duration_seconds": 0.6666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "air",
+      "events": [
+        {
+          "name": "takeoff",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        }
+      ],
+      "behavior": "Visible anticipation and takeoff."
+    },
+    {
+      "id": "jump_air",
+      "form": "loop",
+      "source_action": "jump_air",
+      "export_file": "export/animations/jump_air.fbx",
+      "export_take": "jump_air",
+      "unreal_asset": "/Game/Operative/Animations/jump_air",
+      "frame_range": [
+        1,
+        25
+      ],
+      "frame_count": 25,
+      "fps": 30,
+      "duration_seconds": 0.8,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "air",
+      "exit_state": "air",
+      "events": [],
+      "behavior": "Controllable airborne posture."
+    },
+    {
+      "id": "jump_land",
+      "form": "one_shot",
+      "source_action": "jump_land",
+      "export_file": "export/animations/jump_land.fbx",
+      "export_take": "jump_land",
+      "unreal_asset": "/Game/Operative/Animations/jump_land",
+      "frame_range": [
+        1,
+        24
+      ],
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.7666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "air",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 2,
+          "time_seconds": 0.03333333333333333
+        },
+        {
+          "name": "foot_R",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        }
+      ],
+      "behavior": "Soft landing with compression and recovery."
+    },
+    {
+      "id": "fall",
+      "form": "loop",
+      "source_action": "fall",
+      "export_file": "export/animations/fall.fbx",
+      "export_take": "fall",
+      "unreal_asset": "/Game/Operative/Animations/fall",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "air",
+      "exit_state": "fall",
+      "events": [],
+      "behavior": "Long-fall posture, distinct from the jump apex."
+    },
+    {
+      "id": "land_heavy",
+      "form": "one_shot",
+      "source_action": "land_heavy",
+      "export_file": "export/animations/land_heavy.fbx",
+      "export_take": "land_heavy",
+      "unreal_asset": "/Game/Operative/Animations/land_heavy",
+      "frame_range": [
+        1,
+        32
+      ],
+      "frame_count": 32,
+      "fps": 30,
+      "duration_seconds": 1.0333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "fall",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_R",
+          "frame": 2,
+          "time_seconds": 0.03333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        }
+      ],
+      "behavior": "Hard landing with clear weight and recovery."
+    },
+    {
+      "id": "dash_f",
+      "form": "one_shot",
+      "source_action": "dash_f",
+      "export_file": "export/animations/dash_f.fbx",
+      "export_take": "dash_f",
+      "unreal_asset": "/Game/Operative/Animations/dash_f",
+      "frame_range": [
+        1,
+        16
+      ],
+      "frame_count": 16,
+      "fps": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 400.0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Ground dash forward, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_b",
+      "form": "one_shot",
+      "source_action": "dash_b",
+      "export_file": "export/animations/dash_b.fbx",
+      "export_take": "dash_b",
+      "unreal_asset": "/Game/Operative/Animations/dash_b",
+      "frame_range": [
+        1,
+        16
+      ],
+      "frame_count": 16,
+      "fps": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 400.0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Ground dash backward, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_l",
+      "form": "one_shot",
+      "source_action": "dash_l",
+      "export_file": "export/animations/dash_l.fbx",
+      "export_take": "dash_l",
+      "unreal_asset": "/Game/Operative/Animations/dash_l",
+      "frame_range": [
+        1,
+        16
+      ],
+      "frame_count": 16,
+      "fps": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 400.0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Ground dash left, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_r",
+      "form": "one_shot",
+      "source_action": "dash_r",
+      "export_file": "export/animations/dash_r.fbx",
+      "export_take": "dash_r",
+      "unreal_asset": "/Game/Operative/Animations/dash_r",
+      "frame_range": [
+        1,
+        16
+      ],
+      "frame_count": 16,
+      "fps": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 400.0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Ground dash right, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "blink_out",
+      "form": "one_shot",
+      "source_action": "blink_out",
+      "export_file": "export/animations/blink_out.fbx",
+      "export_take": "blink_out",
+      "unreal_asset": "/Game/Operative/Animations/blink_out",
+      "frame_range": [
+        1,
+        13
+      ],
+      "frame_count": 13,
+      "fps": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "phased",
+      "events": [
+        {
+          "name": "teleport",
+          "frame": 13,
+          "time_seconds": 0.4
+        }
+      ],
+      "behavior": "Anticipation and disappearance transition; actor teleport is an event, not baked travel."
+    },
+    {
+      "id": "blink_in",
+      "form": "one_shot",
+      "source_action": "blink_in",
+      "export_file": "export/animations/blink_in.fbx",
+      "export_take": "blink_in",
+      "unreal_asset": "/Game/Operative/Animations/blink_in",
+      "frame_range": [
+        1,
+        14
+      ],
+      "frame_count": 14,
+      "fps": 30,
+      "duration_seconds": 0.43333333333333335,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "phased",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "foot_L",
+          "frame": 4,
+          "time_seconds": 0.1
+        }
+      ],
+      "behavior": "Reappearance, plant and settle at destination."
+    },
+    {
+      "id": "melee_1",
+      "form": "one_shot",
+      "source_action": "melee_1",
+      "export_file": "export/animations/melee_1.fbx",
+      "export_take": "melee_1",
+      "unreal_asset": "/Game/Operative/Animations/melee_1",
+      "frame_range": [
+        1,
+        25
+      ],
+      "frame_count": 25,
+      "fps": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "hit_open",
+          "frame": 10,
+          "time_seconds": 0.3
+        },
+        {
+          "name": "hit_close",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        },
+        {
+          "name": "recovery",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        }
+      ],
+      "behavior": "Diagonal forearm-blade slash. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "melee_2",
+      "form": "one_shot",
+      "source_action": "melee_2",
+      "export_file": "export/animations/melee_2.fbx",
+      "export_take": "melee_2",
+      "unreal_asset": "/Game/Operative/Animations/melee_2",
+      "frame_range": [
+        1,
+        28
+      ],
+      "frame_count": 28,
+      "fps": 30,
+      "duration_seconds": 0.9,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "hit_open",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "hit_close",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        },
+        {
+          "name": "recovery",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "behavior": "Reverse slash with different preparation and weight shift. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "melee_3",
+      "form": "one_shot",
+      "source_action": "melee_3",
+      "export_file": "export/animations/melee_3.fbx",
+      "export_take": "melee_3",
+      "unreal_asset": "/Game/Operative/Animations/melee_3",
+      "frame_range": [
+        1,
+        36
+      ],
+      "frame_count": 36,
+      "fps": 30,
+      "duration_seconds": 1.1666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "hit_open",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        },
+        {
+          "name": "hit_close",
+          "frame": 25,
+          "time_seconds": 0.8
+        },
+        {
+          "name": "recovery",
+          "frame": 29,
+          "time_seconds": 0.9333333333333333
+        }
+      ],
+      "behavior": "Committed finisher with distinct follow-through. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "ranged_fire",
+      "form": "one_shot",
+      "source_action": "ranged_fire",
+      "export_file": "export/animations/ranged_fire.fbx",
+      "export_take": "ranged_fire",
+      "unreal_asset": "/Game/Operative/Animations/ranged_fire",
+      "frame_range": [
+        1,
+        14
+      ],
+      "frame_count": 14,
+      "fps": 30,
+      "duration_seconds": 0.43333333333333335,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "muzzle_fire",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        }
+      ],
+      "behavior": "Wrist-emitter single shot, recoil and recovery; supports moving upper-body layering."
+    },
+    {
+      "id": "ranged_burst",
+      "form": "one_shot",
+      "source_action": "ranged_burst",
+      "export_file": "export/animations/ranged_burst.fbx",
+      "export_take": "ranged_burst",
+      "unreal_asset": "/Game/Operative/Animations/ranged_burst",
+      "frame_range": [
+        1,
+        23
+      ],
+      "frame_count": 23,
+      "fps": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "muzzle_fire",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        },
+        {
+          "name": "muzzle_fire",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "muzzle_fire",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "behavior": "Three-shot burst with three distinct muzzle-event markers."
+    },
+    {
+      "id": "reload",
+      "form": "one_shot",
+      "source_action": "reload",
+      "export_file": "export/animations/reload.fbx",
+      "export_take": "reload",
+      "unreal_asset": "/Game/Operative/Animations/reload",
+      "frame_range": [
+        1,
+        67
+      ],
+      "frame_count": 67,
+      "fps": 30,
+      "duration_seconds": 2.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "reload_handoff",
+          "frame": 25,
+          "time_seconds": 0.8
+        },
+        {
+          "name": "reload_insert",
+          "frame": 52,
+          "time_seconds": 1.7
+        }
+      ],
+      "behavior": "Physical emitter-cell manipulation with correct hand/object contact."
+    },
+    {
+      "id": "cast_directional",
+      "form": "one_shot",
+      "source_action": "cast_directional",
+      "export_file": "export/animations/cast_directional.fbx",
+      "export_take": "cast_directional",
+      "unreal_asset": "/Game/Operative/Animations/cast_directional",
+      "frame_range": [
+        1,
+        29
+      ],
+      "frame_count": 29,
+      "fps": 30,
+      "duration_seconds": 0.9333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "cast_release",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        }
+      ],
+      "behavior": "Readable direction-targeted release."
+    },
+    {
+      "id": "cast_ground",
+      "form": "one_shot",
+      "source_action": "cast_ground",
+      "export_file": "export/animations/cast_ground.fbx",
+      "export_take": "cast_ground",
+      "unreal_asset": "/Game/Operative/Animations/cast_ground",
+      "frame_range": [
+        1,
+        40
+      ],
+      "frame_count": 40,
+      "fps": 30,
+      "duration_seconds": 1.3,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "cast_release",
+          "frame": 27,
+          "time_seconds": 0.8666666666666667
+        }
+      ],
+      "behavior": "Ground-targeted placement/cast with look direction."
+    },
+    {
+      "id": "cast_self",
+      "form": "one_shot",
+      "source_action": "cast_self",
+      "export_file": "export/animations/cast_self.fbx",
+      "export_take": "cast_self",
+      "unreal_asset": "/Game/Operative/Animations/cast_self",
+      "frame_range": [
+        1,
+        30
+      ],
+      "frame_count": 30,
+      "fps": 30,
+      "duration_seconds": 0.9666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "cast_release",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        }
+      ],
+      "behavior": "Self-centered defensive/emission cast."
+    },
+    {
+      "id": "channel_start",
+      "form": "one_shot",
+      "source_action": "channel_start",
+      "export_file": "export/animations/channel_start.fbx",
+      "export_take": "channel_start",
+      "unreal_asset": "/Game/Operative/Animations/channel_start",
+      "frame_range": [
+        1,
+        21
+      ],
+      "frame_count": 21,
+      "fps": 30,
+      "duration_seconds": 0.6666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "channel",
+      "events": [
+        {
+          "name": "channel_start",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        }
+      ],
+      "behavior": "Enter sustainable channel pose."
+    },
+    {
+      "id": "channel_loop",
+      "form": "loop",
+      "source_action": "channel_loop",
+      "export_file": "export/animations/channel_loop.fbx",
+      "export_take": "channel_loop",
+      "unreal_asset": "/Game/Operative/Animations/channel_loop",
+      "frame_range": [
+        1,
+        49
+      ],
+      "frame_count": 49,
+      "fps": 30,
+      "duration_seconds": 1.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "channel",
+      "exit_state": "channel",
+      "events": [],
+      "behavior": "Sustained beam-like emission, with restrained motion."
+    },
+    {
+      "id": "channel_end",
+      "form": "one_shot",
+      "source_action": "channel_end",
+      "export_file": "export/animations/channel_end.fbx",
+      "export_take": "channel_end",
+      "unreal_asset": "/Game/Operative/Animations/channel_end",
+      "frame_range": [
+        1,
+        19
+      ],
+      "frame_count": 19,
+      "fps": 30,
+      "duration_seconds": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "channel",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "channel_end",
+          "frame": 7,
+          "time_seconds": 0.2
+        }
+      ],
+      "behavior": "Deliberate successful channel release."
+    },
+    {
+      "id": "channel_interrupt",
+      "form": "one_shot",
+      "source_action": "channel_interrupt",
+      "export_file": "export/animations/channel_interrupt.fbx",
+      "export_take": "channel_interrupt",
+      "unreal_asset": "/Game/Operative/Animations/channel_interrupt",
+      "frame_range": [
+        1,
+        14
+      ],
+      "frame_count": 14,
+      "fps": 30,
+      "duration_seconds": 0.43333333333333335,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "channel",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "channel_interrupt",
+          "frame": 2,
+          "time_seconds": 0.03333333333333333
+        }
+      ],
+      "behavior": "Forced channel interruption distinct from completion."
+    },
+    {
+      "id": "charge_start",
+      "form": "one_shot",
+      "source_action": "charge_start",
+      "export_file": "export/animations/charge_start.fbx",
+      "export_take": "charge_start",
+      "unreal_asset": "/Game/Operative/Animations/charge_start",
+      "frame_range": [
+        1,
+        26
+      ],
+      "frame_count": 26,
+      "fps": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "charge",
+      "events": [
+        {
+          "name": "charge_start",
+          "frame": 21,
+          "time_seconds": 0.6666666666666666
+        }
+      ],
+      "behavior": "Wind up and accumulate energy."
+    },
+    {
+      "id": "charge_hold",
+      "form": "loop",
+      "source_action": "charge_hold",
+      "export_file": "export/animations/charge_hold.fbx",
+      "export_take": "charge_hold",
+      "unreal_asset": "/Game/Operative/Animations/charge_hold",
+      "frame_range": [
+        1,
+        34
+      ],
+      "frame_count": 34,
+      "fps": 30,
+      "duration_seconds": 1.1,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "charge",
+      "exit_state": "charge",
+      "events": [],
+      "behavior": "Hold charge without freezing the whole character."
+    },
+    {
+      "id": "charge_release",
+      "form": "one_shot",
+      "source_action": "charge_release",
+      "export_file": "export/animations/charge_release.fbx",
+      "export_take": "charge_release",
+      "unreal_asset": "/Game/Operative/Animations/charge_release",
+      "frame_range": [
+        1,
+        24
+      ],
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.7666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "charge",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "charge_release",
+          "frame": 10,
+          "time_seconds": 0.3
+        }
+      ],
+      "behavior": "Forceful release with weight transfer."
+    },
+    {
+      "id": "charge_cancel",
+      "form": "one_shot",
+      "source_action": "charge_cancel",
+      "export_file": "export/animations/charge_cancel.fbx",
+      "export_take": "charge_cancel",
+      "unreal_asset": "/Game/Operative/Animations/charge_cancel",
+      "frame_range": [
+        1,
+        19
+      ],
+      "frame_count": 19,
+      "fps": 30,
+      "duration_seconds": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "charge",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "charge_cancel",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        }
+      ],
+      "behavior": "Safely cancel the stored charge."
+    },
+    {
+      "id": "deploy",
+      "form": "one_shot",
+      "source_action": "deploy",
+      "export_file": "export/animations/deploy.fbx",
+      "export_take": "deploy",
+      "unreal_asset": "/Game/Operative/Animations/deploy",
+      "frame_range": [
+        1,
+        54
+      ],
+      "frame_count": 54,
+      "fps": 30,
+      "duration_seconds": 1.7666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "deploy_attach",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        },
+        {
+          "name": "deploy_release",
+          "frame": 39,
+          "time_seconds": 1.2666666666666666
+        }
+      ],
+      "behavior": "Place a visible small drone/beacon prop using believable contact."
+    },
+    {
+      "id": "uplink_start",
+      "form": "one_shot",
+      "source_action": "uplink_start",
+      "export_file": "export/animations/uplink_start.fbx",
+      "export_take": "uplink_start",
+      "unreal_asset": "/Game/Operative/Animations/uplink_start",
+      "frame_range": [
+        1,
+        29
+      ],
+      "frame_count": 29,
+      "fps": 30,
+      "duration_seconds": 0.9333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "uplink",
+      "events": [
+        {
+          "name": "uplink_start",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "behavior": "Begin recall-like console gesture."
+    },
+    {
+      "id": "uplink_loop",
+      "form": "loop",
+      "source_action": "uplink_loop",
+      "export_file": "export/animations/uplink_loop.fbx",
+      "export_take": "uplink_loop",
+      "unreal_asset": "/Game/Operative/Animations/uplink_loop",
+      "frame_range": [
+        1,
+        52
+      ],
+      "frame_count": 52,
+      "fps": 30,
+      "duration_seconds": 1.7,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "uplink",
+      "exit_state": "uplink",
+      "events": [],
+      "behavior": "Maintain recall gesture; feet remain planted."
+    },
+    {
+      "id": "uplink_end",
+      "form": "one_shot",
+      "source_action": "uplink_end",
+      "export_file": "export/animations/uplink_end.fbx",
+      "export_take": "uplink_end",
+      "unreal_asset": "/Game/Operative/Animations/uplink_end",
+      "frame_range": [
+        1,
+        22
+      ],
+      "frame_count": 22,
+      "fps": 30,
+      "duration_seconds": 0.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "uplink",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "uplink_end",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        }
+      ],
+      "behavior": "Successful completion cue; later blink is separate."
+    },
+    {
+      "id": "uplink_cancel",
+      "form": "one_shot",
+      "source_action": "uplink_cancel",
+      "export_file": "export/animations/uplink_cancel.fbx",
+      "export_take": "uplink_cancel",
+      "unreal_asset": "/Game/Operative/Animations/uplink_cancel",
+      "frame_range": [
+        1,
+        17
+      ],
+      "frame_count": 17,
+      "fps": 30,
+      "duration_seconds": 0.5333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "uplink",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "uplink_cancel",
+          "frame": 4,
+          "time_seconds": 0.1
+        }
+      ],
+      "behavior": "Interrupted/canceled recall, clean return to control."
+    },
+    {
+      "id": "hit_f",
+      "form": "additive",
+      "source_action": "hit_f",
+      "export_file": "export/animations/hit_f.fbx",
+      "export_take": "hit_f",
+      "unreal_asset": "/Game/Operative/Animations/hit_f",
+      "frame_range": [
+        1,
+        13
+      ],
+      "frame_count": 13,
+      "fps": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "additive_upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Reaction to hit from front; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_b",
+      "form": "additive",
+      "source_action": "hit_b",
+      "export_file": "export/animations/hit_b.fbx",
+      "export_take": "hit_b",
+      "unreal_asset": "/Game/Operative/Animations/hit_b",
+      "frame_range": [
+        1,
+        13
+      ],
+      "frame_count": 13,
+      "fps": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "additive_upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Reaction to hit from back; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_l",
+      "form": "additive",
+      "source_action": "hit_l",
+      "export_file": "export/animations/hit_l.fbx",
+      "export_take": "hit_l",
+      "unreal_asset": "/Game/Operative/Animations/hit_l",
+      "frame_range": [
+        1,
+        13
+      ],
+      "frame_count": 13,
+      "fps": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "additive_upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Reaction to hit from left; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_r",
+      "form": "additive",
+      "source_action": "hit_r",
+      "export_file": "export/animations/hit_r.fbx",
+      "export_take": "hit_r",
+      "unreal_asset": "/Game/Operative/Animations/hit_r",
+      "frame_range": [
+        1,
+        13
+      ],
+      "frame_count": 13,
+      "fps": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "additive_upper",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Reaction to hit from right; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "stun_start",
+      "form": "one_shot",
+      "source_action": "stun_start",
+      "export_file": "export/animations/stun_start.fbx",
+      "export_take": "stun_start",
+      "unreal_asset": "/Game/Operative/Animations/stun_start",
+      "frame_range": [
+        1,
+        24
+      ],
+      "frame_count": 24,
+      "fps": 30,
+      "duration_seconds": 0.7666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "stun",
+      "events": [],
+      "behavior": "Lose control and enter stun."
+    },
+    {
+      "id": "stun_loop",
+      "form": "loop",
+      "source_action": "stun_loop",
+      "export_file": "export/animations/stun_loop.fbx",
+      "export_take": "stun_loop",
+      "unreal_asset": "/Game/Operative/Animations/stun_loop",
+      "frame_range": [
+        1,
+        52
+      ],
+      "frame_count": 52,
+      "fps": 30,
+      "duration_seconds": 1.7,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "stun",
+      "exit_state": "stun",
+      "events": [],
+      "behavior": "Disoriented stable pose, alive and breathing."
+    },
+    {
+      "id": "stun_end",
+      "form": "one_shot",
+      "source_action": "stun_end",
+      "export_file": "export/animations/stun_end.fbx",
+      "export_take": "stun_end",
+      "unreal_asset": "/Game/Operative/Animations/stun_end",
+      "frame_range": [
+        1,
+        33
+      ],
+      "frame_count": 33,
+      "fps": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "stun",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Regain control without sliding."
+    },
+    {
+      "id": "knockback",
+      "form": "one_shot",
+      "source_action": "knockback",
+      "export_file": "export/animations/knockback.fbx",
+      "export_take": "knockback",
+      "unreal_asset": "/Game/Operative/Animations/knockback",
+      "frame_range": [
+        1,
+        25
+      ],
+      "frame_count": 25,
+      "fps": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Reaction to backward forced travel; travel is controlled by the host."
+    },
+    {
+      "id": "knockup_start",
+      "form": "one_shot",
+      "source_action": "knockup_start",
+      "export_file": "export/animations/knockup_start.fbx",
+      "export_take": "knockup_start",
+      "unreal_asset": "/Game/Operative/Animations/knockup_start",
+      "frame_range": [
+        1,
+        20
+      ],
+      "frame_count": 20,
+      "fps": 30,
+      "duration_seconds": 0.6333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "living",
+      "exit_state": "knockup",
+      "events": [],
+      "behavior": "Forced launch, distinct from voluntary jump."
+    },
+    {
+      "id": "knockup_air",
+      "form": "loop",
+      "source_action": "knockup_air",
+      "export_file": "export/animations/knockup_air.fbx",
+      "export_take": "knockup_air",
+      "unreal_asset": "/Game/Operative/Animations/knockup_air",
+      "frame_range": [
+        1,
+        34
+      ],
+      "frame_count": 34,
+      "fps": 30,
+      "duration_seconds": 1.1,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "knockup",
+      "exit_state": "knockup",
+      "events": [],
+      "behavior": "Helpless airborne pose."
+    },
+    {
+      "id": "knockdown_front",
+      "form": "one_shot",
+      "source_action": "knockdown_front",
+      "export_file": "export/animations/knockdown_front.fbx",
+      "export_take": "knockdown_front",
+      "unreal_asset": "/Game/Operative/Animations/knockdown_front",
+      "frame_range": [
+        1,
+        43
+      ],
+      "frame_count": 43,
+      "fps": 30,
+      "duration_seconds": 1.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "living",
+      "exit_state": "prone_front",
+      "events": [
+        {
+          "name": "floor_contact",
+          "frame": 34,
+          "time_seconds": 1.1
+        }
+      ],
+      "behavior": "Fall into a face-down position."
+    },
+    {
+      "id": "knockdown_back",
+      "form": "one_shot",
+      "source_action": "knockdown_back",
+      "export_file": "export/animations/knockdown_back.fbx",
+      "export_take": "knockdown_back",
+      "unreal_asset": "/Game/Operative/Animations/knockdown_back",
+      "frame_range": [
+        1,
+        48
+      ],
+      "frame_count": 48,
+      "fps": 30,
+      "duration_seconds": 1.5666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "living",
+      "exit_state": "prone_back",
+      "events": [
+        {
+          "name": "floor_contact",
+          "frame": 41,
+          "time_seconds": 1.3333333333333333
+        }
+      ],
+      "behavior": "Fall into a face-up position."
+    },
+    {
+      "id": "prone_front",
+      "form": "loop",
+      "source_action": "prone_front",
+      "export_file": "export/animations/prone_front.fbx",
+      "export_take": "prone_front",
+      "unreal_asset": "/Game/Operative/Animations/prone_front",
+      "frame_range": [
+        1,
+        59
+      ],
+      "frame_count": 59,
+      "fps": 30,
+      "duration_seconds": 1.9333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "prone_front",
+      "exit_state": "prone_front",
+      "events": [],
+      "behavior": "Face-down floor pose with restrained life motion."
+    },
+    {
+      "id": "prone_back",
+      "form": "loop",
+      "source_action": "prone_back",
+      "export_file": "export/animations/prone_back.fbx",
+      "export_take": "prone_back",
+      "unreal_asset": "/Game/Operative/Animations/prone_back",
+      "frame_range": [
+        1,
+        68
+      ],
+      "frame_count": 68,
+      "fps": 30,
+      "duration_seconds": 2.2333333333333334,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "prone_back",
+      "exit_state": "prone_back",
+      "events": [],
+      "behavior": "Face-up floor pose with restrained life motion."
+    },
+    {
+      "id": "getup_front",
+      "form": "one_shot",
+      "source_action": "getup_front",
+      "export_file": "export/animations/getup_front.fbx",
+      "export_take": "getup_front",
+      "unreal_asset": "/Game/Operative/Animations/getup_front",
+      "frame_range": [
+        1,
+        66
+      ],
+      "frame_count": 66,
+      "fps": 30,
+      "duration_seconds": 2.1666666666666665,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "prone_front",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "hand_plant",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 44,
+          "time_seconds": 1.4333333333333333
+        }
+      ],
+      "behavior": "Stand from face-down through plausible supporting contacts."
+    },
+    {
+      "id": "getup_back",
+      "form": "one_shot",
+      "source_action": "getup_back",
+      "export_file": "export/animations/getup_back.fbx",
+      "export_take": "getup_back",
+      "unreal_asset": "/Game/Operative/Animations/getup_back",
+      "frame_range": [
+        1,
+        74
+      ],
+      "frame_count": 74,
+      "fps": 30,
+      "duration_seconds": 2.433333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "prone_back",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "hand_plant",
+          "frame": 27,
+          "time_seconds": 0.8666666666666667
+        },
+        {
+          "name": "foot_R",
+          "frame": 54,
+          "time_seconds": 1.7666666666666666
+        }
+      ],
+      "behavior": "Stand from face-up through plausible supporting contacts."
+    },
+    {
+      "id": "sleep_start",
+      "form": "one_shot",
+      "source_action": "sleep_start",
+      "export_file": "export/animations/sleep_start.fbx",
+      "export_take": "sleep_start",
+      "unreal_asset": "/Game/Operative/Animations/sleep_start",
+      "frame_range": [
+        1,
+        75
+      ],
+      "frame_count": 75,
+      "fps": 30,
+      "duration_seconds": 2.466666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "sleep",
+      "events": [],
+      "behavior": "Enter a stable sleep posture."
+    },
+    {
+      "id": "sleep_loop",
+      "form": "loop",
+      "source_action": "sleep_loop",
+      "export_file": "export/animations/sleep_loop.fbx",
+      "export_take": "sleep_loop",
+      "unreal_asset": "/Game/Operative/Animations/sleep_loop",
+      "frame_range": [
+        1,
+        83
+      ],
+      "frame_count": 83,
+      "fps": 30,
+      "duration_seconds": 2.7333333333333334,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "sleep",
+      "exit_state": "sleep",
+      "events": [],
+      "behavior": "Sustained sleeping posture with breathing."
+    },
+    {
+      "id": "sleep_end",
+      "form": "one_shot",
+      "source_action": "sleep_end",
+      "export_file": "export/animations/sleep_end.fbx",
+      "export_take": "sleep_end",
+      "unreal_asset": "/Game/Operative/Animations/sleep_end",
+      "frame_range": [
+        1,
+        63
+      ],
+      "frame_count": 63,
+      "fps": 30,
+      "duration_seconds": 2.066666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "sleep",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Awaken and return to readiness."
+    },
+    {
+      "id": "death_front",
+      "form": "one_shot",
+      "source_action": "death_front",
+      "export_file": "export/animations/death_front.fbx",
+      "export_take": "death_front",
+      "unreal_asset": "/Game/Operative/Animations/death_front",
+      "frame_range": [
+        1,
+        64
+      ],
+      "frame_count": 64,
+      "fps": 30,
+      "duration_seconds": 2.1,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "living",
+      "exit_state": "dead_front",
+      "events": [
+        {
+          "name": "floor_contact",
+          "frame": 47,
+          "time_seconds": 1.5333333333333334
+        }
+      ],
+      "behavior": "Front-impact death ending in a clear stable body pose."
+    },
+    {
+      "id": "death_back",
+      "form": "one_shot",
+      "source_action": "death_back",
+      "export_file": "export/animations/death_back.fbx",
+      "export_take": "death_back",
+      "unreal_asset": "/Game/Operative/Animations/death_back",
+      "frame_range": [
+        1,
+        72
+      ],
+      "frame_count": 72,
+      "fps": 30,
+      "duration_seconds": 2.3666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "living",
+      "exit_state": "dead_back",
+      "events": [
+        {
+          "name": "floor_contact",
+          "frame": 57,
+          "time_seconds": 1.8666666666666667
+        }
+      ],
+      "behavior": "Back-impact death, not a mirrored duplicate with impossible contacts."
+    },
+    {
+      "id": "dead_front",
+      "form": "pose",
+      "source_action": "dead_front",
+      "export_file": "export/animations/dead_front.fbx",
+      "export_take": "dead_front",
+      "unreal_asset": "/Game/Operative/Animations/dead_front",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "dead_front",
+      "exit_state": "dead_front",
+      "events": [],
+      "behavior": "Held final pose of death_front."
+    },
+    {
+      "id": "dead_back",
+      "form": "pose",
+      "source_action": "dead_back",
+      "export_file": "export/animations/dead_back.fbx",
+      "export_take": "dead_back",
+      "unreal_asset": "/Game/Operative/Animations/dead_back",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "dead_back",
+      "exit_state": "dead_back",
+      "events": [],
+      "behavior": "Held final pose of death_back."
+    },
+    {
+      "id": "respawn",
+      "form": "one_shot",
+      "source_action": "respawn",
+      "export_file": "export/animations/respawn.fbx",
+      "export_take": "respawn",
+      "unreal_asset": "/Game/Operative/Animations/respawn",
+      "frame_range": [
+        1,
+        67
+      ],
+      "frame_count": 67,
+      "fps": 30,
+      "duration_seconds": 2.2,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "dead",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "restore",
+          "frame": 43,
+          "time_seconds": 1.4
+        }
+      ],
+      "behavior": "Reconstruct/activate and settle into a ready living stance; not reverse playback of a death."
+    },
+    {
+      "id": "greet",
+      "form": "one_shot",
+      "source_action": "greet",
+      "export_file": "export/animations/greet.fbx",
+      "export_take": "greet",
+      "unreal_asset": "/Game/Operative/Animations/greet",
+      "frame_range": [
+        1,
+        60
+      ],
+      "frame_count": 60,
+      "fps": 30,
+      "duration_seconds": 1.9666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Short intentional social greeting."
+    },
+    {
+      "id": "victory",
+      "form": "one_shot",
+      "source_action": "victory",
+      "export_file": "export/animations/victory.fbx",
+      "export_take": "victory",
+      "unreal_asset": "/Game/Operative/Animations/victory",
+      "frame_range": [
+        1,
+        82
+      ],
+      "frame_count": 82,
+      "fps": 30,
+      "duration_seconds": 2.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Confident celebration with readable face and hands."
+    },
+    {
+      "id": "defeat",
+      "form": "one_shot",
+      "source_action": "defeat",
+      "export_file": "export/animations/defeat.fbx",
+      "export_take": "defeat",
+      "unreal_asset": "/Game/Operative/Animations/defeat",
+      "frame_range": [
+        1,
+        78
+      ],
+      "frame_count": 78,
+      "fps": 30,
+      "duration_seconds": 2.566666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [],
+      "behavior": "Disappointment, nonfatal, distinct from death."
+    },
+    {
+      "id": "dialogue",
+      "form": "one_shot",
+      "source_action": "dialogue",
+      "export_file": "export/animations/dialogue.fbx",
+      "export_take": "dialogue",
+      "unreal_asset": "/Game/Operative/Animations/dialogue",
+      "frame_range": [
+        1,
+        445
+      ],
+      "frame_count": 445,
+      "fps": 30,
+      "duration_seconds": 14.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "full",
+      "entry_state": "ground",
+      "exit_state": "ground",
+      "events": [
+        {
+          "name": "relief",
+          "frame": 205,
+          "time_seconds": 6.8
+        }
+      ],
+      "behavior": "Original spoken performance with synchronized lips, eyes, facial expression, hand gestures and body acting; include audio and alignment."
+    },
+    {
+      "id": "aim_down_left",
+      "form": "pose",
+      "source_action": "aim_down_left",
+      "export_file": "export/animations/aim_down_left.fbx",
+      "export_take": "aim_down_left",
+      "unreal_asset": "/Game/Operative/Animations/aim_down_left",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch down / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_down_center",
+      "form": "pose",
+      "source_action": "aim_down_center",
+      "export_file": "export/animations/aim_down_center.fbx",
+      "export_take": "aim_down_center",
+      "unreal_asset": "/Game/Operative/Animations/aim_down_center",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch down / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_down_right",
+      "form": "pose",
+      "source_action": "aim_down_right",
+      "export_file": "export/animations/aim_down_right.fbx",
+      "export_take": "aim_down_right",
+      "unreal_asset": "/Game/Operative/Animations/aim_down_right",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch down / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_left",
+      "form": "pose",
+      "source_action": "aim_level_left",
+      "export_file": "export/animations/aim_level_left.fbx",
+      "export_take": "aim_level_left",
+      "unreal_asset": "/Game/Operative/Animations/aim_level_left",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch level / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_center",
+      "form": "pose",
+      "source_action": "aim_level_center",
+      "export_file": "export/animations/aim_level_center.fbx",
+      "export_take": "aim_level_center",
+      "unreal_asset": "/Game/Operative/Animations/aim_level_center",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch level / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_right",
+      "form": "pose",
+      "source_action": "aim_level_right",
+      "export_file": "export/animations/aim_level_right.fbx",
+      "export_take": "aim_level_right",
+      "unreal_asset": "/Game/Operative/Animations/aim_level_right",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch level / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_left",
+      "form": "pose",
+      "source_action": "aim_up_left",
+      "export_file": "export/animations/aim_up_left.fbx",
+      "export_take": "aim_up_left",
+      "unreal_asset": "/Game/Operative/Animations/aim_up_left",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch up / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_center",
+      "form": "pose",
+      "source_action": "aim_up_center",
+      "export_file": "export/animations/aim_up_center.fbx",
+      "export_take": "aim_up_center",
+      "unreal_asset": "/Game/Operative/Animations/aim_up_center",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch up / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_right",
+      "form": "pose",
+      "source_action": "aim_up_right",
+      "export_file": "export/animations/aim_up_right.fbx",
+      "export_take": "aim_up_right",
+      "unreal_asset": "/Game/Operative/Animations/aim_up_right",
+      "frame_range": [
+        1,
+        2
+      ],
+      "frame_count": 2,
+      "fps": 30,
+      "duration_seconds": 0.03333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "layer": "upper",
+      "entry_state": "living",
+      "exit_state": "living",
+      "events": [],
+      "behavior": "Aim pose at pitch up / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    }
+  ]
+}

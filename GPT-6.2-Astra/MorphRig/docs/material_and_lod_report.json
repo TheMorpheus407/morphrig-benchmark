@@ -1,0 +1,64 @@
+{
+  "standing_height_m": 1.8,
+  "scale_convention": "Blender meters, +Z up, -Y forward, +X anatomical left. Mesh and armature object transforms are identity.",
+  "lods": [
+    {
+      "lod": 0,
+      "mesh": "Operative_LOD0",
+      "triangles": 55176,
+      "vertices": 28612,
+      "max_influences": 2,
+      "morphs": 27,
+      "materials": 6,
+      "height_m": 1.8
+    },
+    {
+      "lod": 1,
+      "mesh": "Operative_LOD1",
+      "triangles": 37130,
+      "vertices": 19449,
+      "max_influences": 2,
+      "morphs": 27,
+      "materials": 6,
+      "height_m": 1.799812
+    },
+    {
+      "lod": 2,
+      "mesh": "Operative_LOD2",
+      "triangles": 19764,
+      "vertices": 10572,
+      "max_influences": 2,
+      "morphs": 27,
+      "materials": 6,
+      "height_m": 1.798974
+    }
+  ],
+  "material_slots": [
+    "M_Skin",
+    "M_Textile",
+    "M_Ceramic",
+    "M_Alloy",
+    "M_Optics",
+    "M_Signal"
+  ],
+  "material_inputs": {
+    "base_color": "Atlas_Color.png",
+    "packed_non_color_R_AO_G_roughness_B_metalness": "Atlas_ORM.png",
+    "tangent_space_OpenGL_normal": "Atlas_Normal.png"
+  },
+  "texture_resolution": [
+    2048,
+    2048
+  ],
+  "texture_memory_estimate": {
+    "basis": "Three 2048-square texture images. Source RGB8 texels, 36 MiB excluding mipmaps. Estimated BC7 color, BC5 normal and BC1 masks with full mip chains at 4/3 base size.",
+    "source_uncompressed_mib": 36,
+    "estimated_runtime_compressed_mib": 13.3333
+  },
+  "deform_bones": 62,
+  "accent_variants": [
+    "M_Signal",
+    "M_Signal_Aquamarine"
+  ],
+  "atlas_chart_count": 790
+}

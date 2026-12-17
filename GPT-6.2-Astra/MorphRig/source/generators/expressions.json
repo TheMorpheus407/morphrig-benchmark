@@ -1,0 +1,9 @@
+{
+  "neutral": {},
+  "joy_confidence": {"Smile_L":0.73,"Smile_R":0.86,"Cheek_L":0.38,"Cheek_R":0.50,"Squint_L":0.17,"Squint_R":0.24,"BrowUp_L":0.17},
+  "anger": {"BrowDown_L":0.85,"BrowDown_R":0.95,"Squint_L":0.52,"Squint_R":0.42,"Frown_L":0.37,"Frown_R":0.33,"LipSeal":0.35},
+  "concern_sadness": {"BrowUp_L":0.72,"BrowUp_R":0.54,"Frown_L":0.72,"Frown_R":0.62,"Cheek_L":0.13,"Cheek_R":0.18},
+  "surprise": {"BrowUp_L":0.91,"BrowUp_R":0.98,"JawOpen":0.65,"Funnel":0.38},
+  "pain": {"Blink_L":0.57,"Squint_L":0.81,"Squint_R":0.61,"BrowDown_L":0.53,"BrowUp_R":0.35,"Frown_L":0.78,"Frown_R":0.36,"LipWide":0.28},
+  "focus": {"BrowDown_L":0.42,"BrowDown_R":0.55,"Squint_L":0.30,"Squint_R":0.34,"LipSeal":0.20}
+}

@@ -1,0 +1,187 @@
+{
+  "blender": "5.1.1",
+  "actions": 96,
+  "motion_entries": 85,
+  "static_entries": 11,
+  "deform_bones": 62,
+  "lods": [
+    {
+      "level": 0,
+      "triangles": 55176,
+      "material_slots": 6,
+      "max_weight_sum_error": 2.9802322387695312e-08,
+      "max_influences": 2
+    },
+    {
+      "level": 1,
+      "triangles": 37130,
+      "material_slots": 6,
+      "max_weight_sum_error": 2.9802322387695312e-08,
+      "max_influences": 2
+    },
+    {
+      "level": 2,
+      "triangles": 19764,
+      "material_slots": 6,
+      "max_weight_sum_error": 2.9802322387695312e-08,
+      "max_influences": 2
+    }
+  ],
+  "loop_errors": {
+    "idle_relaxed": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "idle_combat": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "idle_wounded": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "walk_f": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "walk_fl": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "walk_l": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "walk_bl": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 3e-07
+    },
+    "walk_b": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "walk_br": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "walk_r": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "walk_fr": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "run_f": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "run_fl": {
+      "position_m": 5e-07,
+      "quaternion_dot_error": 1.8e-07
+    },
+    "run_l": {
+      "position_m": 5e-07,
+      "quaternion_dot_error": 6e-07
+    },
+    "run_bl": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 3.6e-07
+    },
+    "run_b": {
+      "position_m": 6e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "run_br": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "run_r": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 6.6e-07
+    },
+    "run_fr": {
+      "position_m": 2e-07,
+      "quaternion_dot_error": 2.4e-07
+    },
+    "sprint_f": {
+      "position_m": 3e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "jump_air": {
+      "position_m": 4e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "fall": {
+      "position_m": 6e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "channel_loop": {
+      "position_m": 8e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "charge_hold": {
+      "position_m": 5e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "uplink_loop": {
+      "position_m": 7e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "stun_loop": {
+      "position_m": 2e-07,
+      "quaternion_dot_error": 1.2e-07
+    },
+    "knockup_air": {
+      "position_m": 1.1e-06,
+      "quaternion_dot_error": 1.8e-07
+    },
+    "prone_front": {
+      "position_m": 6e-07,
+      "quaternion_dot_error": 6e-08
+    },
+    "prone_back": {
+      "position_m": 5e-07,
+      "quaternion_dot_error": 1.8e-07
+    },
+    "sleep_loop": {
+      "position_m": 2e-07,
+      "quaternion_dot_error": 2.4e-07
+    }
+  },
+  "root_travel_m": {
+    "dash_f": [
+      0.0,
+      -2.0,
+      0.0
+    ],
+    "dash_b": [
+      0.0,
+      2.0,
+      0.0
+    ],
+    "dash_l": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "dash_r": [
+      -2.0,
+      0.0,
+      0.0
+    ]
+  },
+  "held_pose_errors": {
+    "front": {
+      "max_m": 7.410238241646502e-07,
+      "max_quaternion_dot_error": 5.960464477539063e-08
+    },
+    "back": {
+      "max_m": 7.679526925811388e-07,
+      "max_quaternion_dot_error": 1.1920928955078125e-07
+    }
+  },
+  "source_to_bake_max_joint_error_m": 9.103133886636057e-07,
+  "source_to_bake_max_quaternion_dot_error": 8.940696716308594e-07,
+  "packed_image_count": 3
+}

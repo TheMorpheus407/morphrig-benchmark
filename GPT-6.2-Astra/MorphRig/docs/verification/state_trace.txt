@@ -1,0 +1,99 @@
+MORPH STATE  -> idle_relaxed
+MORPH READY: 96 clips, 27 morphs, 6 material slots
+MORPH CUE move t=0.400 rate=1.00 position=V(Z=92.26)
+MORPH STATE idle_relaxed -> start_f
+MORPH STATE start_f -> run_r
+MORPH EVENT run_r foot_L 0.0000
+MORPH CUE ranged_burst t=0.911 rate=1.00 position=V(Y=172.07, Z=92.26)
+MORPH EVENT run_r foot_R 0.3667
+MORPH EVENT ranged_burst muzzle_fire 0.1667
+MORPH EVENT ranged_burst muzzle_fire 0.3667
+MORPH EVENT run_r foot_L 0.0000
+MORPH CUE reverse t=1.382 rate=1.00 position=V(Y=360.58, Z=92.26)
+MORPH STATE run_r -> walk_r
+MORPH EVENT ranged_burst muzzle_fire 0.5333
+MORPH STATE walk_r -> stop_f
+MORPH CUE hit_l t=1.619 rate=1.00 position=V(Y=364.91, Z=92.26)
+MORPH EVENT stop_f foot_L 0.2000
+MORPH EVENT stop_f foot_R 0.5333
+MORPH STATE stop_f -> idle_combat
+MORPH STATE idle_combat -> start_f
+MORPH CUE cast_directional t=2.407 rate=1.00 position=V(Y=348.58, Z=92.26)
+MORPH STATE start_f -> run_l
+MORPH EVENT run_l foot_L 0.0000
+MORPH EVENT run_l foot_R 0.3667
+MORPH EVENT cast_directional cast_release 0.4333
+MORPH CUE stop t=3.105 rate=1.00 position=V(Y=74.10, Z=92.26)
+MORPH STATE run_l -> walk_l
+MORPH STATE walk_l -> stop_f
+MORPH EVENT stop_f foot_L 0.2000
+MORPH EVENT stop_f foot_R 0.5333
+MORPH STATE stop_f -> idle_combat
+MORPH CUE channel_start t=4.103 rate=1.00 position=V(Y=64.91, Z=92.26)
+MORPH STATE idle_combat -> channel_start
+MORPH EVENT channel_start channel_start 0.5667
+MORPH STATE channel_start -> channel_loop
+MORPH CUE channel_interrupt t=5.612 rate=1.00 position=V(Y=64.91, Z=92.26)
+MORPH STATE channel_loop -> channel_interrupt
+MORPH EVENT channel_interrupt channel_interrupt 0.0333
+MORPH STATE channel_interrupt -> idle_combat
+MORPH CUE charge_start t=6.707 rate=1.00 position=V(Y=64.91, Z=92.26)
+MORPH STATE idle_combat -> charge_start
+MORPH EVENT charge_start charge_start 0.6667
+MORPH STATE charge_start -> charge_hold
+MORPH CUE charge_release t=8.104 rate=1.00 position=V(Y=64.91, Z=92.26)
+MORPH STATE charge_hold -> charge_release
+MORPH EVENT charge_release charge_release 0.3000
+MORPH STATE charge_release -> idle_combat
+MORPH CUE slow t=9.514 rate=1.00 position=V(Y=64.91, Z=92.26)
+MORPH CUE melee_2 t=9.616 rate=0.50 position=V(Y=64.91, Z=92.26)
+MORPH STATE idle_combat -> melee_2
+MORPH EVENT melee_2 hit_open 0.3667
+MORPH EVENT melee_2 hit_close 0.5667
+MORPH EVENT melee_2 recovery 0.6333
+MORPH STATE melee_2 -> idle_combat
+MORPH CUE fast t=11.706 rate=0.50 position=V(Y=64.91, Z=92.26)
+MORPH CUE dash_r t=11.807 rate=1.50 position=V(Y=64.91, Z=92.26)
+MORPH STATE idle_combat -> dash_r
+MORPH STATE dash_r -> idle_combat
+MORPH CUE normal t=12.806 rate=1.50 position=V(Y=264.91, Z=92.26)
+MORPH CUE uplink_start t=13.007 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE idle_combat -> uplink_start
+MORPH EVENT uplink_start uplink_start 0.8333
+MORPH STATE uplink_start -> uplink_loop
+MORPH CUE uplink_cancel t=14.515 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE uplink_loop -> uplink_cancel
+MORPH EVENT uplink_cancel uplink_cancel 0.1000
+MORPH STATE uplink_cancel -> idle_combat
+MORPH CUE knockdown_back t=15.610 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE idle_combat -> knockdown_back
+MORPH EVENT knockdown_back floor_contact 1.3333
+MORPH STATE knockdown_back -> prone_back
+MORPH CUE getup_back t=18.506 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE prone_back -> getup_back
+MORPH EVENT getup_back hand_plant 0.8667
+MORPH EVENT getup_back foot_R 1.7667
+MORPH STATE getup_back -> idle_combat
+MORPH CUE cast_ground t=21.402 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE idle_combat -> cast_ground
+MORPH CUE death_front t=21.604 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE cast_ground -> death_front
+MORPH EVENT death_front floor_contact 1.5333
+MORPH STATE death_front -> dead_front
+MORPH CUE respawn t=25.508 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE dead_front -> respawn
+MORPH EVENT respawn restore 1.4000
+MORPH STATE respawn -> idle_combat
+MORPH CUE jump_start t=29.016 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE idle_combat -> jump_start
+MORPH EVENT jump_start takeoff 0.5667
+MORPH CUE death_back t=29.613 rate=1.00 position=V(Y=264.91, Z=106.28)
+MORPH STATE jump_start -> death_back
+MORPH EVENT death_back floor_contact 1.8667
+MORPH STATE death_back -> dead_back
+MORPH CUE respawn t=33.609 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH STATE dead_back -> respawn
+MORPH EVENT respawn restore 1.4000
+MORPH STATE respawn -> idle_combat
+MORPH CUE end t=37.509 rate=1.00 position=V(Y=264.91, Z=92.26)
+MORPH TRACE COMPLETE

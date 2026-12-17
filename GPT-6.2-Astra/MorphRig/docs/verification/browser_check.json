@@ -1,0 +1,10 @@
+{
+  "executable": "build/Linux/MorphRig.sh",
+  "api": "Packaged Unreal HUD receiving key and character events through the local viewport",
+  "requested_gallery_entries": 96,
+  "confirmed_named_state_entries": 96,
+  "missing": [],
+  "clean_exit": true,
+  "walk_or_start_input": true,
+  "ready": "96 clips, 27 morphs, 6 material slots"
+}

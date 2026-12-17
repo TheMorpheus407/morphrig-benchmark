@@ -1,0 +1,55 @@
+{
+  "executable_sha256": "1f4bbeb90784227e853ede3653775dd7b2072df306600e544da251207ee7fbe1",
+  "runtime": "Unreal Engine 5.8.3 packaged Linux Development client, Vulkan SM6",
+  "host": {
+    "os": "NixOS 26.05 (Yarara)",
+    "kernel": "6.18.59",
+    "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+    "logical_processors": 32,
+    "system_ram_gib": 91.88,
+    "gpu_name_driver_vram_mib": "NVIDIA GeForce RTX 5090, 595.71.05, 32607"
+  },
+  "view": "Front inspection; copies independently evaluate different authored loops",
+  "settings": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "screen_percentage": 100,
+    "virtual_shadow_maps": false,
+    "dynamic_global_illumination": false,
+    "anti_aliasing": "TAA",
+    "dynamic_resolution": false,
+    "vsync": false,
+    "frame_generation": false,
+    "render_offscreen": true,
+    "warmup_seconds_per_count": 4,
+    "sample_seconds_per_count": 8
+  },
+  "samples": [
+    {
+      "instances": 1,
+      "file": "frametimes_1.csv",
+      "frames": 988,
+      "measured_seconds": 7.9975,
+      "mean_ms": 8.095,
+      "fps": 123.54,
+      "median_ms": 7.797,
+      "p95_ms": 12.471,
+      "p99_ms": 15.915,
+      "max_ms": 19.935
+    },
+    {
+      "instances": 10,
+      "file": "frametimes_10.csv",
+      "frames": 789,
+      "measured_seconds": 8.0006,
+      "mean_ms": 10.14,
+      "fps": 98.62,
+      "median_ms": 9.744,
+      "p95_ms": 16.504,
+      "p99_ms": 20.334,
+      "max_ms": 33.727
+    }
+  ]
+}

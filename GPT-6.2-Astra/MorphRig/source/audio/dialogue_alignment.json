@@ -1,0 +1,976 @@
+{
+  "voice": "eSpeak NG en-us+f3",
+  "timing": "Synthesis callback audio_position in milliseconds",
+  "sample_rate": 22050,
+  "duration_seconds": 14.786984126984127,
+  "words": [
+    {
+      "start_s": 0.0,
+      "word": "Wait",
+      "end_s": 0.813
+    },
+    {
+      "start_s": 0.813,
+      "word": "The",
+      "end_s": 0.946
+    },
+    {
+      "start_s": 0.946,
+      "word": "east",
+      "end_s": 1.244
+    },
+    {
+      "start_s": 1.244,
+      "word": "lane",
+      "end_s": 1.555
+    },
+    {
+      "start_s": 1.555,
+      "word": "just",
+      "end_s": 1.896
+    },
+    {
+      "start_s": 1.896,
+      "word": "went",
+      "end_s": 2.198
+    },
+    {
+      "start_s": 2.198,
+      "word": "quiet",
+      "end_s": 3.175
+    },
+    {
+      "start_s": 3.175,
+      "word": "Keep",
+      "end_s": 3.553
+    },
+    {
+      "start_s": 3.553,
+      "word": "your",
+      "end_s": 3.718
+    },
+    {
+      "start_s": 3.718,
+      "word": "eyes",
+      "end_s": 3.974
+    },
+    {
+      "start_s": 3.974,
+      "word": "on",
+      "end_s": 4.122
+    },
+    {
+      "start_s": 4.122,
+      "word": "the",
+      "end_s": 4.23
+    },
+    {
+      "start_s": 4.23,
+      "word": "relay",
+      "end_s": 4.603
+    },
+    {
+      "start_s": 4.603,
+      "word": "while",
+      "end_s": 4.887
+    },
+    {
+      "start_s": 4.887,
+      "word": "I",
+      "end_s": 4.998
+    },
+    {
+      "start_s": 4.998,
+      "word": "bring",
+      "end_s": 5.321
+    },
+    {
+      "start_s": 5.321,
+      "word": "the",
+      "end_s": 5.448
+    },
+    {
+      "start_s": 5.448,
+      "word": "network",
+      "end_s": 5.981
+    },
+    {
+      "start_s": 5.981,
+      "word": "back",
+      "end_s": 6.79
+    },
+    {
+      "start_s": 6.79,
+      "word": "There",
+      "end_s": 7.651
+    },
+    {
+      "start_s": 7.651,
+      "word": "See",
+      "end_s": 7.905
+    },
+    {
+      "start_s": 7.905,
+      "word": "that",
+      "end_s": 8.172
+    },
+    {
+      "start_s": 8.172,
+      "word": "second",
+      "end_s": 8.668
+    },
+    {
+      "start_s": 8.668,
+      "word": "pulse",
+      "end_s": 9.529
+    },
+    {
+      "start_s": 9.529,
+      "word": "Five",
+      "end_s": 9.905
+    },
+    {
+      "start_s": 9.905,
+      "word": "clean",
+      "end_s": 10.322
+    },
+    {
+      "start_s": 10.322,
+      "word": "bars",
+      "end_s": 11.303
+    },
+    {
+      "start_s": 11.303,
+      "word": "We",
+      "end_s": 11.419
+    },
+    {
+      "start_s": 11.419,
+      "word": "are",
+      "end_s": 11.558
+    },
+    {
+      "start_s": 11.558,
+      "word": "stable",
+      "end_s": 12.533
+    },
+    {
+      "start_s": 12.533,
+      "word": "Open",
+      "end_s": 12.908
+    },
+    {
+      "start_s": 12.908,
+      "word": "the",
+      "end_s": 13.033
+    },
+    {
+      "start_s": 13.033,
+      "word": "lane",
+      "end_s": 13.886
+    },
+    {
+      "start_s": 13.886,
+      "word": "I'll",
+      "end_s": 14.069
+    },
+    {
+      "start_s": 14.069,
+      "word": "hold",
+      "end_s": 14.552
+    },
+    {
+      "start_s": 14.552,
+      "word": "it",
+      "end_s": 14.78698
+    }
+  ],
+  "phonemes": [
+    {
+      "start_s": 0.0,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 0.133
+    },
+    {
+      "start_s": 0.133,
+      "phoneme": "'eI",
+      "viseme": "V_EE",
+      "end_s": 0.37
+    },
+    {
+      "start_s": 0.37,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 0.421
+    },
+    {
+      "start_s": 0.421,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 0.813
+    },
+    {
+      "start_s": 0.813,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 0.827
+    },
+    {
+      "start_s": 0.827,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 0.879
+    },
+    {
+      "start_s": 0.879,
+      "phoneme": "I2",
+      "viseme": "V_EE",
+      "end_s": 0.946
+    },
+    {
+      "start_s": 0.946,
+      "phoneme": ";",
+      "viseme": "V_C",
+      "end_s": 0.998
+    },
+    {
+      "start_s": 0.998,
+      "phoneme": "'i:",
+      "viseme": "V_EE",
+      "end_s": 1.096
+    },
+    {
+      "start_s": 1.096,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 1.192
+    },
+    {
+      "start_s": 1.192,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 1.244
+    },
+    {
+      "start_s": 1.244,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 1.316
+    },
+    {
+      "start_s": 1.316,
+      "phoneme": "'eI",
+      "viseme": "V_EE",
+      "end_s": 1.444
+    },
+    {
+      "start_s": 1.444,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 1.592
+    },
+    {
+      "start_s": 1.592,
+      "phoneme": "dZ",
+      "viseme": "V_C",
+      "end_s": 1.627
+    },
+    {
+      "start_s": 1.627,
+      "phoneme": "'V",
+      "viseme": "V_AA",
+      "end_s": 1.749
+    },
+    {
+      "start_s": 1.749,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 1.845
+    },
+    {
+      "start_s": 1.845,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 1.896
+    },
+    {
+      "start_s": 1.896,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 1.975
+    },
+    {
+      "start_s": 1.975,
+      "phoneme": "E",
+      "viseme": "V_AA",
+      "end_s": 2.024
+    },
+    {
+      "start_s": 2.024,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 2.147
+    },
+    {
+      "start_s": 2.147,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 2.254
+    },
+    {
+      "start_s": 2.254,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 2.307
+    },
+    {
+      "start_s": 2.307,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 2.434
+    },
+    {
+      "start_s": 2.434,
+      "phoneme": "'aI@",
+      "viseme": "V_AA",
+      "end_s": 2.732
+    },
+    {
+      "start_s": 2.732,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 2.783
+    },
+    {
+      "start_s": 2.783,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 3.175
+    },
+    {
+      "start_s": 3.175,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 3.231
+    },
+    {
+      "start_s": 3.231,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 3.294
+    },
+    {
+      "start_s": 3.294,
+      "phoneme": "'i:",
+      "viseme": "V_EE",
+      "end_s": 3.466
+    },
+    {
+      "start_s": 3.466,
+      "phoneme": "p",
+      "viseme": "V_MBP",
+      "end_s": 3.553
+    },
+    {
+      "start_s": 3.553,
+      "phoneme": "j",
+      "viseme": "V_EE",
+      "end_s": 3.631
+    },
+    {
+      "start_s": 3.631,
+      "phoneme": "U@",
+      "viseme": "V_OO",
+      "end_s": 3.704
+    },
+    {
+      "start_s": 3.704,
+      "phoneme": "r-",
+      "viseme": "V_C",
+      "end_s": 3.762
+    },
+    {
+      "start_s": 3.762,
+      "phoneme": "'aI",
+      "viseme": "V_AA",
+      "end_s": 3.922
+    },
+    {
+      "start_s": 3.922,
+      "phoneme": "z",
+      "viseme": "V_C",
+      "end_s": 3.974
+    },
+    {
+      "start_s": 3.974,
+      "phoneme": "O2",
+      "viseme": "V_OO",
+      "end_s": 4.058
+    },
+    {
+      "start_s": 4.058,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 4.122
+    },
+    {
+      "start_s": 4.122,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 4.174
+    },
+    {
+      "start_s": 4.174,
+      "phoneme": "@2",
+      "viseme": "V_AA",
+      "end_s": 4.241
+    },
+    {
+      "start_s": 4.241,
+      "phoneme": "r",
+      "viseme": "V_C",
+      "end_s": 4.307
+    },
+    {
+      "start_s": 4.307,
+      "phoneme": "'i:",
+      "viseme": "V_EE",
+      "end_s": 4.4
+    },
+    {
+      "start_s": 4.4,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 4.47
+    },
+    {
+      "start_s": 4.47,
+      "phoneme": "eI",
+      "viseme": "V_EE",
+      "end_s": 4.57
+    },
+    {
+      "start_s": 4.57,
+      "phoneme": "_!",
+      "viseme": "rest",
+      "end_s": 4.603
+    },
+    {
+      "start_s": 4.603,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 4.699
+    },
+    {
+      "start_s": 4.699,
+      "phoneme": ",aI",
+      "viseme": "V_AA",
+      "end_s": 4.887
+    },
+    {
+      "start_s": 4.887,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 4.916
+    },
+    {
+      "start_s": 4.916,
+      "phoneme": "aI",
+      "viseme": "V_AA",
+      "end_s": 4.998
+    },
+    {
+      "start_s": 4.998,
+      "phoneme": "b",
+      "viseme": "V_MBP",
+      "end_s": 5.056
+    },
+    {
+      "start_s": 5.056,
+      "phoneme": "r",
+      "viseme": "V_C",
+      "end_s": 5.122
+    },
+    {
+      "start_s": 5.122,
+      "phoneme": "'I",
+      "viseme": "V_EE",
+      "end_s": 5.218
+    },
+    {
+      "start_s": 5.218,
+      "phoneme": "N",
+      "viseme": "V_C",
+      "end_s": 5.335
+    },
+    {
+      "start_s": 5.335,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 5.387
+    },
+    {
+      "start_s": 5.387,
+      "phoneme": "@2",
+      "viseme": "V_AA",
+      "end_s": 5.459
+    },
+    {
+      "start_s": 5.459,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 5.543
+    },
+    {
+      "start_s": 5.543,
+      "phoneme": "'E",
+      "viseme": "V_AA",
+      "end_s": 5.678
+    },
+    {
+      "start_s": 5.678,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 5.723
+    },
+    {
+      "start_s": 5.723,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 5.81
+    },
+    {
+      "start_s": 5.81,
+      "phoneme": "3:",
+      "viseme": "V_OO",
+      "end_s": 5.93
+    },
+    {
+      "start_s": 5.93,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 6.018
+    },
+    {
+      "start_s": 6.018,
+      "phoneme": "b",
+      "viseme": "V_MBP",
+      "end_s": 6.059
+    },
+    {
+      "start_s": 6.059,
+      "phoneme": "'a",
+      "viseme": "V_AA",
+      "end_s": 6.347
+    },
+    {
+      "start_s": 6.347,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 6.398
+    },
+    {
+      "start_s": 6.398,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 6.79
+    },
+    {
+      "start_s": 6.79,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 6.804
+    },
+    {
+      "start_s": 6.804,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 6.903
+    },
+    {
+      "start_s": 6.903,
+      "phoneme": "'e@",
+      "viseme": "V_EE",
+      "end_s": 7.259
+    },
+    {
+      "start_s": 7.259,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 7.651
+    },
+    {
+      "start_s": 7.651,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 7.665
+    },
+    {
+      "start_s": 7.665,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 7.747
+    },
+    {
+      "start_s": 7.747,
+      "phoneme": "'i:",
+      "viseme": "V_EE",
+      "end_s": 7.919
+    },
+    {
+      "start_s": 7.919,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 7.971
+    },
+    {
+      "start_s": 7.971,
+      "phoneme": "a",
+      "viseme": "V_AA",
+      "end_s": 8.12
+    },
+    {
+      "start_s": 8.12,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 8.186
+    },
+    {
+      "start_s": 8.186,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 8.268
+    },
+    {
+      "start_s": 8.268,
+      "phoneme": "'E",
+      "viseme": "V_AA",
+      "end_s": 8.443
+    },
+    {
+      "start_s": 8.443,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 8.495
+    },
+    {
+      "start_s": 8.495,
+      "phoneme": "@",
+      "viseme": "V_AA",
+      "end_s": 8.553
+    },
+    {
+      "start_s": 8.553,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 8.632
+    },
+    {
+      "start_s": 8.632,
+      "phoneme": "d",
+      "viseme": "V_TH",
+      "end_s": 8.724
+    },
+    {
+      "start_s": 8.724,
+      "phoneme": "p",
+      "viseme": "V_MBP",
+      "end_s": 8.761
+    },
+    {
+      "start_s": 8.761,
+      "phoneme": "'V",
+      "viseme": "V_AA",
+      "end_s": 9.021
+    },
+    {
+      "start_s": 9.021,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 9.021
+    },
+    {
+      "start_s": 9.021,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 9.137
+    },
+    {
+      "start_s": 9.137,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 9.529
+    },
+    {
+      "start_s": 9.529,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 9.543
+    },
+    {
+      "start_s": 9.543,
+      "phoneme": "f",
+      "viseme": "V_FV",
+      "end_s": 9.629
+    },
+    {
+      "start_s": 9.629,
+      "phoneme": "'aI",
+      "viseme": "V_AA",
+      "end_s": 9.832
+    },
+    {
+      "start_s": 9.832,
+      "phoneme": "v",
+      "viseme": "V_FV",
+      "end_s": 9.961
+    },
+    {
+      "start_s": 9.961,
+      "phoneme": "k",
+      "viseme": "V_C",
+      "end_s": 10.028
+    },
+    {
+      "start_s": 10.028,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 10.109
+    },
+    {
+      "start_s": 10.109,
+      "phoneme": "'i:",
+      "viseme": "V_EE",
+      "end_s": 10.208
+    },
+    {
+      "start_s": 10.208,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 10.359
+    },
+    {
+      "start_s": 10.359,
+      "phoneme": "b",
+      "viseme": "V_MBP",
+      "end_s": 10.414
+    },
+    {
+      "start_s": 10.414,
+      "phoneme": "'A@",
+      "viseme": "V_C",
+      "end_s": 10.797
+    },
+    {
+      "start_s": 10.797,
+      "phoneme": "z",
+      "viseme": "V_C",
+      "end_s": 10.911
+    },
+    {
+      "start_s": 10.911,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 11.303
+    },
+    {
+      "start_s": 11.303,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 11.303
+    },
+    {
+      "start_s": 11.303,
+      "phoneme": "w",
+      "viseme": "V_OO",
+      "end_s": 11.384
+    },
+    {
+      "start_s": 11.384,
+      "phoneme": "i:",
+      "viseme": "V_EE",
+      "end_s": 11.419
+    },
+    {
+      "start_s": 11.419,
+      "phoneme": ";",
+      "viseme": "V_C",
+      "end_s": 11.462
+    },
+    {
+      "start_s": 11.462,
+      "phoneme": "A@",
+      "viseme": "V_C",
+      "end_s": 11.572
+    },
+    {
+      "start_s": 11.572,
+      "phoneme": "s",
+      "viseme": "V_C",
+      "end_s": 11.668
+    },
+    {
+      "start_s": 11.668,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 11.713
+    },
+    {
+      "start_s": 11.713,
+      "phoneme": "'eI",
+      "viseme": "V_EE",
+      "end_s": 11.931
+    },
+    {
+      "start_s": 11.931,
+      "phoneme": "b",
+      "viseme": "V_MBP",
+      "end_s": 12.009
+    },
+    {
+      "start_s": 12.009,
+      "phoneme": "@L",
+      "viseme": "V_C",
+      "end_s": 12.141
+    },
+    {
+      "start_s": 12.141,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 12.533
+    },
+    {
+      "start_s": 12.533,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 12.533
+    },
+    {
+      "start_s": 12.533,
+      "phoneme": "'oU",
+      "viseme": "V_OO",
+      "end_s": 12.737
+    },
+    {
+      "start_s": 12.737,
+      "phoneme": "p",
+      "viseme": "V_MBP",
+      "end_s": 12.774
+    },
+    {
+      "start_s": 12.774,
+      "phoneme": "@",
+      "viseme": "V_AA",
+      "end_s": 12.835
+    },
+    {
+      "start_s": 12.835,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 12.922
+    },
+    {
+      "start_s": 12.922,
+      "phoneme": "D",
+      "viseme": "V_TH",
+      "end_s": 12.974
+    },
+    {
+      "start_s": 12.974,
+      "phoneme": "@2",
+      "viseme": "V_AA",
+      "end_s": 13.044
+    },
+    {
+      "start_s": 13.044,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 13.151
+    },
+    {
+      "start_s": 13.151,
+      "phoneme": "'eI",
+      "viseme": "V_EE",
+      "end_s": 13.372
+    },
+    {
+      "start_s": 13.372,
+      "phoneme": "n",
+      "viseme": "V_TH",
+      "end_s": 13.494
+    },
+    {
+      "start_s": 13.494,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 13.886
+    },
+    {
+      "start_s": 13.886,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 13.886
+    },
+    {
+      "start_s": 13.886,
+      "phoneme": "aI",
+      "viseme": "V_AA",
+      "end_s": 14.069
+    },
+    {
+      "start_s": 14.069,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 14.083
+    },
+    {
+      "start_s": 14.083,
+      "phoneme": "h",
+      "viseme": "V_C",
+      "end_s": 14.141
+    },
+    {
+      "start_s": 14.141,
+      "phoneme": "'oU",
+      "viseme": "V_OO",
+      "end_s": 14.517
+    },
+    {
+      "start_s": 14.517,
+      "phoneme": "l",
+      "viseme": "V_TH",
+      "end_s": 14.535
+    },
+    {
+      "start_s": 14.535,
+      "phoneme": "d",
+      "viseme": "V_TH",
+      "end_s": 14.552
+    },
+    {
+      "start_s": 14.552,
+      "phoneme": "I",
+      "viseme": "V_EE",
+      "end_s": 14.681
+    },
+    {
+      "start_s": 14.681,
+      "phoneme": "t",
+      "viseme": "V_TH",
+      "end_s": 14.732
+    },
+    {
+      "start_s": 14.732,
+      "phoneme": "_:",
+      "viseme": "rest",
+      "end_s": 14.741
+    },
+    {
+      "start_s": 14.741,
+      "phoneme": "_",
+      "viseme": "rest",
+      "end_s": 14.78698
+    }
+  ]
+}

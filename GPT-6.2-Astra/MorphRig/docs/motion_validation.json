@@ -1,0 +1,244 @@
+{
+  "measurement": "Blender evaluated pose matrices, unscaled source armature in metres. Every loop and held death endpoint, every handoff sample, dash endpoints and calibrated aim samples.",
+  "entry_counts": {
+    "loop": 30,
+    "one_shot": 51,
+    "additive": 4,
+    "pose": 11
+  },
+  "loop_seams": {
+    "idle_relaxed": {
+      "max_joint_origin_difference_m": 2.5e-07,
+      "max_joint_rotation_difference_deg": 3.54e-05
+    },
+    "idle_combat": {
+      "max_joint_origin_difference_m": 4.3e-07,
+      "max_joint_rotation_difference_deg": 3.5e-05
+    },
+    "idle_wounded": {
+      "max_joint_origin_difference_m": 2.5e-07,
+      "max_joint_rotation_difference_deg": 3.74e-05
+    },
+    "walk_f": {
+      "max_joint_origin_difference_m": 3.6e-07,
+      "max_joint_rotation_difference_deg": 3.02e-05
+    },
+    "walk_fl": {
+      "max_joint_origin_difference_m": 3.9e-07,
+      "max_joint_rotation_difference_deg": 4.12e-05
+    },
+    "walk_l": {
+      "max_joint_origin_difference_m": 3e-07,
+      "max_joint_rotation_difference_deg": 3.13e-05
+    },
+    "walk_bl": {
+      "max_joint_origin_difference_m": 3.4e-07,
+      "max_joint_rotation_difference_deg": 3.22e-05
+    },
+    "walk_b": {
+      "max_joint_origin_difference_m": 2.7e-07,
+      "max_joint_rotation_difference_deg": 3.36e-05
+    },
+    "walk_br": {
+      "max_joint_origin_difference_m": 3.2e-07,
+      "max_joint_rotation_difference_deg": 4.5e-05
+    },
+    "walk_r": {
+      "max_joint_origin_difference_m": 2.7e-07,
+      "max_joint_rotation_difference_deg": 4.32e-05
+    },
+    "walk_fr": {
+      "max_joint_origin_difference_m": 3e-07,
+      "max_joint_rotation_difference_deg": 4.26e-05
+    },
+    "run_f": {
+      "max_joint_origin_difference_m": 4e-07,
+      "max_joint_rotation_difference_deg": 6.47e-05
+    },
+    "run_fl": {
+      "max_joint_origin_difference_m": 5.5e-07,
+      "max_joint_rotation_difference_deg": 4.26e-05
+    },
+    "run_l": {
+      "max_joint_origin_difference_m": 5e-07,
+      "max_joint_rotation_difference_deg": 4.38e-05
+    },
+    "run_bl": {
+      "max_joint_origin_difference_m": 3.6e-07,
+      "max_joint_rotation_difference_deg": 3.52e-05
+    },
+    "run_b": {
+      "max_joint_origin_difference_m": 6.4e-07,
+      "max_joint_rotation_difference_deg": 4.56e-05
+    },
+    "run_br": {
+      "max_joint_origin_difference_m": 3.5e-07,
+      "max_joint_rotation_difference_deg": 3.91e-05
+    },
+    "run_r": {
+      "max_joint_origin_difference_m": 2.6e-07,
+      "max_joint_rotation_difference_deg": 3.67e-05
+    },
+    "run_fr": {
+      "max_joint_origin_difference_m": 2.1e-07,
+      "max_joint_rotation_difference_deg": 5.28e-05
+    },
+    "sprint_f": {
+      "max_joint_origin_difference_m": 2.9e-07,
+      "max_joint_rotation_difference_deg": 4.48e-05
+    },
+    "jump_air": {
+      "max_joint_origin_difference_m": 4.3e-07,
+      "max_joint_rotation_difference_deg": 3.92e-05
+    },
+    "fall": {
+      "max_joint_origin_difference_m": 5.7e-07,
+      "max_joint_rotation_difference_deg": 3.96e-05
+    },
+    "channel_loop": {
+      "max_joint_origin_difference_m": 7.8e-07,
+      "max_joint_rotation_difference_deg": 5.11e-05
+    },
+    "charge_hold": {
+      "max_joint_origin_difference_m": 5.1e-07,
+      "max_joint_rotation_difference_deg": 7.25e-05
+    },
+    "uplink_loop": {
+      "max_joint_origin_difference_m": 6.7e-07,
+      "max_joint_rotation_difference_deg": 4.31e-05
+    },
+    "stun_loop": {
+      "max_joint_origin_difference_m": 2.2e-07,
+      "max_joint_rotation_difference_deg": 6.32e-05
+    },
+    "knockup_air": {
+      "max_joint_origin_difference_m": 1.1e-06,
+      "max_joint_rotation_difference_deg": 5.54e-05
+    },
+    "prone_front": {
+      "max_joint_origin_difference_m": 6.3e-07,
+      "max_joint_rotation_difference_deg": 4.02e-05
+    },
+    "prone_back": {
+      "max_joint_origin_difference_m": 5.4e-07,
+      "max_joint_rotation_difference_deg": 5.81e-05
+    },
+    "sleep_loop": {
+      "max_joint_origin_difference_m": 2.1e-07,
+      "max_joint_rotation_difference_deg": 4.61e-05
+    }
+  },
+  "death_to_held": {
+    "dead_front": {
+      "max_joint_origin_difference_m": 6.3e-07,
+      "max_joint_rotation_difference_deg": 5.88e-05
+    },
+    "dead_back": {
+      "max_joint_origin_difference_m": 5.1e-07,
+      "max_joint_rotation_difference_deg": 7.76e-05
+    }
+  },
+  "root_motion": {
+    "dash_f": {
+      "delta_m": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "length_m": 2.0
+    },
+    "dash_b": {
+      "delta_m": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "length_m": 2.0
+    },
+    "dash_l": {
+      "delta_m": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 2.0
+    },
+    "dash_r": {
+      "delta_m": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 2.0
+    }
+  },
+  "aim": {
+    "aim_down_left": {
+      "yaw_deg": -60.0,
+      "pitch_deg": -35.0
+    },
+    "aim_down_center": {
+      "yaw_deg": -0.0,
+      "pitch_deg": -35.0
+    },
+    "aim_down_right": {
+      "yaw_deg": 60.0,
+      "pitch_deg": -35.0
+    },
+    "aim_level_left": {
+      "yaw_deg": -60.0,
+      "pitch_deg": 0.0
+    },
+    "aim_level_center": {
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0
+    },
+    "aim_level_right": {
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0
+    },
+    "aim_up_left": {
+      "yaw_deg": -60.0,
+      "pitch_deg": 35.0
+    },
+    "aim_up_center": {
+      "yaw_deg": -0.0,
+      "pitch_deg": 35.0
+    },
+    "aim_up_right": {
+      "yaw_deg": 60.0,
+      "pitch_deg": 35.0
+    }
+  },
+  "hand_contact": {
+    "reload": {
+      "frames": [
+        25,
+        52
+      ],
+      "samples": 28,
+      "max_grip_marker_separation_mm": 0.268,
+      "peak_frame": 37,
+      "release_anchor_xyz_m": [
+        -0.11057,
+        -0.19449,
+        1.2526
+      ]
+    },
+    "deploy": {
+      "frames": [
+        15,
+        39
+      ],
+      "samples": 25,
+      "max_grip_marker_separation_mm": 0.2695,
+      "peak_frame": 34,
+      "release_anchor_xyz_m": [
+        0.19085,
+        -0.40825,
+        0.05241
+      ]
+    }
+  },
+  "source_file": "source/Operative.blend"
+}

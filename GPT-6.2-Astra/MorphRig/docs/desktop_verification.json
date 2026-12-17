@@ -1,0 +1,43 @@
+{
+  "engine": "packaged Linux client on its Vulkan offscreen viewport",
+  "display": ":96",
+  "captured_frame_resolution": [
+    1152,
+    648
+  ],
+  "native_display_pixels": [
+    1280,
+    720
+  ],
+  "input_source": "X11 keyboard and pointer events sent to the local viewer window",
+  "state_trace": [
+    "-> idle_relaxed",
+    "idle_relaxed -> dialogue",
+    "dialogue -> idle_relaxed",
+    "idle_relaxed -> start_f",
+    "start_f -> walk_f",
+    "walk_f -> stop_f",
+    "stop_f -> idle_combat",
+    "idle_combat -> reload",
+    "reload -> idle_relaxed",
+    "idle_relaxed -> channel_loop",
+    "channel_loop -> idle_relaxed"
+  ],
+  "sample_duration_s": 2,
+  "jpeg_updates_observed": 48,
+  "observed_display_updates_per_second": 24.0,
+  "median_interval_ms": 41.62,
+  "launcher": "tools/run_showcase.sh -ResX=1152 -ResY=648 -NoVSync",
+  "game_executable": "build/Linux/MorphRig/Binaries/Linux/MorphRig",
+  "verified_inputs": [
+    "Apostrophe starts speech with the HUD still visible",
+    "Held W and its release drive start, travel and stop",
+    "Tab search and two successive Backspaces produced reload; Enter selected it",
+    "Shift+minus produced underscore in channel_loop; Enter selected the exact ID",
+    "Right mouse button and arrow keys route to aim adjustment",
+    "Left click on Face opened the facial inspector and clicked Anger",
+    "Window-manager close quit the game and removed the transient display session"
+  ],
+  "evidence": "desktop_input.jpg",
+  "native_performance": "The update rate below describes the optional local JPEG display transport. Native engine frame times are measured separately."
+}

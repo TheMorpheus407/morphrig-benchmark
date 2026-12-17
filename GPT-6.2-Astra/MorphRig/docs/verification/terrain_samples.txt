@@ -1,0 +1,10 @@
+MORPH CONTACT route=0 foot_L actor_x=-88.28 toe_z=4.76 floor_z=0.00 normal_z=1.000
+MORPH CONTACT route=0 foot_R actor_x=-165.12 toe_z=34.64 floor_z=32.86 normal_z=0.940
+MORPH CONTACT route=0 foot_L actor_x=-247.80 toe_z=68.86 floor_z=63.38 normal_z=0.940
+MORPH CONTACT route=0 foot_R actor_x=-324.32 toe_z=96.53 floor_z=85.10 normal_z=1.000
+MORPH TERRAIN route=0 x=-385.43 peak_ground_cm=85.08 elapsed=2.561
+MORPH CONTACT route=1 foot_L actor_x=-85.75 toe_z=11.41 floor_z=0.00 normal_z=1.000
+MORPH CONTACT route=1 foot_R actor_x=-164.31 toe_z=47.90 floor_z=40.00 normal_z=1.000
+MORPH CONTACT route=1 foot_L actor_x=-244.07 toe_z=85.50 floor_z=80.20 normal_z=1.000
+MORPH CONTACT route=1 foot_R actor_x=-324.08 toe_z=86.36 floor_z=80.00 normal_z=1.000
+MORPH TERRAIN route=1 x=-387.02 peak_ground_cm=80.15 elapsed=2.175

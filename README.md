@@ -35,11 +35,13 @@ at the end of its run, including its own copy of the inputs above.
 | [`Crouton-Alpha/`](Crouton-Alpha/) | Crouton Alpha (OpenRouter stealth preview, early version of Meta Muse Ember) | 2026-11-08 |
 | [`Hy4-flash/`](Hy4-flash/) | Tencent Hy4-flash | 2026-11-26 |
 | [`Inkling-2-Mini/`](Inkling-2-Mini/) | Thinking Machines Inkling 2 Mini | 2026-12-13 |
+| [`GPT-6.2-Astra/`](GPT-6.2-Astra/) | GPT-6.2 Astra | 2026-11-19 |
 
-Packaged Linux builds and other large parts are attached to the GitHub
-release of each run; `RELEASE_ASSETS.txt` in the run folder lists them with
-sizes and SHA-256 checksums. Unreal and Blender generated folders, caches and
-harness configuration are left out (see [`.gitignore`](.gitignore)).
+When a run includes `RELEASE_ASSETS.txt`, it lists the packaged build or other
+large files available as GitHub release assets, including sizes and SHA-256
+checksums. Other runs contain the project files without a packaged build.
+Generated engine folders, caches, scratch files and harness configuration
+are excluded (see [`.gitignore`](.gitignore)).
 
 ## License
 

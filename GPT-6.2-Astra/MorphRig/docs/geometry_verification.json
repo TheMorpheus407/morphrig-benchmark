@@ -1,0 +1,100 @@
+{
+  "source": "source/Operative.blend",
+  "blender": "5.1.1",
+  "checks": {
+    "geometry": "Triangulated Blender mesh datablocks at rest. Connected components are found from shared mesh edges. Every watertight component was checked for signed volume, and vertex-normal length and face areas were checked across the entire mesh. Separate pieces include rigid equipment and the layered facial surfaces.",
+    "uv": "All triangle pairs sharing 2D atlas bounds were tested with a separating-axis test. Edge or point contacts were excluded; positive-area intersections were counted.",
+    "weights": "Every positive vertex-group contribution was matched to the authored deformation schema; per-vertex sums were compared to one.",
+    "source_fidelity": "Saved rest coordinates were compared in vertex order against freshly regenerated mesh data using the same float precision as Blender.",
+    "facial_inspection": "Neutral, open vowel and asymmetric blink were rendered. A front-facing tongue-to-teeth comparison with backface culling verified that the oral surfaces survive single-sided shading."
+  },
+  "levels": [
+    {
+      "lod": 0,
+      "vertices": 28612,
+      "triangles": 55176,
+      "rest_coordinate_error_m": 0.0,
+      "isolated_vertices": 0,
+      "mesh_parts": 265,
+      "closed_shells": 250,
+      "closed_shells_inside_out": 0,
+      "nonmanifold_edges_with_more_than_two_faces": 0,
+      "degenerate_triangles_below_1e-12_m2": 0,
+      "invalid_vertex_normals": 0,
+      "weight_histogram": {
+        "1": 23594,
+        "2": 5018
+      },
+      "max_abs_weight_sum_error": 2.9802322387695312e-08,
+      "bad_deform_groups": 0,
+      "uv_range": [
+        0.002197265625,
+        0.997314453125
+      ],
+      "degenerate_uv_triangles": 0,
+      "positive_area_uv_overlap_pairs": 0
+    },
+    {
+      "lod": 1,
+      "vertices": 19449,
+      "triangles": 37130,
+      "rest_coordinate_error_m": 0.0,
+      "isolated_vertices": 0,
+      "mesh_parts": 265,
+      "closed_shells": 250,
+      "closed_shells_inside_out": 0,
+      "nonmanifold_edges_with_more_than_two_faces": 0,
+      "degenerate_triangles_below_1e-12_m2": 0,
+      "invalid_vertex_normals": 0,
+      "weight_histogram": {
+        "1": 15715,
+        "2": 3734
+      },
+      "max_abs_weight_sum_error": 2.9802322387695312e-08,
+      "bad_deform_groups": 0,
+      "uv_range": [
+        0.002197265625,
+        0.997314453125
+      ],
+      "degenerate_uv_triangles": 0,
+      "positive_area_uv_overlap_pairs": 0
+    },
+    {
+      "lod": 2,
+      "vertices": 10572,
+      "triangles": 19764,
+      "rest_coordinate_error_m": 0.0,
+      "isolated_vertices": 0,
+      "mesh_parts": 265,
+      "closed_shells": 250,
+      "closed_shells_inside_out": 0,
+      "nonmanifold_edges_with_more_than_two_faces": 0,
+      "degenerate_triangles_below_1e-12_m2": 0,
+      "invalid_vertex_normals": 0,
+      "weight_histogram": {
+        "1": 8570,
+        "2": 2002
+      },
+      "max_abs_weight_sum_error": 2.9802322387695312e-08,
+      "bad_deform_groups": 0,
+      "uv_range": [
+        0.002197265625,
+        0.997314453125
+      ],
+      "degenerate_uv_triangles": 0,
+      "positive_area_uv_overlap_pairs": 0
+    }
+  ],
+  "unreal_face_roundtrip": {
+    "source_assets": [
+      "/Game/Operative/Operative",
+      "/Game/Operative/Animations/dialogue"
+    ],
+    "sample": "Frame 57. Unreal-exported FBX rendered in Blender with front and three-quarter cameras. One-sided test discarded backfacing fragments for every material. The comparison used the same mesh, anim sequence, source atlases, camera and illumination.",
+    "triangles_in_exported_lod0": 55176,
+    "split_vertices_in_unreal_export": 42891,
+    "eye_region_two_sided_vs_one_sided_mean_rgb_code_difference_0_to_255": 1.0263,
+    "eye_region_pixels_with_any_channel_difference_above_25_percent": 0.637,
+    "result": "Both views showed upper and lower lid coverage. The earlier packaged capture used a different mesh revision. The reimported mesh and atlas provide correct eyelid coverage with single-sided materials."
+  }
+}
