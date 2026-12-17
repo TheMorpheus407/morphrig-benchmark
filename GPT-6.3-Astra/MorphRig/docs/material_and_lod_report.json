@@ -1,0 +1,88 @@
+{
+  "lods": [
+    {
+      "name": "Operative",
+      "triangles": 56470,
+      "vertices": 29505,
+      "max_influences": 6,
+      "unweighted": 0,
+      "materials": [
+        "Fiber",
+        "Armor",
+        "Soft",
+        "Trim",
+        "Team"
+      ],
+      "height_m": 1.8000000715255737
+    },
+    {
+      "name": "Operative_LOD1",
+      "triangles": 38600,
+      "vertices": 20429,
+      "max_influences": 6,
+      "unweighted": 0,
+      "materials": [
+        "Fiber",
+        "Armor",
+        "Soft",
+        "Trim",
+        "Team"
+      ],
+      "height_m": 1.8000045751482503
+    },
+    {
+      "name": "Operative_LOD2",
+      "triangles": 19099,
+      "vertices": 10517,
+      "max_influences": 6,
+      "unweighted": 0,
+      "materials": [
+        "Fiber",
+        "Armor",
+        "Soft",
+        "Trim",
+        "Team"
+      ],
+      "height_m": 1.79999496857954
+    }
+  ],
+  "skeleton_bones": 88,
+  "weighted_bones": 85,
+  "properties_roughness_metallic": {
+    "Fiber": [
+      0.49,
+      0.12
+    ],
+    "Armor": [
+      0.29,
+      0.57
+    ],
+    "Soft": [
+      0.53,
+      0.0
+    ],
+    "Lens": [
+      0.22,
+      0.15
+    ],
+    "Trim": [
+      0.3,
+      0.36
+    ],
+    "Team": [
+      0.26,
+      0.26
+    ],
+    "Light": [
+      0.35,
+      0.03
+    ]
+  },
+  "base_color": "Pigment corner color attribute. Team replaces marked faces using one vector parameter.",
+  "textures": [
+    "Loom 1024 x 1024 linear scalar weave",
+    "Loom_N 1024 x 1024 tangent normal, OpenGL +Y. Green inverted by Unreal importer."
+  ],
+  "memory_estimate": "2.0 MiB for BC1 + BC5 including mip chains, or 10.67 MiB RGBA8 uncompressed with mipmaps. Vertex colors stored in mesh.",
+  "reduction": "Quadric edge collapse in bind pose with carried groups, colors and UVs. Same full hierarchy and slots."
+}

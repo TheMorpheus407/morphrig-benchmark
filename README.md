@@ -39,6 +39,7 @@ at the end of its run, including its own copy of the inputs above.
 | [`GPT-6.2-Sol/`](GPT-6.2-Sol/) | GPT-6.2 Sol | 2026-11-19 |
 | [`Gemini-4-Neon/`](Gemini-4-Neon/) | Gemini 4 Neon | 2026-11-19 |
 | [`MiniMax-M4/`](MiniMax-M4/) | MiniMax M4 (M3.1 Flash subagents) | 2026-12-03 |
+| [`GPT-6.3-Astra/`](GPT-6.3-Astra/) | GPT-6.3 Astra | 2026-12-12 |
 
 When a run includes `RELEASE_ASSETS.txt`, it lists the packaged build or other
 large files available as GitHub release assets, including sizes and SHA-256

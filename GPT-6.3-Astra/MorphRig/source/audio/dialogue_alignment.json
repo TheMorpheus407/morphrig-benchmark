@@ -1,0 +1,826 @@
+{
+  "sample_rate": 22050,
+  "duration": 13.733333333333333,
+  "fps": 30,
+  "intervals": 412,
+  "time_unit": "seconds",
+  "alignment": "eSpeak NG audio callback events. Word and segment spans extend to next onset including pauses.",
+  "sentences": [
+    {
+      "sentence": "Wait.",
+      "start": 0.32,
+      "end": 1.4236
+    },
+    {
+      "sentence": "We're losing the signal on the west lane.",
+      "start": 1.4236,
+      "end": 3.7995
+    },
+    {
+      "sentence": "Keep that relay open for me.",
+      "start": 3.7995,
+      "end": 5.917
+    },
+    {
+      "sentence": "Three, two, one.",
+      "start": 5.917,
+      "end": 8.183
+    },
+    {
+      "sentence": "There!",
+      "start": 8.183,
+      "end": 9.1616
+    },
+    {
+      "sentence": "The network's stable.",
+      "start": 9.1616,
+      "end": 10.9152
+    },
+    {
+      "sentence": "Move up. I'll hold this lane.",
+      "start": 10.9152,
+      "end": 13.7333
+    }
+  ],
+  "words": [
+    {
+      "word": "Wait",
+      "start": 0.32,
+      "end": 1.4236
+    },
+    {
+      "word": "We're",
+      "start": 1.4236,
+      "end": 1.5866
+    },
+    {
+      "word": "losing",
+      "start": 1.5866,
+      "end": 1.9636
+    },
+    {
+      "word": "the",
+      "start": 1.9636,
+      "end": 2.0696
+    },
+    {
+      "word": "signal",
+      "start": 2.0696,
+      "end": 2.4676
+    },
+    {
+      "word": "on",
+      "start": 2.4676,
+      "end": 2.6946
+    },
+    {
+      "word": "west",
+      "start": 2.6946,
+      "end": 3.0236
+    },
+    {
+      "word": "lane",
+      "start": 3.0236,
+      "end": 3.7995
+    },
+    {
+      "word": "Keep",
+      "start": 3.7995,
+      "end": 4.1475
+    },
+    {
+      "word": "that",
+      "start": 4.1475,
+      "end": 4.3995
+    },
+    {
+      "word": "relay",
+      "start": 4.3995,
+      "end": 4.6575
+    },
+    {
+      "word": "open",
+      "start": 4.6575,
+      "end": 5.0635
+    },
+    {
+      "word": "for",
+      "start": 5.0635,
+      "end": 5.2705
+    },
+    {
+      "word": "me",
+      "start": 5.2705,
+      "end": 5.917
+    },
+    {
+      "word": "Three",
+      "start": 5.917,
+      "end": 6.538
+    },
+    {
+      "word": "two",
+      "start": 6.538,
+      "end": 7.144
+    },
+    {
+      "word": "one",
+      "start": 7.144,
+      "end": 8.183
+    },
+    {
+      "word": "There",
+      "start": 8.183,
+      "end": 9.1616
+    },
+    {
+      "word": "The",
+      "start": 9.1616,
+      "end": 9.2886
+    },
+    {
+      "word": "network's",
+      "start": 9.2886,
+      "end": 9.8956
+    },
+    {
+      "word": "stable",
+      "start": 9.8956,
+      "end": 10.9152
+    },
+    {
+      "word": "Move",
+      "start": 10.9152,
+      "end": 11.2372
+    },
+    {
+      "word": "up",
+      "start": 11.2372,
+      "end": 11.9442
+    },
+    {
+      "word": "I'll",
+      "start": 11.9442,
+      "end": 12.1252
+    },
+    {
+      "word": "hold",
+      "start": 12.1252,
+      "end": 12.5512
+    },
+    {
+      "word": "this",
+      "start": 12.5512,
+      "end": 12.7732
+    },
+    {
+      "word": "lane",
+      "start": 12.7732,
+      "end": 13.7333
+    }
+  ],
+  "phonemes": [
+    {
+      "phone": "w",
+      "start": 0.32,
+      "end": 0.465,
+      "viseme": "OO"
+    },
+    {
+      "phone": "'eI",
+      "start": 0.465,
+      "end": 0.737,
+      "viseme": "EE"
+    },
+    {
+      "phone": "t",
+      "start": 0.737,
+      "end": 0.792,
+      "viseme": "L"
+    },
+    {
+      "phone": "_:",
+      "start": 0.792,
+      "end": 1.263,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 1.263,
+      "end": 1.4236,
+      "viseme": "rest"
+    },
+    {
+      "phone": "w",
+      "start": 1.4236,
+      "end": 1.5046,
+      "viseme": "OO"
+    },
+    {
+      "phone": "i@3",
+      "start": 1.5046,
+      "end": 1.5966,
+      "viseme": "EE"
+    },
+    {
+      "phone": "l",
+      "start": 1.5966,
+      "end": 1.6686,
+      "viseme": "L"
+    },
+    {
+      "phone": "'u:",
+      "start": 1.6686,
+      "end": 1.7616,
+      "viseme": "OO"
+    },
+    {
+      "phone": "z",
+      "start": 1.7616,
+      "end": 1.8166,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "I",
+      "start": 1.8166,
+      "end": 1.8896,
+      "viseme": "EE"
+    },
+    {
+      "phone": "N",
+      "start": 1.8896,
+      "end": 1.9756,
+      "viseme": "UH"
+    },
+    {
+      "phone": "D",
+      "start": 1.9756,
+      "end": 2.0226,
+      "viseme": "TH"
+    },
+    {
+      "phone": "@2",
+      "start": 2.0226,
+      "end": 2.0816,
+      "viseme": "UH"
+    },
+    {
+      "phone": "s",
+      "start": 2.0816,
+      "end": 2.1566,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "'I",
+      "start": 2.1566,
+      "end": 2.2616,
+      "viseme": "EE"
+    },
+    {
+      "phone": "g",
+      "start": 2.2616,
+      "end": 2.3486,
+      "viseme": "UH"
+    },
+    {
+      "phone": "n",
+      "start": 2.3486,
+      "end": 2.3976,
+      "viseme": "L"
+    },
+    {
+      "phone": "@L",
+      "start": 2.3976,
+      "end": 2.4676,
+      "viseme": "UH"
+    },
+    {
+      "phone": "O2",
+      "start": 2.4676,
+      "end": 2.5376,
+      "viseme": "OO"
+    },
+    {
+      "phone": "n",
+      "start": 2.5376,
+      "end": 2.5986,
+      "viseme": "L"
+    },
+    {
+      "phone": "D",
+      "start": 2.5986,
+      "end": 2.6446,
+      "viseme": "TH"
+    },
+    {
+      "phone": "@2",
+      "start": 2.6446,
+      "end": 2.7046,
+      "viseme": "UH"
+    },
+    {
+      "phone": "w",
+      "start": 2.7046,
+      "end": 2.8006,
+      "viseme": "OO"
+    },
+    {
+      "phone": "'E",
+      "start": 2.8006,
+      "end": 2.8876,
+      "viseme": "AA"
+    },
+    {
+      "phone": "s",
+      "start": 2.8876,
+      "end": 2.9766,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "t",
+      "start": 2.9766,
+      "end": 3.0236,
+      "viseme": "L"
+    },
+    {
+      "phone": "l",
+      "start": 3.0236,
+      "end": 3.1106,
+      "viseme": "L"
+    },
+    {
+      "phone": "'eI",
+      "start": 3.1106,
+      "end": 3.3026,
+      "viseme": "EE"
+    },
+    {
+      "phone": "n",
+      "start": 3.3026,
+      "end": 3.4126,
+      "viseme": "L"
+    },
+    {
+      "phone": "_:",
+      "start": 3.4126,
+      "end": 3.7386,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 3.7386,
+      "end": 3.8515,
+      "viseme": "rest"
+    },
+    {
+      "phone": "k",
+      "start": 3.8515,
+      "end": 3.9115,
+      "viseme": "UH"
+    },
+    {
+      "phone": "'i:",
+      "start": 3.9115,
+      "end": 4.0645,
+      "viseme": "EE"
+    },
+    {
+      "phone": "p",
+      "start": 4.0645,
+      "end": 4.1605,
+      "viseme": "MBP"
+    },
+    {
+      "phone": "D",
+      "start": 4.1605,
+      "end": 4.2095,
+      "viseme": "TH"
+    },
+    {
+      "phone": "a",
+      "start": 4.2095,
+      "end": 4.3505,
+      "viseme": "AA"
+    },
+    {
+      "phone": "t",
+      "start": 4.3505,
+      "end": 4.3995,
+      "viseme": "L"
+    },
+    {
+      "phone": "r",
+      "start": 4.3995,
+      "end": 4.4605,
+      "viseme": "OO"
+    },
+    {
+      "phone": "'i:",
+      "start": 4.4605,
+      "end": 4.5415,
+      "viseme": "EE"
+    },
+    {
+      "phone": "l",
+      "start": 4.5415,
+      "end": 4.5995,
+      "viseme": "L"
+    },
+    {
+      "phone": "eI",
+      "start": 4.5995,
+      "end": 4.6575,
+      "viseme": "EE"
+    },
+    {
+      "phone": "'oU",
+      "start": 4.6575,
+      "end": 4.9015,
+      "viseme": "OO"
+    },
+    {
+      "phone": "p",
+      "start": 4.9015,
+      "end": 4.9365,
+      "viseme": "MBP"
+    },
+    {
+      "phone": "@",
+      "start": 4.9365,
+      "end": 4.9945,
+      "viseme": "UH"
+    },
+    {
+      "phone": "n",
+      "start": 4.9945,
+      "end": 5.0765,
+      "viseme": "L"
+    },
+    {
+      "phone": "f",
+      "start": 5.0765,
+      "end": 5.1585,
+      "viseme": "FV"
+    },
+    {
+      "phone": "O@",
+      "start": 5.1585,
+      "end": 5.2805,
+      "viseme": "OO"
+    },
+    {
+      "phone": "m",
+      "start": 5.2805,
+      "end": 5.3705,
+      "viseme": "MBP"
+    },
+    {
+      "phone": ",i:",
+      "start": 5.3705,
+      "end": 5.4765,
+      "viseme": "EE"
+    },
+    {
+      "phone": "_:",
+      "start": 5.4765,
+      "end": 5.8265,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 5.8265,
+      "end": 5.93,
+      "viseme": "rest"
+    },
+    {
+      "phone": "T",
+      "start": 5.93,
+      "end": 6.026,
+      "viseme": "TH"
+    },
+    {
+      "phone": "r",
+      "start": 6.026,
+      "end": 6.134,
+      "viseme": "OO"
+    },
+    {
+      "phone": "'i:",
+      "start": 6.134,
+      "end": 6.33,
+      "viseme": "EE"
+    },
+    {
+      "phone": "_:",
+      "start": 6.33,
+      "end": 6.538,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 6.538,
+      "end": 6.595,
+      "viseme": "rest"
+    },
+    {
+      "phone": "t",
+      "start": 6.595,
+      "end": 6.642,
+      "viseme": "L"
+    },
+    {
+      "phone": "'u:",
+      "start": 6.642,
+      "end": 6.936,
+      "viseme": "OO"
+    },
+    {
+      "phone": "_:",
+      "start": 6.936,
+      "end": 7.144,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 7.144,
+      "end": 7.144,
+      "viseme": "rest"
+    },
+    {
+      "phone": "w",
+      "start": 7.144,
+      "end": 7.301,
+      "viseme": "OO"
+    },
+    {
+      "phone": "'V",
+      "start": 7.301,
+      "end": 7.478,
+      "viseme": "AA"
+    },
+    {
+      "phone": "n",
+      "start": 7.478,
+      "end": 7.606,
+      "viseme": "L"
+    },
+    {
+      "phone": "_:",
+      "start": 7.606,
+      "end": 8.023,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 8.023,
+      "end": 8.196,
+      "viseme": "rest"
+    },
+    {
+      "phone": "D",
+      "start": 8.196,
+      "end": 8.301,
+      "viseme": "TH"
+    },
+    {
+      "phone": "'e@",
+      "start": 8.301,
+      "end": 8.675,
+      "viseme": "AA"
+    },
+    {
+      "phone": "_:",
+      "start": 8.675,
+      "end": 9.151,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 9.151,
+      "end": 9.1736,
+      "viseme": "rest"
+    },
+    {
+      "phone": "D",
+      "start": 9.1736,
+      "end": 9.2266,
+      "viseme": "TH"
+    },
+    {
+      "phone": "@2",
+      "start": 9.2266,
+      "end": 9.2996,
+      "viseme": "UH"
+    },
+    {
+      "phone": "n",
+      "start": 9.2996,
+      "end": 9.3806,
+      "viseme": "L"
+    },
+    {
+      "phone": "'E",
+      "start": 9.3806,
+      "end": 9.5156,
+      "viseme": "AA"
+    },
+    {
+      "phone": "t",
+      "start": 9.5156,
+      "end": 9.5596,
+      "viseme": "L"
+    },
+    {
+      "phone": "w",
+      "start": 9.5596,
+      "end": 9.6446,
+      "viseme": "OO"
+    },
+    {
+      "phone": "3:",
+      "start": 9.6446,
+      "end": 9.7636,
+      "viseme": "UH"
+    },
+    {
+      "phone": "k",
+      "start": 9.7636,
+      "end": 9.8146,
+      "viseme": "UH"
+    },
+    {
+      "phone": "s",
+      "start": 9.8146,
+      "end": 9.9086,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "s",
+      "start": 9.9086,
+      "end": 9.9856,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "t",
+      "start": 9.9856,
+      "end": 10.0306,
+      "viseme": "L"
+    },
+    {
+      "phone": "'eI",
+      "start": 10.0306,
+      "end": 10.2366,
+      "viseme": "EE"
+    },
+    {
+      "phone": "b",
+      "start": 10.2366,
+      "end": 10.3146,
+      "viseme": "MBP"
+    },
+    {
+      "phone": "@L",
+      "start": 10.3146,
+      "end": 10.4436,
+      "viseme": "UH"
+    },
+    {
+      "phone": "_:",
+      "start": 10.4436,
+      "end": 10.8246,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 10.8246,
+      "end": 10.9152,
+      "viseme": "rest"
+    },
+    {
+      "phone": "m",
+      "start": 10.9152,
+      "end": 11.0192,
+      "viseme": "MBP"
+    },
+    {
+      "phone": "'u:",
+      "start": 11.0192,
+      "end": 11.1292,
+      "viseme": "OO"
+    },
+    {
+      "phone": "v",
+      "start": 11.1292,
+      "end": 11.2372,
+      "viseme": "FV"
+    },
+    {
+      "phone": "'V",
+      "start": 11.2372,
+      "end": 11.4812,
+      "viseme": "AA"
+    },
+    {
+      "phone": "p",
+      "start": 11.4812,
+      "end": 11.5662,
+      "viseme": "MBP"
+    },
+    {
+      "phone": "_:",
+      "start": 11.5662,
+      "end": 11.9442,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 11.9442,
+      "end": 11.9442,
+      "viseme": "rest"
+    },
+    {
+      "phone": "aI",
+      "start": 11.9442,
+      "end": 12.1252,
+      "viseme": "AA"
+    },
+    {
+      "phone": "l",
+      "start": 12.1252,
+      "end": 12.1382,
+      "viseme": "L"
+    },
+    {
+      "phone": "h",
+      "start": 12.1382,
+      "end": 12.1952,
+      "viseme": "UH"
+    },
+    {
+      "phone": "'oU",
+      "start": 12.1952,
+      "end": 12.4712,
+      "viseme": "OO"
+    },
+    {
+      "phone": "l",
+      "start": 12.4712,
+      "end": 12.4982,
+      "viseme": "L"
+    },
+    {
+      "phone": "d",
+      "start": 12.4982,
+      "end": 12.5642,
+      "viseme": "L"
+    },
+    {
+      "phone": "D",
+      "start": 12.5642,
+      "end": 12.6162,
+      "viseme": "TH"
+    },
+    {
+      "phone": "I",
+      "start": 12.6162,
+      "end": 12.6922,
+      "viseme": "EE"
+    },
+    {
+      "phone": "s",
+      "start": 12.6922,
+      "end": 12.7732,
+      "viseme": "SZ"
+    },
+    {
+      "phone": "l",
+      "start": 12.7732,
+      "end": 12.8812,
+      "viseme": "L"
+    },
+    {
+      "phone": "'eI",
+      "start": 12.8812,
+      "end": 13.0922,
+      "viseme": "EE"
+    },
+    {
+      "phone": "n",
+      "start": 13.0922,
+      "end": 13.2092,
+      "viseme": "L"
+    },
+    {
+      "phone": "_:",
+      "start": 13.2092,
+      "end": 13.5872,
+      "viseme": "rest"
+    },
+    {
+      "phone": "_",
+      "start": 13.5872,
+      "end": 13.7333,
+      "viseme": "rest"
+    }
+  ]
+}

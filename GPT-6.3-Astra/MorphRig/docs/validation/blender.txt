@@ -1,0 +1,109 @@
+Evaluated idle_relaxed 115
+Evaluated idle_combat 85
+Evaluated idle_wounded 102
+Evaluated walk_f 29
+Evaluated walk_fl 29
+Evaluated walk_l 29
+Evaluated walk_bl 29
+Evaluated walk_b 29
+Evaluated walk_br 29
+Evaluated walk_r 29
+Evaluated walk_fr 29
+Evaluated run_f 19
+Evaluated run_fl 19
+Evaluated run_l 19
+Evaluated run_bl 19
+Evaluated run_b 19
+Evaluated run_br 19
+Evaluated run_r 19
+Evaluated run_fr 19
+Evaluated sprint_f 15
+Evaluated start_f 20
+Evaluated stop_f 22
+Evaluated turn_l90 23
+Evaluated turn_r90 23
+Evaluated pivot_l180 28
+Evaluated pivot_r180 28
+Evaluated jump_start 17
+Evaluated jump_air 25
+Evaluated jump_land 20
+Evaluated fall 25
+Evaluated land_heavy 31
+Evaluated dash_f 17
+Evaluated dash_b 17
+Evaluated dash_l 17
+Evaluated dash_r 17
+Evaluated blink_out 13
+Evaluated blink_in 14
+Evaluated melee_1 23
+Evaluated melee_2 25
+Evaluated melee_3 33
+Evaluated ranged_fire 13
+Evaluated ranged_burst 24
+Evaluated reload 66
+Evaluated cast_directional 24
+Evaluated cast_ground 31
+Evaluated cast_self 27
+Evaluated channel_start 18
+Evaluated channel_loop 42
+Evaluated channel_end 19
+Evaluated channel_interrupt 13
+Evaluated charge_start 24
+Evaluated charge_hold 33
+Evaluated charge_release 22
+Evaluated charge_cancel 17
+Evaluated deploy 55
+Evaluated uplink_start 24
+Evaluated uplink_loop 53
+Evaluated uplink_end 20
+Evaluated uplink_cancel 17
+Evaluated hit_f 14
+Evaluated hit_b 14
+Evaluated hit_l 14
+Evaluated hit_r 14
+Evaluated stun_start 18
+Evaluated stun_loop 58
+Evaluated stun_end 22
+Evaluated knockback 25
+Evaluated knockup_start 15
+Evaluated knockup_air 23
+Evaluated knockdown_front 33
+Evaluated knockdown_back 34
+Evaluated prone_front 71
+Evaluated prone_back 75
+Evaluated getup_front 62
+Evaluated getup_back 60
+Evaluated sleep_start 49
+Evaluated sleep_loop 87
+Evaluated sleep_end 40
+Evaluated death_front 69
+Evaluated death_back 60
+Evaluated dead_front 1
+Evaluated dead_back 1
+Evaluated respawn 57
+Evaluated greet 67
+Evaluated victory 86
+Evaluated defeat 82
+Evaluated dialogue 413
+Evaluated aim_down_left 1
+Evaluated aim_down_center 1
+Evaluated aim_down_right 1
+Evaluated aim_level_left 1
+Evaluated aim_level_center 1
+Evaluated aim_level_right 1
+Evaluated aim_up_left 1
+Evaluated aim_up_center 1
+Evaluated aim_up_right 1
+Samples 3254 actions 96 check skin True
+beacon grip anchor deviation mm   0.00030392525   deploy  frame 28
+cell grip anchor deviation mm   0.00037477605   reload  frame 43
+dash destination deviation mm   0.00023841858   dash_f  frame 17
+floor penetration mm   1.3237596   prone_front  frame 17
+grid angle error degrees   7.1853076e-05   aim_up_left  frame 1
+held endpoint matrix difference   3.3918603e-33   dead_front  frame 1
+in-place root drift mm   0   idle_relaxed  frame 1
+loop endpoint matrix difference   0   idle_relaxed  frame 115
+stance pivot drift XY mm   0.006280181   run_b  frame 6
+Blender 5.1.1
+
+Blender quit

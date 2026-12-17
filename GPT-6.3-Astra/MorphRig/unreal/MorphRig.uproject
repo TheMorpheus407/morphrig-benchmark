@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Showcase",
+  "Description": "MorphRig | Operative motion studio",
+  "Modules": [{"Name":"MorphRig","Type":"Runtime","LoadingPhase":"Default"}],
+  "Plugins": [
+    {"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},
+    {"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]},
+    {"Name":"ModelingToolsEditorMode","Enabled":false},
+    {"Name":"UdpMessaging","Enabled":false},
+    {"Name":"TcpMessaging","Enabled":false}
+  ]
+}

@@ -1,0 +1,13 @@
+Verified all three LOD exports, source skeleton and 42 paired facial examples.
+Verified all 96 named FBX and Unreal assets, timings, markers and packaged sampler results.
+turntable 228 frames 1280 x 1280
+motion_showcase 1204 frames 1280 x 720
+face_performance 412 frames 1600 x 900
+Verified source, documentation and executable locations.
+windowed 1 units 84 frames 8.33 FPS
+windowed 10 units 91 frames 9.11 FPS
+tuned 1 units 115 frames 11.46 FPS
+tuned 10 units 109 frames 10.94 FPS
+offscreen 1 units 704 frames 70.35 FPS
+offscreen 10 units 557 frames 55.58 FPS
+Verified combined state and event counts, benchmark samples, 9 package hashes and documentation links.
