@@ -1,0 +1,1036 @@
+{
+  "transform_units": {
+    "rotation": "rest-local XYZ Euler degrees",
+    "location": "rest-local XYZ meters"
+  },
+  "expressions": {
+    "neutral": {},
+    "confidence": {
+      "brow.L": {
+        "location": [
+          0.001,
+          0,
+          0.0038
+        ]
+      },
+      "brow.R": {
+        "location": [
+          -0.0005,
+          0,
+          0.001
+        ]
+      },
+      "cheek.L": {
+        "location": [
+          0,
+          0.0012,
+          0.0026
+        ]
+      },
+      "cheek.R": {
+        "location": [
+          0,
+          0.001,
+          0.0018
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.0025,
+          0,
+          0.0062
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.002,
+          0,
+          0.0045
+        ]
+      },
+      "lid_lower.L": {
+        "location": [
+          0,
+          0,
+          0.001
+        ]
+      },
+      "lid_lower.R": {
+        "location": [
+          0,
+          0,
+          0.0008
+        ]
+      }
+    },
+    "anger": {
+      "brow.L": {
+        "rotation": [
+          0,
+          16,
+          0
+        ],
+        "location": [
+          0.003,
+          0,
+          -0.0038
+        ]
+      },
+      "brow.R": {
+        "rotation": [
+          0,
+          -16,
+          0
+        ],
+        "location": [
+          -0.003,
+          0,
+          -0.0044
+        ]
+      },
+      "lid_upper.L": {
+        "location": [
+          0,
+          0,
+          -0.0019
+        ]
+      },
+      "lid_upper.R": {
+        "location": [
+          0,
+          0,
+          -0.0023
+        ]
+      },
+      "lid_lower.L": {
+        "location": [
+          0,
+          0,
+          0.0018
+        ]
+      },
+      "lid_lower.R": {
+        "location": [
+          0,
+          0,
+          0.0018
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.001,
+          0,
+          -0.003
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.0015,
+          0,
+          -0.0043
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0015
+        ]
+      }
+    },
+    "concern": {
+      "brow.L": {
+        "rotation": [
+          0,
+          -18,
+          0
+        ],
+        "location": [
+          0.002,
+          0,
+          0.0045
+        ]
+      },
+      "brow.R": {
+        "rotation": [
+          0,
+          15,
+          0
+        ],
+        "location": [
+          -0.002,
+          0,
+          0.0035
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.001,
+          0,
+          -0.0042
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.0015,
+          0,
+          -0.0038
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.001,
+          0.0017
+        ]
+      },
+      "lid_upper.L": {
+        "location": [
+          0,
+          0,
+          -0.0012
+        ]
+      },
+      "lid_upper.R": {
+        "location": [
+          0,
+          0,
+          -0.0018
+        ]
+      }
+    },
+    "surprise": {
+      "jaw": {
+        "rotation": [
+          -18,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0.0042,
+          0.0014
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.005,
+          -0.0006
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.0043,
+          0.0016,
+          0
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.0043,
+          0.0016,
+          0
+        ]
+      },
+      "brow.L": {
+        "location": [
+          -0.001,
+          0,
+          0.0075
+        ]
+      },
+      "brow.R": {
+        "location": [
+          0.001,
+          0,
+          0.0075
+        ]
+      },
+      "lid_upper.L": {
+        "location": [
+          0,
+          0,
+          0.0038
+        ]
+      },
+      "lid_upper.R": {
+        "location": [
+          0,
+          0,
+          0.0038
+        ]
+      },
+      "lid_lower.L": {
+        "location": [
+          0,
+          0,
+          -0.0015
+        ]
+      },
+      "lid_lower.R": {
+        "location": [
+          0,
+          0,
+          -0.0015
+        ]
+      }
+    },
+    "pain": {
+      "jaw": {
+        "rotation": [
+          -5,
+          0,
+          0
+        ]
+      },
+      "lid_upper.L": {
+        "rotation": [
+          -34,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.0014,
+          0
+        ]
+      },
+      "lid_lower.L": {
+        "rotation": [
+          14,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.001,
+          0
+        ]
+      },
+      "lid_upper.R": {
+        "location": [
+          0,
+          0,
+          -0.0051
+        ]
+      },
+      "lid_lower.R": {
+        "location": [
+          0,
+          0,
+          0.002
+        ]
+      },
+      "brow.L": {
+        "location": [
+          0.002,
+          0,
+          -0.003
+        ]
+      },
+      "brow.R": {
+        "rotation": [
+          0,
+          13,
+          0
+        ],
+        "location": [
+          -0.001,
+          0,
+          0.0025
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.0025,
+          0,
+          0.001
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.0005,
+          0,
+          -0.004
+        ]
+      },
+      "cheek.L": {
+        "location": [
+          0,
+          0.0021,
+          0.0032
+        ]
+      }
+    },
+    "focus": {
+      "brow.L": {
+        "rotation": [
+          0,
+          8,
+          0
+        ],
+        "location": [
+          0.001,
+          0,
+          -0.0017
+        ]
+      },
+      "brow.R": {
+        "rotation": [
+          0,
+          -8,
+          0
+        ],
+        "location": [
+          -0.001,
+          0,
+          -0.0021
+        ]
+      },
+      "lid_upper.L": {
+        "location": [
+          0,
+          0,
+          -0.0022
+        ]
+      },
+      "lid_upper.R": {
+        "location": [
+          0,
+          0,
+          -0.0022
+        ]
+      },
+      "lid_lower.L": {
+        "location": [
+          0,
+          0,
+          0.0012
+        ]
+      },
+      "lid_lower.R": {
+        "location": [
+          0,
+          0,
+          0.0012
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.0012,
+          0,
+          -0.0005
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.0012,
+          0,
+          -0.0005
+        ]
+      }
+    }
+  },
+  "individual": {
+    "rest": {},
+    "closure": {
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          -0.001
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0,
+          0.0018
+        ]
+      }
+    },
+    "labiodental": {
+      "jaw": {
+        "rotation": [
+          -3.5,
+          0,
+          0
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          -0.002,
+          0.0042
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0008
+        ]
+      }
+    },
+    "open": {
+      "jaw": {
+        "rotation": [
+          -17,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0021
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.001,
+          -0.002
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.001,
+          0,
+          -0.002
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.001,
+          0,
+          -0.002
+        ]
+      }
+    },
+    "wide": {
+      "jaw": {
+        "rotation": [
+          -7.5,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0019
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.0048,
+          0,
+          0.0008
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.0048,
+          0,
+          0.0008
+        ]
+      }
+    },
+    "round": {
+      "jaw": {
+        "rotation": [
+          -9.0,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0.0042,
+          0.0014
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.005,
+          -0.0006
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.0043,
+          0.0016,
+          0
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.0043,
+          0.0016,
+          0
+        ]
+      }
+    },
+    "tongue_teeth": {
+      "jaw": {
+        "rotation": [
+          -7,
+          0,
+          0
+        ]
+      },
+      "tongue": {
+        "rotation": [
+          9,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.0065,
+          0.002
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0011
+        ]
+      }
+    },
+    "consonant": {
+      "jaw": {
+        "rotation": [
+          -4.5,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0,
+          0.0015
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          -0.0025,
+          0,
+          0
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          0.0025,
+          0,
+          0
+        ]
+      }
+    },
+    "postalveolar": {
+      "jaw": {
+        "rotation": [
+          -6,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0.002,
+          0
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.0028,
+          0
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.003,
+          0,
+          0
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.003,
+          0,
+          0
+        ]
+      }
+    },
+    "blink_l": {
+      "lid_upper.L": {
+        "rotation": [
+          -34,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.0014,
+          0
+        ]
+      },
+      "lid_lower.L": {
+        "rotation": [
+          14,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.001,
+          0
+        ]
+      }
+    },
+    "squint_l": {
+      "lid_upper.L": {
+        "rotation": [
+          -15.64,
+          0.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          0.000644,
+          0.0
+        ]
+      },
+      "lid_lower.L": {
+        "rotation": [
+          6.44,
+          0.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          0.00046,
+          0.0
+        ]
+      }
+    },
+    "brow_raise_l": {
+      "brow.L": {
+        "location": [
+          0,
+          0,
+          0.006
+        ]
+      }
+    },
+    "brow_lower_l": {
+      "brow.L": {
+        "location": [
+          0,
+          0,
+          -0.004
+        ]
+      }
+    },
+    "cheek_l": {
+      "cheek.L": {
+        "location": [
+          0,
+          0.0025,
+          0.0038
+        ]
+      }
+    },
+    "eye_left_l": {
+      "eye.L": {
+        "rotation": [
+          0,
+          0,
+          18
+        ]
+      }
+    },
+    "eye_right_l": {
+      "eye.L": {
+        "rotation": [
+          0,
+          0,
+          -18
+        ]
+      }
+    },
+    "eye_up_l": {
+      "eye.L": {
+        "rotation": [
+          12,
+          0,
+          0
+        ]
+      }
+    },
+    "eye_down_l": {
+      "eye.L": {
+        "rotation": [
+          -12,
+          0,
+          0
+        ]
+      }
+    },
+    "smile_l": {
+      "lip_corner.L": {
+        "location": [
+          -0.002,
+          0,
+          0.006
+        ]
+      }
+    },
+    "blink_r": {
+      "lid_upper.R": {
+        "rotation": [
+          -34,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.0014,
+          0
+        ]
+      },
+      "lid_lower.R": {
+        "rotation": [
+          14,
+          0,
+          0
+        ],
+        "location": [
+          0,
+          0.001,
+          0
+        ]
+      }
+    },
+    "squint_r": {
+      "lid_upper.R": {
+        "rotation": [
+          -15.64,
+          0.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          0.000644,
+          0.0
+        ]
+      },
+      "lid_lower.R": {
+        "rotation": [
+          6.44,
+          0.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          0.00046,
+          0.0
+        ]
+      }
+    },
+    "brow_raise_r": {
+      "brow.R": {
+        "location": [
+          0,
+          0,
+          0.006
+        ]
+      }
+    },
+    "brow_lower_r": {
+      "brow.R": {
+        "location": [
+          0,
+          0,
+          -0.004
+        ]
+      }
+    },
+    "cheek_r": {
+      "cheek.R": {
+        "location": [
+          0,
+          0.0025,
+          0.0038
+        ]
+      }
+    },
+    "eye_left_r": {
+      "eye.R": {
+        "rotation": [
+          0,
+          0,
+          18
+        ]
+      }
+    },
+    "eye_right_r": {
+      "eye.R": {
+        "rotation": [
+          0,
+          0,
+          -18
+        ]
+      }
+    },
+    "eye_up_r": {
+      "eye.R": {
+        "rotation": [
+          12,
+          0,
+          0
+        ]
+      }
+    },
+    "eye_down_r": {
+      "eye.R": {
+        "rotation": [
+          -12,
+          0,
+          0
+        ]
+      }
+    },
+    "smile_r": {
+      "lip_corner.R": {
+        "location": [
+          0.002,
+          0,
+          0.006
+        ]
+      }
+    },
+    "jaw": {
+      "jaw": {
+        "rotation": [
+          -17,
+          0,
+          0
+        ]
+      }
+    },
+    "pucker": {
+      "jaw": {
+        "rotation": [
+          -9.0,
+          0,
+          0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0,
+          0.0042,
+          0.0014
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0,
+          0.005,
+          -0.0006
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.0043,
+          0.0016,
+          0
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.0043,
+          0.0016,
+          0
+        ]
+      }
+    },
+    "funnel": {
+      "jaw": {
+        "rotation": [
+          -14.56,
+          0.0,
+          0.0
+        ]
+      },
+      "lip_upper": {
+        "location": [
+          0.0,
+          0.00378,
+          0.002058
+        ]
+      },
+      "lip_lower": {
+        "location": [
+          0.0,
+          0.00488,
+          -0.0013
+        ]
+      },
+      "lip_corner.L": {
+        "location": [
+          0.00349,
+          0.00144,
+          -0.00076
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.00349,
+          0.00144,
+          -0.00076
+        ]
+      }
+    },
+    "frown": {
+      "lip_corner.L": {
+        "location": [
+          0.001,
+          0,
+          -0.005
+        ]
+      },
+      "lip_corner.R": {
+        "location": [
+          -0.001,
+          0,
+          -0.005
+        ]
+      }
+    }
+  },
+  "viseme_map": {
+    "rest": "Silence and phrase breaks",
+    "closure": "M, B, P",
+    "labiodental": "F, V",
+    "open": "AH, AA, schwa and open vowel onsets",
+    "wide": "EE, IH, EH and Y onsets",
+    "round": "OO, OH and W",
+    "tongue_teeth": "TH, L, N, T, D",
+    "consonant": "S, Z, K, G, H and remaining consonants",
+    "postalveolar": "SH, ZH, CH, J, and R"
+  }
+}

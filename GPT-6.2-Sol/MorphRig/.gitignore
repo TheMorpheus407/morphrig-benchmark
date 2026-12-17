@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.blend1
+unreal/Binaries/
+unreal/DerivedDataCache/
+unreal/Intermediate/
+unreal/Saved/

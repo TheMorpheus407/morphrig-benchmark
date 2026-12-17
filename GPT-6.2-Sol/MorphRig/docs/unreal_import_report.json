@@ -1,0 +1,594 @@
+{
+  "animations": [
+    {
+      "id": "idle_relaxed",
+      "path": "/Game/Operative/Animations/idle_relaxed.idle_relaxed",
+      "duration_seconds": 3.5999999046325684
+    },
+    {
+      "id": "idle_combat",
+      "path": "/Game/Operative/Animations/idle_combat.idle_combat",
+      "duration_seconds": 3.0
+    },
+    {
+      "id": "idle_wounded",
+      "path": "/Game/Operative/Animations/idle_wounded.idle_wounded",
+      "duration_seconds": 3.7666666507720947
+    },
+    {
+      "id": "walk_f",
+      "path": "/Game/Operative/Animations/walk_f.walk_f",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_fl",
+      "path": "/Game/Operative/Animations/walk_fl.walk_fl",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_l",
+      "path": "/Game/Operative/Animations/walk_l.walk_l",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_bl",
+      "path": "/Game/Operative/Animations/walk_bl.walk_bl",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_b",
+      "path": "/Game/Operative/Animations/walk_b.walk_b",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_br",
+      "path": "/Game/Operative/Animations/walk_br.walk_br",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_r",
+      "path": "/Game/Operative/Animations/walk_r.walk_r",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "walk_fr",
+      "path": "/Game/Operative/Animations/walk_fr.walk_fr",
+      "duration_seconds": 1.0
+    },
+    {
+      "id": "run_f",
+      "path": "/Game/Operative/Animations/run_f.run_f",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_fl",
+      "path": "/Game/Operative/Animations/run_fl.run_fl",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_l",
+      "path": "/Game/Operative/Animations/run_l.run_l",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_bl",
+      "path": "/Game/Operative/Animations/run_bl.run_bl",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_b",
+      "path": "/Game/Operative/Animations/run_b.run_b",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_br",
+      "path": "/Game/Operative/Animations/run_br.run_br",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_r",
+      "path": "/Game/Operative/Animations/run_r.run_r",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "run_fr",
+      "path": "/Game/Operative/Animations/run_fr.run_fr",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "sprint_f",
+      "path": "/Game/Operative/Animations/sprint_f.sprint_f",
+      "duration_seconds": 0.6000000238418579
+    },
+    {
+      "id": "start_f",
+      "path": "/Game/Operative/Animations/start_f.start_f",
+      "duration_seconds": 0.5333333611488342
+    },
+    {
+      "id": "stop_f",
+      "path": "/Game/Operative/Animations/stop_f.stop_f",
+      "duration_seconds": 0.5666666626930237
+    },
+    {
+      "id": "turn_l90",
+      "path": "/Game/Operative/Animations/turn_l90.turn_l90",
+      "duration_seconds": 0.699999988079071
+    },
+    {
+      "id": "turn_r90",
+      "path": "/Game/Operative/Animations/turn_r90.turn_r90",
+      "duration_seconds": 0.699999988079071
+    },
+    {
+      "id": "pivot_l180",
+      "path": "/Game/Operative/Animations/pivot_l180.pivot_l180",
+      "duration_seconds": 0.8333333134651184
+    },
+    {
+      "id": "pivot_r180",
+      "path": "/Game/Operative/Animations/pivot_r180.pivot_r180",
+      "duration_seconds": 0.8333333134651184
+    },
+    {
+      "id": "jump_start",
+      "path": "/Game/Operative/Animations/jump_start.jump_start",
+      "duration_seconds": 0.4000000059604645
+    },
+    {
+      "id": "jump_air",
+      "path": "/Game/Operative/Animations/jump_air.jump_air",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "jump_land",
+      "path": "/Game/Operative/Animations/jump_land.jump_land",
+      "duration_seconds": 0.5333333611488342
+    },
+    {
+      "id": "fall",
+      "path": "/Game/Operative/Animations/fall.fall",
+      "duration_seconds": 0.800000011920929
+    },
+    {
+      "id": "land_heavy",
+      "path": "/Game/Operative/Animations/land_heavy.land_heavy",
+      "duration_seconds": 0.8333333134651184
+    },
+    {
+      "id": "dash_f",
+      "path": "/Game/Operative/Animations/dash_f.dash_f",
+      "duration_seconds": 0.5
+    },
+    {
+      "id": "dash_b",
+      "path": "/Game/Operative/Animations/dash_b.dash_b",
+      "duration_seconds": 0.5333333611488342
+    },
+    {
+      "id": "dash_l",
+      "path": "/Game/Operative/Animations/dash_l.dash_l",
+      "duration_seconds": 0.46666666865348816
+    },
+    {
+      "id": "dash_r",
+      "path": "/Game/Operative/Animations/dash_r.dash_r",
+      "duration_seconds": 0.46666666865348816
+    },
+    {
+      "id": "blink_out",
+      "path": "/Game/Operative/Animations/blink_out.blink_out",
+      "duration_seconds": 0.30000001192092896
+    },
+    {
+      "id": "blink_in",
+      "path": "/Game/Operative/Animations/blink_in.blink_in",
+      "duration_seconds": 0.4000000059604645
+    },
+    {
+      "id": "melee_1",
+      "path": "/Game/Operative/Animations/melee_1.melee_1",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "melee_2",
+      "path": "/Game/Operative/Animations/melee_2.melee_2",
+      "duration_seconds": 0.800000011920929
+    },
+    {
+      "id": "melee_3",
+      "path": "/Game/Operative/Animations/melee_3.melee_3",
+      "duration_seconds": 1.0666667222976685
+    },
+    {
+      "id": "ranged_fire",
+      "path": "/Game/Operative/Animations/ranged_fire.ranged_fire",
+      "duration_seconds": 0.36666667461395264
+    },
+    {
+      "id": "ranged_burst",
+      "path": "/Game/Operative/Animations/ranged_burst.ranged_burst",
+      "duration_seconds": 0.6666666865348816
+    },
+    {
+      "id": "reload",
+      "path": "/Game/Operative/Animations/reload.reload",
+      "duration_seconds": 2.066666603088379
+    },
+    {
+      "id": "cast_directional",
+      "path": "/Game/Operative/Animations/cast_directional.cast_directional",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "cast_ground",
+      "path": "/Game/Operative/Animations/cast_ground.cast_ground",
+      "duration_seconds": 1.0666667222976685
+    },
+    {
+      "id": "cast_self",
+      "path": "/Game/Operative/Animations/cast_self.cast_self",
+      "duration_seconds": 0.800000011920929
+    },
+    {
+      "id": "channel_start",
+      "path": "/Game/Operative/Animations/channel_start.channel_start",
+      "duration_seconds": 0.5666666626930237
+    },
+    {
+      "id": "channel_loop",
+      "path": "/Game/Operative/Animations/channel_loop.channel_loop",
+      "duration_seconds": 1.2000000476837158
+    },
+    {
+      "id": "channel_end",
+      "path": "/Game/Operative/Animations/channel_end.channel_end",
+      "duration_seconds": 0.5
+    },
+    {
+      "id": "channel_interrupt",
+      "path": "/Game/Operative/Animations/channel_interrupt.channel_interrupt",
+      "duration_seconds": 0.4000000059604645
+    },
+    {
+      "id": "charge_start",
+      "path": "/Game/Operative/Animations/charge_start.charge_start",
+      "duration_seconds": 0.699999988079071
+    },
+    {
+      "id": "charge_hold",
+      "path": "/Game/Operative/Animations/charge_hold.charge_hold",
+      "duration_seconds": 1.0333333015441895
+    },
+    {
+      "id": "charge_release",
+      "path": "/Game/Operative/Animations/charge_release.charge_release",
+      "duration_seconds": 0.7333333492279053
+    },
+    {
+      "id": "charge_cancel",
+      "path": "/Game/Operative/Animations/charge_cancel.charge_cancel",
+      "duration_seconds": 0.5
+    },
+    {
+      "id": "deploy",
+      "path": "/Game/Operative/Animations/deploy.deploy",
+      "duration_seconds": 1.5333333015441895
+    },
+    {
+      "id": "uplink_start",
+      "path": "/Game/Operative/Animations/uplink_start.uplink_start",
+      "duration_seconds": 0.7666666507720947
+    },
+    {
+      "id": "uplink_loop",
+      "path": "/Game/Operative/Animations/uplink_loop.uplink_loop",
+      "duration_seconds": 1.600000023841858
+    },
+    {
+      "id": "uplink_end",
+      "path": "/Game/Operative/Animations/uplink_end.uplink_end",
+      "duration_seconds": 0.6000000238418579
+    },
+    {
+      "id": "uplink_cancel",
+      "path": "/Game/Operative/Animations/uplink_cancel.uplink_cancel",
+      "duration_seconds": 0.5333333611488342
+    },
+    {
+      "id": "hit_f",
+      "path": "/Game/Operative/Animations/hit_f.hit_f",
+      "duration_seconds": 0.36666667461395264
+    },
+    {
+      "id": "hit_b",
+      "path": "/Game/Operative/Animations/hit_b.hit_b",
+      "duration_seconds": 0.3333333432674408
+    },
+    {
+      "id": "hit_l",
+      "path": "/Game/Operative/Animations/hit_l.hit_l",
+      "duration_seconds": 0.4000000059604645
+    },
+    {
+      "id": "hit_r",
+      "path": "/Game/Operative/Animations/hit_r.hit_r",
+      "duration_seconds": 0.36666667461395264
+    },
+    {
+      "id": "stun_start",
+      "path": "/Game/Operative/Animations/stun_start.stun_start",
+      "duration_seconds": 0.800000011920929
+    },
+    {
+      "id": "stun_loop",
+      "path": "/Game/Operative/Animations/stun_loop.stun_loop",
+      "duration_seconds": 1.5
+    },
+    {
+      "id": "stun_end",
+      "path": "/Game/Operative/Animations/stun_end.stun_end",
+      "duration_seconds": 0.800000011920929
+    },
+    {
+      "id": "knockback",
+      "path": "/Game/Operative/Animations/knockback.knockback",
+      "duration_seconds": 0.7666666507720947
+    },
+    {
+      "id": "knockup_start",
+      "path": "/Game/Operative/Animations/knockup_start.knockup_start",
+      "duration_seconds": 0.6000000238418579
+    },
+    {
+      "id": "knockup_air",
+      "path": "/Game/Operative/Animations/knockup_air.knockup_air",
+      "duration_seconds": 0.8666666746139526
+    },
+    {
+      "id": "knockdown_front",
+      "path": "/Game/Operative/Animations/knockdown_front.knockdown_front",
+      "duration_seconds": 1.2333333492279053
+    },
+    {
+      "id": "knockdown_back",
+      "path": "/Game/Operative/Animations/knockdown_back.knockdown_back",
+      "duration_seconds": 1.3333333730697632
+    },
+    {
+      "id": "prone_front",
+      "path": "/Game/Operative/Animations/prone_front.prone_front",
+      "duration_seconds": 2.1666667461395264
+    },
+    {
+      "id": "prone_back",
+      "path": "/Game/Operative/Animations/prone_back.prone_back",
+      "duration_seconds": 2.2666666507720947
+    },
+    {
+      "id": "getup_front",
+      "path": "/Game/Operative/Animations/getup_front.getup_front",
+      "duration_seconds": 2.0999999046325684
+    },
+    {
+      "id": "getup_back",
+      "path": "/Game/Operative/Animations/getup_back.getup_back",
+      "duration_seconds": 2.2666666507720947
+    },
+    {
+      "id": "sleep_start",
+      "path": "/Game/Operative/Animations/sleep_start.sleep_start",
+      "duration_seconds": 1.4333332777023315
+    },
+    {
+      "id": "sleep_loop",
+      "path": "/Game/Operative/Animations/sleep_loop.sleep_loop",
+      "duration_seconds": 2.7333333492279053
+    },
+    {
+      "id": "sleep_end",
+      "path": "/Game/Operative/Animations/sleep_end.sleep_end",
+      "duration_seconds": 1.399999976158142
+    },
+    {
+      "id": "death_front",
+      "path": "/Game/Operative/Animations/death_front.death_front",
+      "duration_seconds": 2.1666667461395264
+    },
+    {
+      "id": "death_back",
+      "path": "/Game/Operative/Animations/death_back.death_back",
+      "duration_seconds": 2.4000000953674316
+    },
+    {
+      "id": "dead_front",
+      "path": "/Game/Operative/Animations/dead_front.dead_front",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "dead_back",
+      "path": "/Game/Operative/Animations/dead_back.dead_back",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "respawn",
+      "path": "/Game/Operative/Animations/respawn.respawn",
+      "duration_seconds": 1.9333332777023315
+    },
+    {
+      "id": "greet",
+      "path": "/Game/Operative/Animations/greet.greet",
+      "duration_seconds": 1.9333332777023315
+    },
+    {
+      "id": "victory",
+      "path": "/Game/Operative/Animations/victory.victory",
+      "duration_seconds": 2.7666666507720947
+    },
+    {
+      "id": "defeat",
+      "path": "/Game/Operative/Animations/defeat.defeat",
+      "duration_seconds": 2.1666667461395264
+    },
+    {
+      "id": "dialogue",
+      "path": "/Game/Operative/Animations/dialogue.dialogue",
+      "duration_seconds": 13.699999809265137
+    },
+    {
+      "id": "aim_down_left",
+      "path": "/Game/Operative/Animations/aim_down_left.aim_down_left",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_down_center",
+      "path": "/Game/Operative/Animations/aim_down_center.aim_down_center",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_down_right",
+      "path": "/Game/Operative/Animations/aim_down_right.aim_down_right",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_level_left",
+      "path": "/Game/Operative/Animations/aim_level_left.aim_level_left",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_level_center",
+      "path": "/Game/Operative/Animations/aim_level_center.aim_level_center",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_level_right",
+      "path": "/Game/Operative/Animations/aim_level_right.aim_level_right",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_up_left",
+      "path": "/Game/Operative/Animations/aim_up_left.aim_up_left",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_up_center",
+      "path": "/Game/Operative/Animations/aim_up_center.aim_up_center",
+      "duration_seconds": 0.03333333507180214
+    },
+    {
+      "id": "aim_up_right",
+      "path": "/Game/Operative/Animations/aim_up_right.aim_up_right",
+      "duration_seconds": 0.03333333507180214
+    }
+  ],
+  "face_poses": [
+    "/Game/Operative/Face/face_anger.face_anger",
+    "/Game/Operative/Face/face_blink_l.face_blink_l",
+    "/Game/Operative/Face/face_blink_r.face_blink_r",
+    "/Game/Operative/Face/face_brow_lower_l.face_brow_lower_l",
+    "/Game/Operative/Face/face_brow_lower_r.face_brow_lower_r",
+    "/Game/Operative/Face/face_brow_raise_l.face_brow_raise_l",
+    "/Game/Operative/Face/face_brow_raise_r.face_brow_raise_r",
+    "/Game/Operative/Face/face_cheek_l.face_cheek_l",
+    "/Game/Operative/Face/face_cheek_r.face_cheek_r",
+    "/Game/Operative/Face/face_closure.face_closure",
+    "/Game/Operative/Face/face_concern.face_concern",
+    "/Game/Operative/Face/face_confidence.face_confidence",
+    "/Game/Operative/Face/face_consonant.face_consonant",
+    "/Game/Operative/Face/face_eye_down_l.face_eye_down_l",
+    "/Game/Operative/Face/face_eye_down_r.face_eye_down_r",
+    "/Game/Operative/Face/face_eye_left_l.face_eye_left_l",
+    "/Game/Operative/Face/face_eye_left_r.face_eye_left_r",
+    "/Game/Operative/Face/face_eye_right_l.face_eye_right_l",
+    "/Game/Operative/Face/face_eye_right_r.face_eye_right_r",
+    "/Game/Operative/Face/face_eye_up_l.face_eye_up_l",
+    "/Game/Operative/Face/face_eye_up_r.face_eye_up_r",
+    "/Game/Operative/Face/face_focus.face_focus",
+    "/Game/Operative/Face/face_frown.face_frown",
+    "/Game/Operative/Face/face_funnel.face_funnel",
+    "/Game/Operative/Face/face_jaw.face_jaw",
+    "/Game/Operative/Face/face_labiodental.face_labiodental",
+    "/Game/Operative/Face/face_neutral.face_neutral",
+    "/Game/Operative/Face/face_open.face_open",
+    "/Game/Operative/Face/face_pain.face_pain",
+    "/Game/Operative/Face/face_postalveolar.face_postalveolar",
+    "/Game/Operative/Face/face_pucker.face_pucker",
+    "/Game/Operative/Face/face_rest.face_rest",
+    "/Game/Operative/Face/face_round.face_round",
+    "/Game/Operative/Face/face_smile_l.face_smile_l",
+    "/Game/Operative/Face/face_smile_r.face_smile_r",
+    "/Game/Operative/Face/face_squint_l.face_squint_l",
+    "/Game/Operative/Face/face_squint_r.face_squint_r",
+    "/Game/Operative/Face/face_surprise.face_surprise",
+    "/Game/Operative/Face/face_tongue_teeth.face_tongue_teeth",
+    "/Game/Operative/Face/face_wide.face_wide"
+  ],
+  "lods": [
+    {
+      "index": 1,
+      "imported": true
+    },
+    {
+      "index": 2,
+      "imported": true
+    }
+  ],
+  "textures": [
+    "/Game/Operative/Textures/Armor_BaseColor.Armor_BaseColor",
+    "/Game/Operative/Textures/Armor_Normal.Armor_Normal",
+    "/Game/Operative/Textures/Armor_ORM.Armor_ORM",
+    "/Game/Operative/Textures/Fabric_BaseColor.Fabric_BaseColor",
+    "/Game/Operative/Textures/Fabric_Normal.Fabric_Normal",
+    "/Game/Operative/Textures/Fabric_ORM.Fabric_ORM",
+    "/Game/Operative/Textures/Face_BaseColor.Face_BaseColor",
+    "/Game/Operative/Textures/Face_ORM.Face_ORM"
+  ],
+  "sockets": 9,
+  "props": [
+    "/Game/Operative/Props/Beacon.Beacon",
+    "/Game/Operative/Props/Cell.Cell"
+  ],
+  "bounds_cm": [
+    34.20208263397217,
+    110.85891723632812,
+    180.0
+  ],
+  "material_slots": [
+    "fabric",
+    "rubber",
+    "skin",
+    "trim",
+    "dark",
+    "armor",
+    "accent",
+    "face"
+  ],
+  "skeleton": "/Game/Operative/Operative_Skeleton.Operative_Skeleton",
+  "mesh": "/Game/Operative/Operative.Operative",
+  "dialogue": "/Game/Operative/Audio/dialogue.dialogue",
+  "errors": [],
+  "unreal_version": "5.8.3 (58210709)",
+  "measured_bone_count": 78,
+  "confirmed_root": "root",
+  "coordinate_system": {
+    "forward": "+X",
+    "up": "+Z",
+    "units": "cm",
+    "measured_head_to_upper_lip_cm": [
+      8.2,
+      0,
+      6.3
+    ]
+  },
+  "max_motion_duration_error_seconds": 1.9073486257070726e-07,
+  "animation_root_binding": {
+    "native_assets_adjusted": 136,
+    "root_scale_multiplier": 100,
+    "world_units": "cm",
+    "dash_displacement_cm": 200,
+    "child_track_units": "m, converted by the skeletal root binding",
+    "initial_legacy_yaw_error_degrees": 90,
+    "applied_root_basis_yaw_degrees": -90,
+    "verified_native_bind_and_pose_yaw_degrees": 0
+  }
+}

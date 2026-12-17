@@ -1,0 +1,194 @@
+{
+  "lods": [
+    {
+      "index": 0,
+      "triangles": 46160,
+      "material_slots": [
+        "accent",
+        "armor",
+        "dark",
+        "fabric",
+        "face",
+        "rubber",
+        "skin",
+        "trim"
+      ],
+      "max_effective_influences": 4
+    },
+    {
+      "index": 1,
+      "triangles": 29788,
+      "material_slots": [
+        "accent",
+        "armor",
+        "dark",
+        "fabric",
+        "face",
+        "rubber",
+        "skin",
+        "trim"
+      ],
+      "max_effective_influences": 4
+    },
+    {
+      "index": 2,
+      "triangles": 15804,
+      "material_slots": [
+        "accent",
+        "armor",
+        "dark",
+        "fabric",
+        "face",
+        "rubber",
+        "skin",
+        "trim"
+      ],
+      "max_effective_influences": 4
+    }
+  ],
+  "material_slot_count": 8,
+  "materials": {
+    "skin": {
+      "base_color_srgb": [
+        0.49,
+        0.29,
+        0.216
+      ],
+      "roughness": 0.53,
+      "metallic": 0
+    },
+    "fabric": {
+      "base_color_srgb": [
+        0.207,
+        0.181,
+        0.211
+      ],
+      "roughness": 0.8,
+      "metallic": 0.025
+    },
+    "armor": {
+      "base_color_srgb": [
+        0.765,
+        0.707,
+        0.594
+      ],
+      "roughness": 0.43,
+      "metallic": 0.22
+    },
+    "trim": {
+      "base_color_srgb": [
+        0.355,
+        0.217,
+        0.142
+      ],
+      "roughness": 0.38,
+      "metallic": 0.68
+    },
+    "accent": {
+      "base_color_srgb": [
+        0.14,
+        0.772,
+        0.692
+      ],
+      "roughness": 0.34,
+      "metallic": 0.24
+    },
+    "dark": {
+      "base_color_srgb": [
+        0.078,
+        0.098,
+        0.117
+      ],
+      "roughness": 0.36,
+      "metallic": 0.52
+    },
+    "face": {
+      "base_color_srgb": [
+        0.49,
+        0.29,
+        0.216
+      ],
+      "roughness": 0.54,
+      "metallic": 0
+    },
+    "rubber": {
+      "base_color_srgb": [
+        0.1,
+        0.1,
+        0.122
+      ],
+      "roughness": 0.72,
+      "metallic": 0.035
+    }
+  },
+  "team_variants": {
+    "lagoon": [
+      0.14,
+      0.772,
+      0.692
+    ],
+    "signal_amber": [
+      0.94,
+      0.455,
+      0.191
+    ],
+    "secondary_icon": "two-stroke lagoon outline / three-stripe amber option"
+  },
+  "texture_maps": [
+    {
+      "file": "source/textures/Armor_BaseColor.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Armor_Normal.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Armor_ORM.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Fabric_BaseColor.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Fabric_Normal.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Fabric_ORM.png",
+      "width": 512,
+      "height": 512,
+      "rgba8_full_mip_estimate_bytes": 1398101
+    },
+    {
+      "file": "source/textures/Face_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "rgba8_full_mip_estimate_bytes": 5592405
+    },
+    {
+      "file": "source/textures/Face_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "rgba8_full_mip_estimate_bytes": 5592405
+    }
+  ],
+  "rgba8_full_mip_memory_estimate_bytes": 19573416,
+  "deformation_bones": 78,
+  "source_height_m": 1.8,
+  "uv_channels": [
+    "UVMap (packed edit/bake islands)",
+    "DetailUV (repeat coordinates for tailor-knit and ceramic detail)"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "application": "MorphRig Linux x86-64 Development standalone",
+  "engine": "Unreal Engine 5.8.3 CL 58210709",
+  "operating_system": "NixOS 26.05 (Yarara), kernel 6.18.59",
+  "cpu": "AMD Ryzen 9 9950X, 16 cores / 32 threads",
+  "physical_memory_gib": 91.88,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "driver": "595.71.05",
+  "gpu_memory_mib": 32607,
+  "rhi": "Vulkan SM6",
+  "output": "Offscreen Vulkan rendering at 1920\u00d71080",
+  "screen_percentage": 100,
+  "taa": true,
+  "vsync": false,
+  "dynamic_resolution": false,
+  "frame_generation": false,
+  "forced_lod": 0,
+  "warm_up_seconds_per_count": 3,
+  "nominal_sample_seconds_per_count": 5,
+  "fps_target": 60,
+  "samples": {
+    "1": {
+      "frames": 3769,
+      "elapsed_seconds": 5.001159899999999,
+      "mean_frame_time_ms": 1.3269195807906606,
+      "p95_frame_time_ms": 1.7828,
+      "mean_frames_per_second": 753.625174032128
+    },
+    "10": {
+      "frames": 3406,
+      "elapsed_seconds": 5.0013358,
+      "mean_frame_time_ms": 1.4683898414562537,
+      "p95_frame_time_ms": 1.9517,
+      "mean_frames_per_second": 681.0180592153
+    }
+  }
+}

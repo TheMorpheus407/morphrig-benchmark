@@ -1,0 +1,3165 @@
+{
+  "schema_version": 1,
+  "sample_rate": 30,
+  "frame_convention": "Inclusive 1-based Blender frames. Time zero is frame 1. Poses are held single authored frames.",
+  "axes": {
+    "source_up": "+Z",
+    "source_forward": "-Y",
+    "source_left": "+X"
+  },
+  "aim_grid": {
+    "yaw_degrees": [
+      -60,
+      0,
+      60
+    ],
+    "pitch_degrees": [
+      -35,
+      0,
+      35
+    ],
+    "signs": "Positive yaw points to the operative’s left. Positive pitch points up."
+  },
+  "animations": [
+    {
+      "id": "idle_relaxed",
+      "form": "loop",
+      "source_action": "idle_relaxed",
+      "baked_action": "BAKED_idle_relaxed",
+      "export_file": "export/animations/idle_relaxed.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 109,
+      "unreal_asset": "/Game/Operative/Animations/idle_relaxed.idle_relaxed",
+      "frame_start": 1,
+      "frame_end": 109,
+      "frame_count": 109,
+      "sample_rate": 30,
+      "duration_seconds": 3.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Relaxed breathing and attentive weight shifts."
+    },
+    {
+      "id": "idle_combat",
+      "form": "loop",
+      "source_action": "idle_combat",
+      "baked_action": "BAKED_idle_combat",
+      "export_file": "export/animations/idle_combat.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 91,
+      "unreal_asset": "/Game/Operative/Animations/idle_combat.idle_combat",
+      "frame_start": 1,
+      "frame_end": 91,
+      "frame_count": 91,
+      "sample_rate": 30,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Ready stance with free hands and readable silhouette."
+    },
+    {
+      "id": "idle_wounded",
+      "form": "loop",
+      "source_action": "idle_wounded",
+      "baked_action": "BAKED_idle_wounded",
+      "export_file": "export/animations/idle_wounded.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 114,
+      "unreal_asset": "/Game/Operative/Animations/idle_wounded.idle_wounded",
+      "frame_start": 1,
+      "frame_end": 114,
+      "frame_count": 114,
+      "sample_rate": 30,
+      "duration_seconds": 3.7666666666666666,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Injured but alert; no new skeleton or detached limbs."
+    },
+    {
+      "id": "walk_f",
+      "form": "loop",
+      "source_action": "walk_f",
+      "baked_action": "BAKED_walk_f",
+      "export_file": "export/animations/walk_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_f.walk_f",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fl",
+      "form": "loop",
+      "source_action": "walk_fl",
+      "baked_action": "BAKED_walk_fl",
+      "export_file": "export/animations/walk_fl.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_fl.walk_fl",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_l",
+      "form": "loop",
+      "source_action": "walk_l",
+      "baked_action": "BAKED_walk_l",
+      "export_file": "export/animations/walk_l.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_l.walk_l",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_bl",
+      "form": "loop",
+      "source_action": "walk_bl",
+      "baked_action": "BAKED_walk_bl",
+      "export_file": "export/animations/walk_bl.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_bl.walk_bl",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_b",
+      "form": "loop",
+      "source_action": "walk_b",
+      "baked_action": "BAKED_walk_b",
+      "export_file": "export/animations/walk_b.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_b.walk_b",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_br",
+      "form": "loop",
+      "source_action": "walk_br",
+      "baked_action": "BAKED_walk_br",
+      "export_file": "export/animations/walk_br.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_br.walk_br",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_r",
+      "form": "loop",
+      "source_action": "walk_r",
+      "baked_action": "BAKED_walk_r",
+      "export_file": "export/animations/walk_r.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_r.walk_r",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "walk_fr",
+      "form": "loop",
+      "source_action": "walk_fr",
+      "baked_action": "BAKED_walk_fr",
+      "export_file": "export/animations/walk_fr.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 31,
+      "unreal_asset": "/Game/Operative/Animations/walk_fr.walk_fr",
+      "frame_start": 1,
+      "frame_end": 31,
+      "frame_count": 31,
+      "sample_rate": 30,
+      "duration_seconds": 1.0,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 150,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Walk forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_f",
+      "form": "loop",
+      "source_action": "run_f",
+      "baked_action": "BAKED_run_f",
+      "export_file": "export/animations/run_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_f.run_f",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run forward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fl",
+      "form": "loop",
+      "source_action": "run_fl",
+      "baked_action": "BAKED_run_fl",
+      "export_file": "export/animations/run_fl.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_fl.run_fl",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run forward-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_l",
+      "form": "loop",
+      "source_action": "run_l",
+      "baked_action": "BAKED_run_l",
+      "export_file": "export/animations/run_l.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_l.run_l",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run left strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_bl",
+      "form": "loop",
+      "source_action": "run_bl",
+      "baked_action": "BAKED_run_bl",
+      "export_file": "export/animations/run_bl.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_bl.run_bl",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run back-left; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_b",
+      "form": "loop",
+      "source_action": "run_b",
+      "baked_action": "BAKED_run_b",
+      "export_file": "export/animations/run_b.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_b.run_b",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run backward; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_br",
+      "form": "loop",
+      "source_action": "run_br",
+      "baked_action": "BAKED_run_br",
+      "export_file": "export/animations/run_br.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_br.run_br",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run back-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_r",
+      "form": "loop",
+      "source_action": "run_r",
+      "baked_action": "BAKED_run_r",
+      "export_file": "export/animations/run_r.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_r.run_r",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run right strafe; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "run_fr",
+      "form": "loop",
+      "source_action": "run_fr",
+      "baked_action": "BAKED_run_fr",
+      "export_file": "export/animations/run_fr.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/run_fr.run_fr",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 400,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 20,
+          "time_seconds": 0.6333333333333333
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Run forward-right; retain facing, synchronized contacts, genuine directional gait."
+    },
+    {
+      "id": "sprint_f",
+      "form": "loop",
+      "source_action": "sprint_f",
+      "baked_action": "BAKED_sprint_f",
+      "export_file": "export/animations/sprint_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 19,
+      "unreal_asset": "/Game/Operative/Animations/sprint_f.sprint_f",
+      "frame_start": 1,
+      "frame_end": 19,
+      "frame_count": 19,
+      "sample_rate": 30,
+      "duration_seconds": 0.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 650,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "toe_off_L",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 10,
+          "time_seconds": 0.3
+        },
+        {
+          "name": "toe_off_R",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "locomotion",
+      "required_behavior": "Distinct full-effort forward sprint; not only a faster walk."
+    },
+    {
+      "id": "start_f",
+      "form": "one_shot",
+      "source_action": "start_f",
+      "baked_action": "BAKED_start_f",
+      "export_file": "export/animations/start_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 17,
+      "unreal_asset": "/Game/Operative/Animations/start_f.start_f",
+      "frame_start": 1,
+      "frame_end": 17,
+      "frame_count": 17,
+      "sample_rate": 30,
+      "duration_seconds": 0.5333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "toe_off_R",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        },
+        {
+          "name": "foot_L",
+          "frame": 13,
+          "time_seconds": 0.4
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Accelerate from stand to forward travel."
+    },
+    {
+      "id": "stop_f",
+      "form": "one_shot",
+      "source_action": "stop_f",
+      "baked_action": "BAKED_stop_f",
+      "export_file": "export/animations/stop_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 18,
+      "unreal_asset": "/Game/Operative/Animations/stop_f.stop_f",
+      "frame_start": 1,
+      "frame_end": 18,
+      "frame_count": 18,
+      "sample_rate": 30,
+      "duration_seconds": 0.5666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 13,
+          "time_seconds": 0.4
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "idle",
+      "required_behavior": "Brake into a planted stance."
+    },
+    {
+      "id": "turn_l90",
+      "form": "one_shot",
+      "source_action": "turn_l90",
+      "baked_action": "BAKED_turn_l90",
+      "export_file": "export/animations/turn_l90.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 22,
+      "unreal_asset": "/Game/Operative/Animations/turn_l90.turn_l90",
+      "frame_start": 1,
+      "frame_end": 22,
+      "frame_count": 22,
+      "sample_rate": 30,
+      "duration_seconds": 0.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "turn_start",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 19,
+          "time_seconds": 0.6
+        },
+        {
+          "name": "turn_end",
+          "frame": 22,
+          "time_seconds": 0.7
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Turn left 90 degrees with foot placement."
+    },
+    {
+      "id": "turn_r90",
+      "form": "one_shot",
+      "source_action": "turn_r90",
+      "baked_action": "BAKED_turn_r90",
+      "export_file": "export/animations/turn_r90.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 22,
+      "unreal_asset": "/Game/Operative/Animations/turn_r90.turn_r90",
+      "frame_start": 1,
+      "frame_end": 22,
+      "frame_count": 22,
+      "sample_rate": 30,
+      "duration_seconds": 0.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "turn_start",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_L",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_R",
+          "frame": 19,
+          "time_seconds": 0.6
+        },
+        {
+          "name": "turn_end",
+          "frame": 22,
+          "time_seconds": 0.7
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Turn right 90 degrees with foot placement."
+    },
+    {
+      "id": "pivot_l180",
+      "form": "one_shot",
+      "source_action": "pivot_l180",
+      "baked_action": "BAKED_pivot_l180",
+      "export_file": "export/animations/pivot_l180.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 26,
+      "unreal_asset": "/Game/Operative/Animations/pivot_l180.pivot_l180",
+      "frame_start": 1,
+      "frame_end": 26,
+      "frame_count": 26,
+      "sample_rate": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "turn_start",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "foot_L",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        },
+        {
+          "name": "turn_end",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Left 180-degree moving direction change."
+    },
+    {
+      "id": "pivot_r180",
+      "form": "one_shot",
+      "source_action": "pivot_r180",
+      "baked_action": "BAKED_pivot_r180",
+      "export_file": "export/animations/pivot_r180.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 26,
+      "unreal_asset": "/Game/Operative/Animations/pivot_r180.pivot_r180",
+      "frame_start": 1,
+      "frame_end": 26,
+      "frame_count": 26,
+      "sample_rate": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "turn_start",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_L",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "foot_R",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        },
+        {
+          "name": "turn_end",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Right 180-degree moving direction change."
+    },
+    {
+      "id": "jump_start",
+      "form": "one_shot",
+      "source_action": "jump_start",
+      "baked_action": "BAKED_jump_start",
+      "export_file": "export/animations/jump_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 13,
+      "unreal_asset": "/Game/Operative/Animations/jump_start.jump_start",
+      "frame_start": 1,
+      "frame_end": 13,
+      "frame_count": 13,
+      "sample_rate": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "takeoff",
+          "frame": 10,
+          "time_seconds": 0.3
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "jump_air",
+      "required_behavior": "Visible anticipation and takeoff."
+    },
+    {
+      "id": "jump_air",
+      "form": "loop",
+      "source_action": "jump_air",
+      "baked_action": "BAKED_jump_air",
+      "export_file": "export/animations/jump_air.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/jump_air.jump_air",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "jump_start",
+      "exit_state": "jump_land",
+      "required_behavior": "Controllable airborne posture."
+    },
+    {
+      "id": "jump_land",
+      "form": "one_shot",
+      "source_action": "jump_land",
+      "baked_action": "BAKED_jump_land",
+      "export_file": "export/animations/jump_land.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 17,
+      "unreal_asset": "/Game/Operative/Animations/jump_land.jump_land",
+      "frame_start": 1,
+      "frame_end": 17,
+      "frame_count": 17,
+      "sample_rate": 30,
+      "duration_seconds": 0.5333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        },
+        {
+          "name": "landing_recovered",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        }
+      ],
+      "entry_state": "airborne",
+      "exit_state": "locomotion",
+      "required_behavior": "Soft landing with compression and recovery."
+    },
+    {
+      "id": "fall",
+      "form": "loop",
+      "source_action": "fall",
+      "baked_action": "BAKED_fall",
+      "export_file": "export/animations/fall.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 25,
+      "unreal_asset": "/Game/Operative/Animations/fall.fall",
+      "frame_start": 1,
+      "frame_end": 25,
+      "frame_count": 25,
+      "sample_rate": 30,
+      "duration_seconds": 0.8,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "airborne",
+      "exit_state": "land_heavy",
+      "required_behavior": "Long-fall posture, distinct from the jump apex."
+    },
+    {
+      "id": "land_heavy",
+      "form": "one_shot",
+      "source_action": "land_heavy",
+      "baked_action": "BAKED_land_heavy",
+      "export_file": "export/animations/land_heavy.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 26,
+      "unreal_asset": "/Game/Operative/Animations/land_heavy.land_heavy",
+      "frame_start": 1,
+      "frame_end": 26,
+      "frame_count": 26,
+      "sample_rate": 30,
+      "duration_seconds": 0.8333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_R",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        },
+        {
+          "name": "landing_recovered",
+          "frame": 26,
+          "time_seconds": 0.8333333333333334
+        }
+      ],
+      "entry_state": "airborne",
+      "exit_state": "locomotion",
+      "required_behavior": "Hard landing with clear weight and recovery."
+    },
+    {
+      "id": "dash_f",
+      "form": "one_shot",
+      "source_action": "dash_f",
+      "baked_action": "BAKED_dash_f",
+      "export_file": "export/animations/dash_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 16,
+      "unreal_asset": "/Game/Operative/Animations/dash_f.dash_f",
+      "frame_start": 1,
+      "frame_end": 16,
+      "frame_count": 16,
+      "sample_rate": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 400.0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "dash_launch",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        },
+        {
+          "name": "dash_brake",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "foot_L",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        },
+        {
+          "name": "foot_R",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Ground dash forward, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_b",
+      "form": "one_shot",
+      "source_action": "dash_b",
+      "baked_action": "BAKED_dash_b",
+      "export_file": "export/animations/dash_b.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 17,
+      "unreal_asset": "/Game/Operative/Animations/dash_b.dash_b",
+      "frame_start": 1,
+      "frame_end": 17,
+      "frame_count": 17,
+      "sample_rate": 30,
+      "duration_seconds": 0.5333333333333333,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 375.0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "dash_launch",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        },
+        {
+          "name": "dash_brake",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "foot_L",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        },
+        {
+          "name": "foot_R",
+          "frame": 16,
+          "time_seconds": 0.5
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Ground dash backward, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_l",
+      "form": "one_shot",
+      "source_action": "dash_l",
+      "baked_action": "BAKED_dash_l",
+      "export_file": "export/animations/dash_l.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 15,
+      "unreal_asset": "/Game/Operative/Animations/dash_l.dash_l",
+      "frame_start": 1,
+      "frame_end": 15,
+      "frame_count": 15,
+      "sample_rate": 30,
+      "duration_seconds": 0.4666666666666667,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 428.571,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "dash_launch",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        },
+        {
+          "name": "dash_brake",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "foot_R",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Ground dash left, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "dash_r",
+      "form": "one_shot",
+      "source_action": "dash_r",
+      "baked_action": "BAKED_dash_r",
+      "export_file": "export/animations/dash_r.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 15,
+      "unreal_asset": "/Game/Operative/Animations/dash_r.dash_r",
+      "frame_start": 1,
+      "frame_end": 15,
+      "frame_count": 15,
+      "sample_rate": 30,
+      "duration_seconds": 0.4666666666666667,
+      "loop": false,
+      "root_motion_policy": "root_motion",
+      "nominal_speed_cm_s": 428.571,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "dash_launch",
+          "frame": 3,
+          "time_seconds": 0.06666666666666667
+        },
+        {
+          "name": "dash_brake",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "foot_R",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Ground dash right, 2 m nominal horizontal displacement; controller/capsule tracks motion."
+    },
+    {
+      "id": "blink_out",
+      "form": "one_shot",
+      "source_action": "blink_out",
+      "baked_action": "BAKED_blink_out",
+      "export_file": "export/animations/blink_out.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 10,
+      "unreal_asset": "/Game/Operative/Animations/blink_out.blink_out",
+      "frame_start": 1,
+      "frame_end": 10,
+      "frame_count": 10,
+      "sample_rate": 30,
+      "duration_seconds": 0.3,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "blink_teleport",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "blink_in",
+      "required_behavior": "Anticipation and disappearance transition; actor teleport is an event, not baked travel."
+    },
+    {
+      "id": "blink_in",
+      "form": "one_shot",
+      "source_action": "blink_in",
+      "baked_action": "BAKED_blink_in",
+      "export_file": "export/animations/blink_in.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 13,
+      "unreal_asset": "/Game/Operative/Animations/blink_in.blink_in",
+      "frame_start": 1,
+      "frame_end": 13,
+      "frame_count": 13,
+      "sample_rate": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "foot_L",
+          "frame": 4,
+          "time_seconds": 0.1
+        },
+        {
+          "name": "foot_R",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        }
+      ],
+      "entry_state": "blink_out",
+      "exit_state": "locomotion",
+      "required_behavior": "Reappearance, plant and settle at destination."
+    },
+    {
+      "id": "melee_1",
+      "form": "one_shot",
+      "source_action": "melee_1",
+      "baked_action": "BAKED_melee_1",
+      "export_file": "export/animations/melee_1.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/melee_1.melee_1",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "blade_extend",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        },
+        {
+          "name": "melee_hit_open",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "melee_hit_close",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "melee_recovery",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        },
+        {
+          "name": "blade_retract",
+          "frame": 21,
+          "time_seconds": 0.6666666666666666
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Diagonal forearm-blade slash. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "melee_2",
+      "form": "one_shot",
+      "source_action": "melee_2",
+      "baked_action": "BAKED_melee_2",
+      "export_file": "export/animations/melee_2.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 25,
+      "unreal_asset": "/Game/Operative/Animations/melee_2.melee_2",
+      "frame_start": 1,
+      "frame_end": 25,
+      "frame_count": 25,
+      "sample_rate": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "blade_extend",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        },
+        {
+          "name": "melee_hit_open",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "melee_hit_close",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        },
+        {
+          "name": "melee_recovery",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        },
+        {
+          "name": "blade_retract",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reverse slash with different preparation and weight shift. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "melee_3",
+      "form": "one_shot",
+      "source_action": "melee_3",
+      "baked_action": "BAKED_melee_3",
+      "export_file": "export/animations/melee_3.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 33,
+      "unreal_asset": "/Game/Operative/Animations/melee_3.melee_3",
+      "frame_start": 1,
+      "frame_end": 33,
+      "frame_count": 33,
+      "sample_rate": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "blade_extend",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "melee_hit_open",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        },
+        {
+          "name": "melee_hit_close",
+          "frame": 21,
+          "time_seconds": 0.6666666666666666
+        },
+        {
+          "name": "melee_recovery",
+          "frame": 25,
+          "time_seconds": 0.8
+        },
+        {
+          "name": "blade_retract",
+          "frame": 31,
+          "time_seconds": 1.0
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Committed finisher with distinct follow-through. Supply hit-window and recovery markers."
+    },
+    {
+      "id": "ranged_fire",
+      "form": "one_shot",
+      "source_action": "ranged_fire",
+      "baked_action": "BAKED_ranged_fire",
+      "export_file": "export/animations/ranged_fire.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 12,
+      "unreal_asset": "/Game/Operative/Animations/ranged_fire.ranged_fire",
+      "frame_start": 1,
+      "frame_end": 12,
+      "frame_count": 12,
+      "sample_rate": 30,
+      "duration_seconds": 0.36666666666666664,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [
+        {
+          "name": "muzzle_fire",
+          "frame": 4,
+          "time_seconds": 0.1
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Wrist-emitter single shot, recoil and recovery; supports moving upper-body layering."
+    },
+    {
+      "id": "ranged_burst",
+      "form": "one_shot",
+      "source_action": "ranged_burst",
+      "baked_action": "BAKED_ranged_burst",
+      "export_file": "export/animations/ranged_burst.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 21,
+      "unreal_asset": "/Game/Operative/Animations/ranged_burst.ranged_burst",
+      "frame_start": 1,
+      "frame_end": 21,
+      "frame_count": 21,
+      "sample_rate": 30,
+      "duration_seconds": 0.6666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [
+        {
+          "name": "muzzle_fire",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        },
+        {
+          "name": "muzzle_fire",
+          "frame": 10,
+          "time_seconds": 0.3
+        },
+        {
+          "name": "muzzle_fire",
+          "frame": 14,
+          "time_seconds": 0.43333333333333335
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Three-shot burst with three distinct muzzle-event markers."
+    },
+    {
+      "id": "reload",
+      "form": "one_shot",
+      "source_action": "reload",
+      "baked_action": "BAKED_reload",
+      "export_file": "export/animations/reload.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 63,
+      "unreal_asset": "/Game/Operative/Animations/reload.reload",
+      "frame_start": 1,
+      "frame_end": 63,
+      "frame_count": 63,
+      "sample_rate": 30,
+      "duration_seconds": 2.066666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "reload_unlatch",
+          "frame": 13,
+          "time_seconds": 0.4
+        },
+        {
+          "name": "reload_handoff_left",
+          "frame": 21,
+          "time_seconds": 0.6666666666666666
+        },
+        {
+          "name": "reload_handoff_emitter",
+          "frame": 47,
+          "time_seconds": 1.5333333333333334
+        },
+        {
+          "name": "reload_latched",
+          "frame": 54,
+          "time_seconds": 1.7666666666666666
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Physical emitter-cell manipulation with correct hand/object contact."
+    },
+    {
+      "id": "cast_directional",
+      "form": "one_shot",
+      "source_action": "cast_directional",
+      "baked_action": "BAKED_cast_directional",
+      "export_file": "export/animations/cast_directional.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/cast_directional.cast_directional",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "frame": 11,
+          "time_seconds": 0.3333333333333333
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Readable direction-targeted release."
+    },
+    {
+      "id": "cast_ground",
+      "form": "one_shot",
+      "source_action": "cast_ground",
+      "baked_action": "BAKED_cast_ground",
+      "export_file": "export/animations/cast_ground.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 33,
+      "unreal_asset": "/Game/Operative/Animations/cast_ground.cast_ground",
+      "frame_start": 1,
+      "frame_end": 33,
+      "frame_count": 33,
+      "sample_rate": 30,
+      "duration_seconds": 1.0666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "frame": 21,
+          "time_seconds": 0.6666666666666666
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Ground-targeted placement/cast with look direction."
+    },
+    {
+      "id": "cast_self",
+      "form": "one_shot",
+      "source_action": "cast_self",
+      "baked_action": "BAKED_cast_self",
+      "export_file": "export/animations/cast_self.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 25,
+      "unreal_asset": "/Game/Operative/Animations/cast_self.cast_self",
+      "frame_start": 1,
+      "frame_end": 25,
+      "frame_count": 25,
+      "sample_rate": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "cast_release",
+          "frame": 13,
+          "time_seconds": 0.4
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Self-centered defensive/emission cast."
+    },
+    {
+      "id": "channel_start",
+      "form": "one_shot",
+      "source_action": "channel_start",
+      "baked_action": "BAKED_channel_start",
+      "export_file": "export/animations/channel_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 18,
+      "unreal_asset": "/Game/Operative/Animations/channel_start.channel_start",
+      "frame_start": 1,
+      "frame_end": 18,
+      "frame_count": 18,
+      "sample_rate": 30,
+      "duration_seconds": 0.5666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "channel_active",
+          "frame": 18,
+          "time_seconds": 0.5666666666666667
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "channel_loop",
+      "required_behavior": "Enter sustainable channel pose."
+    },
+    {
+      "id": "channel_loop",
+      "form": "loop",
+      "source_action": "channel_loop",
+      "baked_action": "BAKED_channel_loop",
+      "export_file": "export/animations/channel_loop.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 37,
+      "unreal_asset": "/Game/Operative/Animations/channel_loop.channel_loop",
+      "frame_start": 1,
+      "frame_end": 37,
+      "frame_count": 37,
+      "sample_rate": 30,
+      "duration_seconds": 1.2,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "channel_start",
+      "exit_state": "channel_end|channel_interrupt",
+      "required_behavior": "Sustained beam-like emission, with restrained motion."
+    },
+    {
+      "id": "channel_end",
+      "form": "one_shot",
+      "source_action": "channel_end",
+      "baked_action": "BAKED_channel_end",
+      "export_file": "export/animations/channel_end.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 16,
+      "unreal_asset": "/Game/Operative/Animations/channel_end.channel_end",
+      "frame_start": 1,
+      "frame_end": 16,
+      "frame_count": 16,
+      "sample_rate": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "channel_release",
+          "frame": 5,
+          "time_seconds": 0.13333333333333333
+        }
+      ],
+      "entry_state": "channel_start|channel_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Deliberate successful channel release."
+    },
+    {
+      "id": "channel_interrupt",
+      "form": "one_shot",
+      "source_action": "channel_interrupt",
+      "baked_action": "BAKED_channel_interrupt",
+      "export_file": "export/animations/channel_interrupt.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 13,
+      "unreal_asset": "/Game/Operative/Animations/channel_interrupt.channel_interrupt",
+      "frame_start": 1,
+      "frame_end": 13,
+      "frame_count": 13,
+      "sample_rate": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "channel_cut",
+          "frame": 1,
+          "time_seconds": 0.0
+        }
+      ],
+      "entry_state": "channel_start|channel_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Forced channel interruption distinct from completion."
+    },
+    {
+      "id": "charge_start",
+      "form": "one_shot",
+      "source_action": "charge_start",
+      "baked_action": "BAKED_charge_start",
+      "export_file": "export/animations/charge_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 22,
+      "unreal_asset": "/Game/Operative/Animations/charge_start.charge_start",
+      "frame_start": 1,
+      "frame_end": 22,
+      "frame_count": 22,
+      "sample_rate": 30,
+      "duration_seconds": 0.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "charge_ready",
+          "frame": 22,
+          "time_seconds": 0.7
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "charge_hold",
+      "required_behavior": "Wind up and accumulate energy."
+    },
+    {
+      "id": "charge_hold",
+      "form": "loop",
+      "source_action": "charge_hold",
+      "baked_action": "BAKED_charge_hold",
+      "export_file": "export/animations/charge_hold.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 32,
+      "unreal_asset": "/Game/Operative/Animations/charge_hold.charge_hold",
+      "frame_start": 1,
+      "frame_end": 32,
+      "frame_count": 32,
+      "sample_rate": 30,
+      "duration_seconds": 1.0333333333333334,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "charge_start",
+      "exit_state": "charge_release|charge_cancel",
+      "required_behavior": "Hold charge without freezing the whole character."
+    },
+    {
+      "id": "charge_release",
+      "form": "one_shot",
+      "source_action": "charge_release",
+      "baked_action": "BAKED_charge_release",
+      "export_file": "export/animations/charge_release.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 23,
+      "unreal_asset": "/Game/Operative/Animations/charge_release.charge_release",
+      "frame_start": 1,
+      "frame_end": 23,
+      "frame_count": 23,
+      "sample_rate": 30,
+      "duration_seconds": 0.7333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "charge_release",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        }
+      ],
+      "entry_state": "charge_start|charge_hold",
+      "exit_state": "locomotion",
+      "required_behavior": "Forceful release with weight transfer."
+    },
+    {
+      "id": "charge_cancel",
+      "form": "one_shot",
+      "source_action": "charge_cancel",
+      "baked_action": "BAKED_charge_cancel",
+      "export_file": "export/animations/charge_cancel.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 16,
+      "unreal_asset": "/Game/Operative/Animations/charge_cancel.charge_cancel",
+      "frame_start": 1,
+      "frame_end": 16,
+      "frame_count": 16,
+      "sample_rate": 30,
+      "duration_seconds": 0.5,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "charge_cancel",
+          "frame": 1,
+          "time_seconds": 0.0
+        }
+      ],
+      "entry_state": "charge_start|charge_hold",
+      "exit_state": "locomotion",
+      "required_behavior": "Safely cancel the stored charge."
+    },
+    {
+      "id": "deploy",
+      "form": "one_shot",
+      "source_action": "deploy",
+      "baked_action": "BAKED_deploy",
+      "export_file": "export/animations/deploy.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 47,
+      "unreal_asset": "/Game/Operative/Animations/deploy.deploy",
+      "frame_start": 1,
+      "frame_end": 47,
+      "frame_count": 47,
+      "sample_rate": 30,
+      "duration_seconds": 1.5333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "deploy_attach_hand",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        },
+        {
+          "name": "deploy_release",
+          "frame": 29,
+          "time_seconds": 0.9333333333333333
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Place a visible small drone/beacon prop using believable contact."
+    },
+    {
+      "id": "uplink_start",
+      "form": "one_shot",
+      "source_action": "uplink_start",
+      "baked_action": "BAKED_uplink_start",
+      "export_file": "export/animations/uplink_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 24,
+      "unreal_asset": "/Game/Operative/Animations/uplink_start.uplink_start",
+      "frame_start": 1,
+      "frame_end": 24,
+      "frame_count": 24,
+      "sample_rate": 30,
+      "duration_seconds": 0.7666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "uplink_active",
+          "frame": 24,
+          "time_seconds": 0.7666666666666667
+        }
+      ],
+      "entry_state": "grounded",
+      "exit_state": "uplink_loop",
+      "required_behavior": "Begin recall-like console gesture."
+    },
+    {
+      "id": "uplink_loop",
+      "form": "loop",
+      "source_action": "uplink_loop",
+      "baked_action": "BAKED_uplink_loop",
+      "export_file": "export/animations/uplink_loop.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 49,
+      "unreal_asset": "/Game/Operative/Animations/uplink_loop.uplink_loop",
+      "frame_start": 1,
+      "frame_end": 49,
+      "frame_count": 49,
+      "sample_rate": 30,
+      "duration_seconds": 1.6,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "uplink_start",
+      "exit_state": "uplink_end|uplink_cancel",
+      "required_behavior": "Maintain recall gesture; feet remain planted."
+    },
+    {
+      "id": "uplink_end",
+      "form": "one_shot",
+      "source_action": "uplink_end",
+      "baked_action": "BAKED_uplink_end",
+      "export_file": "export/animations/uplink_end.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 19,
+      "unreal_asset": "/Game/Operative/Animations/uplink_end.uplink_end",
+      "frame_start": 1,
+      "frame_end": 19,
+      "frame_count": 19,
+      "sample_rate": 30,
+      "duration_seconds": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "uplink_complete",
+          "frame": 12,
+          "time_seconds": 0.36666666666666664
+        }
+      ],
+      "entry_state": "uplink_start|uplink_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Successful completion cue; later blink is separate."
+    },
+    {
+      "id": "uplink_cancel",
+      "form": "one_shot",
+      "source_action": "uplink_cancel",
+      "baked_action": "BAKED_uplink_cancel",
+      "export_file": "export/animations/uplink_cancel.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 17,
+      "unreal_asset": "/Game/Operative/Animations/uplink_cancel.uplink_cancel",
+      "frame_start": 1,
+      "frame_end": 17,
+      "frame_count": 17,
+      "sample_rate": 30,
+      "duration_seconds": 0.5333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "uplink_cancel",
+          "frame": 1,
+          "time_seconds": 0.0
+        }
+      ],
+      "entry_state": "uplink_start|uplink_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Interrupted/canceled recall, clean return to control."
+    },
+    {
+      "id": "hit_f",
+      "form": "additive",
+      "source_action": "hit_f",
+      "baked_action": "BAKED_hit_f",
+      "export_file": "export/animations/hit_f.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 12,
+      "unreal_asset": "/Game/Operative/Animations/hit_f.hit_f",
+      "frame_start": 1,
+      "frame_end": 12,
+      "frame_count": 12,
+      "sample_rate": 30,
+      "duration_seconds": 0.36666666666666664,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body_additive",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reaction to hit from front; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_b",
+      "form": "additive",
+      "source_action": "hit_b",
+      "baked_action": "BAKED_hit_b",
+      "export_file": "export/animations/hit_b.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 11,
+      "unreal_asset": "/Game/Operative/Animations/hit_b.hit_b",
+      "frame_start": 1,
+      "frame_end": 11,
+      "frame_count": 11,
+      "sample_rate": 30,
+      "duration_seconds": 0.3333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body_additive",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reaction to hit from back; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_l",
+      "form": "additive",
+      "source_action": "hit_l",
+      "baked_action": "BAKED_hit_l",
+      "export_file": "export/animations/hit_l.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 13,
+      "unreal_asset": "/Game/Operative/Animations/hit_l.hit_l",
+      "frame_start": 1,
+      "frame_end": 13,
+      "frame_count": 13,
+      "sample_rate": 30,
+      "duration_seconds": 0.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body_additive",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reaction to hit from left; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "hit_r",
+      "form": "additive",
+      "source_action": "hit_r",
+      "baked_action": "BAKED_hit_r",
+      "export_file": "export/animations/hit_r.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 12,
+      "unreal_asset": "/Game/Operative/Animations/hit_r.hit_r",
+      "frame_start": 1,
+      "frame_end": 12,
+      "frame_count": 12,
+      "sample_rate": 30,
+      "duration_seconds": 0.36666666666666664,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body_additive",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reaction to hit from right; layer over idle and motion without snapping planted feet."
+    },
+    {
+      "id": "stun_start",
+      "form": "one_shot",
+      "source_action": "stun_start",
+      "baked_action": "BAKED_stun_start",
+      "export_file": "export/animations/stun_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 25,
+      "unreal_asset": "/Game/Operative/Animations/stun_start.stun_start",
+      "frame_start": 1,
+      "frame_end": 25,
+      "frame_count": 25,
+      "sample_rate": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "alive",
+      "exit_state": "stun_loop",
+      "required_behavior": "Lose control and enter stun."
+    },
+    {
+      "id": "stun_loop",
+      "form": "loop",
+      "source_action": "stun_loop",
+      "baked_action": "BAKED_stun_loop",
+      "export_file": "export/animations/stun_loop.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 46,
+      "unreal_asset": "/Game/Operative/Animations/stun_loop.stun_loop",
+      "frame_start": 1,
+      "frame_end": 46,
+      "frame_count": 46,
+      "sample_rate": 30,
+      "duration_seconds": 1.5,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "stun_start",
+      "exit_state": "stun_end",
+      "required_behavior": "Disoriented stable pose, alive and breathing."
+    },
+    {
+      "id": "stun_end",
+      "form": "one_shot",
+      "source_action": "stun_end",
+      "baked_action": "BAKED_stun_end",
+      "export_file": "export/animations/stun_end.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 25,
+      "unreal_asset": "/Game/Operative/Animations/stun_end.stun_end",
+      "frame_start": 1,
+      "frame_end": 25,
+      "frame_count": 25,
+      "sample_rate": 30,
+      "duration_seconds": 0.8,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "stun_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Regain control without sliding."
+    },
+    {
+      "id": "knockback",
+      "form": "one_shot",
+      "source_action": "knockback",
+      "baked_action": "BAKED_knockback",
+      "export_file": "export/animations/knockback.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 24,
+      "unreal_asset": "/Game/Operative/Animations/knockback.knockback",
+      "frame_start": 1,
+      "frame_end": 24,
+      "frame_count": 24,
+      "sample_rate": 30,
+      "duration_seconds": 0.7666666666666667,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "forced_travel_begin",
+          "frame": 1,
+          "time_seconds": 0.0
+        },
+        {
+          "name": "foot_L",
+          "frame": 9,
+          "time_seconds": 0.26666666666666666
+        },
+        {
+          "name": "foot_R",
+          "frame": 17,
+          "time_seconds": 0.5333333333333333
+        },
+        {
+          "name": "forced_travel_end",
+          "frame": 22,
+          "time_seconds": 0.7
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Reaction to backward forced travel; travel is controlled by the host."
+    },
+    {
+      "id": "knockup_start",
+      "form": "one_shot",
+      "source_action": "knockup_start",
+      "baked_action": "BAKED_knockup_start",
+      "export_file": "export/animations/knockup_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 19,
+      "unreal_asset": "/Game/Operative/Animations/knockup_start.knockup_start",
+      "frame_start": 1,
+      "frame_end": 19,
+      "frame_count": 19,
+      "sample_rate": 30,
+      "duration_seconds": 0.6,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "forced_launch",
+          "frame": 6,
+          "time_seconds": 0.16666666666666666
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "knockup_air",
+      "required_behavior": "Forced launch, distinct from voluntary jump."
+    },
+    {
+      "id": "knockup_air",
+      "form": "loop",
+      "source_action": "knockup_air",
+      "baked_action": "BAKED_knockup_air",
+      "export_file": "export/animations/knockup_air.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 27,
+      "unreal_asset": "/Game/Operative/Animations/knockup_air.knockup_air",
+      "frame_start": 1,
+      "frame_end": 27,
+      "frame_count": 27,
+      "sample_rate": 30,
+      "duration_seconds": 0.8666666666666667,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "knockup_start",
+      "exit_state": "knockdown_back|knockdown_front",
+      "required_behavior": "Helpless airborne pose."
+    },
+    {
+      "id": "knockdown_front",
+      "form": "one_shot",
+      "source_action": "knockdown_front",
+      "baked_action": "BAKED_knockdown_front",
+      "export_file": "export/animations/knockdown_front.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 38,
+      "unreal_asset": "/Game/Operative/Animations/knockdown_front.knockdown_front",
+      "frame_start": 1,
+      "frame_end": 38,
+      "frame_count": 38,
+      "sample_rate": 30,
+      "duration_seconds": 1.2333333333333334,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_hands",
+          "frame": 24,
+          "time_seconds": 0.7666666666666667
+        },
+        {
+          "name": "floor_body",
+          "frame": 32,
+          "time_seconds": 1.0333333333333334
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "prone_front",
+      "required_behavior": "Fall into a face-down position."
+    },
+    {
+      "id": "knockdown_back",
+      "form": "one_shot",
+      "source_action": "knockdown_back",
+      "baked_action": "BAKED_knockdown_back",
+      "export_file": "export/animations/knockdown_back.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 41,
+      "unreal_asset": "/Game/Operative/Animations/knockdown_back.knockdown_back",
+      "frame_start": 1,
+      "frame_end": 41,
+      "frame_count": 41,
+      "sample_rate": 30,
+      "duration_seconds": 1.3333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_hip",
+          "frame": 29,
+          "time_seconds": 0.9333333333333333
+        },
+        {
+          "name": "floor_body",
+          "frame": 36,
+          "time_seconds": 1.1666666666666667
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "prone_back",
+      "required_behavior": "Fall into a face-up position."
+    },
+    {
+      "id": "prone_front",
+      "form": "loop",
+      "source_action": "prone_front",
+      "baked_action": "BAKED_prone_front",
+      "export_file": "export/animations/prone_front.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 66,
+      "unreal_asset": "/Game/Operative/Animations/prone_front.prone_front",
+      "frame_start": 1,
+      "frame_end": 66,
+      "frame_count": 66,
+      "sample_rate": 30,
+      "duration_seconds": 2.1666666666666665,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "knockdown_front",
+      "exit_state": "getup_front",
+      "required_behavior": "Face-down floor pose with restrained life motion."
+    },
+    {
+      "id": "prone_back",
+      "form": "loop",
+      "source_action": "prone_back",
+      "baked_action": "BAKED_prone_back",
+      "export_file": "export/animations/prone_back.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 69,
+      "unreal_asset": "/Game/Operative/Animations/prone_back.prone_back",
+      "frame_start": 1,
+      "frame_end": 69,
+      "frame_count": 69,
+      "sample_rate": 30,
+      "duration_seconds": 2.2666666666666666,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "knockdown_back",
+      "exit_state": "getup_back",
+      "required_behavior": "Face-up floor pose with restrained life motion."
+    },
+    {
+      "id": "getup_front",
+      "form": "one_shot",
+      "source_action": "getup_front",
+      "baked_action": "BAKED_getup_front",
+      "export_file": "export/animations/getup_front.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 64,
+      "unreal_asset": "/Game/Operative/Animations/getup_front.getup_front",
+      "frame_start": 1,
+      "frame_end": 64,
+      "frame_count": 64,
+      "sample_rate": 30,
+      "duration_seconds": 2.1,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_hands",
+          "frame": 15,
+          "time_seconds": 0.4666666666666667
+        },
+        {
+          "name": "foot_R",
+          "frame": 34,
+          "time_seconds": 1.1
+        },
+        {
+          "name": "foot_L",
+          "frame": 53,
+          "time_seconds": 1.7333333333333334
+        }
+      ],
+      "entry_state": "prone_front",
+      "exit_state": "locomotion",
+      "required_behavior": "Stand from face-down through plausible supporting contacts."
+    },
+    {
+      "id": "getup_back",
+      "form": "one_shot",
+      "source_action": "getup_back",
+      "baked_action": "BAKED_getup_back",
+      "export_file": "export/animations/getup_back.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 69,
+      "unreal_asset": "/Game/Operative/Animations/getup_back.getup_back",
+      "frame_start": 1,
+      "frame_end": 69,
+      "frame_count": 69,
+      "sample_rate": 30,
+      "duration_seconds": 2.2666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_hand_R",
+          "frame": 23,
+          "time_seconds": 0.7333333333333333
+        },
+        {
+          "name": "foot_L",
+          "frame": 36,
+          "time_seconds": 1.1666666666666667
+        },
+        {
+          "name": "foot_R",
+          "frame": 57,
+          "time_seconds": 1.8666666666666667
+        }
+      ],
+      "entry_state": "prone_back",
+      "exit_state": "locomotion",
+      "required_behavior": "Stand from face-up through plausible supporting contacts."
+    },
+    {
+      "id": "sleep_start",
+      "form": "one_shot",
+      "source_action": "sleep_start",
+      "baked_action": "BAKED_sleep_start",
+      "export_file": "export/animations/sleep_start.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 44,
+      "unreal_asset": "/Game/Operative/Animations/sleep_start.sleep_start",
+      "frame_start": 1,
+      "frame_end": 44,
+      "frame_count": 44,
+      "sample_rate": 30,
+      "duration_seconds": 1.4333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "sleep_sustain",
+          "frame": 44,
+          "time_seconds": 1.4333333333333333
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "sleep_loop",
+      "required_behavior": "Enter a stable sleep posture."
+    },
+    {
+      "id": "sleep_loop",
+      "form": "loop",
+      "source_action": "sleep_loop",
+      "baked_action": "BAKED_sleep_loop",
+      "export_file": "export/animations/sleep_loop.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 83,
+      "unreal_asset": "/Game/Operative/Animations/sleep_loop.sleep_loop",
+      "frame_start": 1,
+      "frame_end": 83,
+      "frame_count": 83,
+      "sample_rate": 30,
+      "duration_seconds": 2.7333333333333334,
+      "loop": true,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "sleep_start",
+      "exit_state": "sleep_end",
+      "required_behavior": "Sustained sleeping posture with breathing."
+    },
+    {
+      "id": "sleep_end",
+      "form": "one_shot",
+      "source_action": "sleep_end",
+      "baked_action": "BAKED_sleep_end",
+      "export_file": "export/animations/sleep_end.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 43,
+      "unreal_asset": "/Game/Operative/Animations/sleep_end.sleep_end",
+      "frame_start": 1,
+      "frame_end": 43,
+      "frame_count": 43,
+      "sample_rate": 30,
+      "duration_seconds": 1.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "sleep_loop",
+      "exit_state": "locomotion",
+      "required_behavior": "Awaken and return to readiness."
+    },
+    {
+      "id": "death_front",
+      "form": "one_shot",
+      "source_action": "death_front",
+      "baked_action": "BAKED_death_front",
+      "export_file": "export/animations/death_front.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 66,
+      "unreal_asset": "/Game/Operative/Animations/death_front.death_front",
+      "frame_start": 1,
+      "frame_end": 66,
+      "frame_count": 66,
+      "sample_rate": 30,
+      "duration_seconds": 2.1666666666666665,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_body",
+          "frame": 44,
+          "time_seconds": 1.4333333333333333
+        },
+        {
+          "name": "terminal_pose",
+          "frame": 66,
+          "time_seconds": 2.1666666666666665
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "dead_front",
+      "required_behavior": "Front-impact death ending in a clear stable body pose."
+    },
+    {
+      "id": "death_back",
+      "form": "one_shot",
+      "source_action": "death_back",
+      "baked_action": "BAKED_death_back",
+      "export_file": "export/animations/death_back.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 73,
+      "unreal_asset": "/Game/Operative/Animations/death_back.death_back",
+      "frame_start": 1,
+      "frame_end": 73,
+      "frame_count": 73,
+      "sample_rate": 30,
+      "duration_seconds": 2.4,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "floor_body",
+          "frame": 53,
+          "time_seconds": 1.7333333333333334
+        },
+        {
+          "name": "terminal_pose",
+          "frame": 73,
+          "time_seconds": 2.4
+        }
+      ],
+      "entry_state": "alive",
+      "exit_state": "dead_back",
+      "required_behavior": "Back-impact death, not a mirrored duplicate with impossible contacts."
+    },
+    {
+      "id": "dead_front",
+      "form": "pose",
+      "source_action": "dead_front",
+      "baked_action": "BAKED_dead_front",
+      "export_file": "export/animations/dead_front.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/dead_front.dead_front",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "death_front",
+      "exit_state": "respawn",
+      "required_behavior": "Held final pose of death_front."
+    },
+    {
+      "id": "dead_back",
+      "form": "pose",
+      "source_action": "dead_back",
+      "baked_action": "BAKED_dead_back",
+      "export_file": "export/animations/dead_back.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/dead_back.dead_back",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "death_back",
+      "exit_state": "respawn",
+      "required_behavior": "Held final pose of death_back."
+    },
+    {
+      "id": "respawn",
+      "form": "one_shot",
+      "source_action": "respawn",
+      "baked_action": "BAKED_respawn",
+      "export_file": "export/animations/respawn.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 59,
+      "unreal_asset": "/Game/Operative/Animations/respawn.respawn",
+      "frame_start": 1,
+      "frame_end": 59,
+      "frame_count": 59,
+      "sample_rate": 30,
+      "duration_seconds": 1.9333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "respawn_visible",
+          "frame": 7,
+          "time_seconds": 0.2
+        },
+        {
+          "name": "respawn_ready",
+          "frame": 59,
+          "time_seconds": 1.9333333333333333
+        }
+      ],
+      "entry_state": "dead_front|dead_back",
+      "exit_state": "locomotion",
+      "required_behavior": "Reconstruct/activate and settle into a ready living stance; not reverse playback of a death."
+    },
+    {
+      "id": "greet",
+      "form": "one_shot",
+      "source_action": "greet",
+      "baked_action": "BAKED_greet",
+      "export_file": "export/animations/greet.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 59,
+      "unreal_asset": "/Game/Operative/Animations/greet.greet",
+      "frame_start": 1,
+      "frame_end": 59,
+      "frame_count": 59,
+      "sample_rate": 30,
+      "duration_seconds": 1.9333333333333333,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Short intentional social greeting."
+    },
+    {
+      "id": "victory",
+      "form": "one_shot",
+      "source_action": "victory",
+      "baked_action": "BAKED_victory",
+      "export_file": "export/animations/victory.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 84,
+      "unreal_asset": "/Game/Operative/Animations/victory.victory",
+      "frame_start": 1,
+      "frame_end": 84,
+      "frame_count": 84,
+      "sample_rate": 30,
+      "duration_seconds": 2.7666666666666666,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Confident celebration with readable face and hands."
+    },
+    {
+      "id": "defeat",
+      "form": "one_shot",
+      "source_action": "defeat",
+      "baked_action": "BAKED_defeat",
+      "export_file": "export/animations/defeat.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 66,
+      "unreal_asset": "/Game/Operative/Animations/defeat.defeat",
+      "frame_start": 1,
+      "frame_end": 66,
+      "frame_count": 66,
+      "sample_rate": 30,
+      "duration_seconds": 2.1666666666666665,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Disappointment, nonfatal, distinct from death."
+    },
+    {
+      "id": "dialogue",
+      "form": "one_shot",
+      "source_action": "dialogue",
+      "baked_action": "BAKED_dialogue",
+      "export_file": "export/animations/dialogue.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 412,
+      "unreal_asset": "/Game/Operative/Animations/dialogue.dialogue",
+      "frame_start": 1,
+      "frame_end": 412,
+      "frame_count": 412,
+      "sample_rate": 30,
+      "duration_seconds": 13.7,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "full_body",
+      "event_markers": [
+        {
+          "name": "dialogue_audio",
+          "frame": 1,
+          "time_seconds": 0.0
+        }
+      ],
+      "entry_state": "locomotion",
+      "exit_state": "locomotion",
+      "required_behavior": "Original spoken performance with synchronized lips, eyes, facial expression, hand gestures and body acting; include audio and alignment."
+    },
+    {
+      "id": "aim_down_left",
+      "form": "pose",
+      "source_action": "aim_down_left",
+      "baked_action": "BAKED_aim_down_left",
+      "export_file": "export/animations/aim_down_left.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_down_left.aim_down_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch down / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_down_center",
+      "form": "pose",
+      "source_action": "aim_down_center",
+      "baked_action": "BAKED_aim_down_center",
+      "export_file": "export/animations/aim_down_center.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_down_center.aim_down_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch down / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_down_right",
+      "form": "pose",
+      "source_action": "aim_down_right",
+      "baked_action": "BAKED_aim_down_right",
+      "export_file": "export/animations/aim_down_right.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_down_right.aim_down_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch down / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_left",
+      "form": "pose",
+      "source_action": "aim_level_left",
+      "baked_action": "BAKED_aim_level_left",
+      "export_file": "export/animations/aim_level_left.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_level_left.aim_level_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch level / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_center",
+      "form": "pose",
+      "source_action": "aim_level_center",
+      "baked_action": "BAKED_aim_level_center",
+      "export_file": "export/animations/aim_level_center.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_level_center.aim_level_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch level / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_level_right",
+      "form": "pose",
+      "source_action": "aim_level_right",
+      "baked_action": "BAKED_aim_level_right",
+      "export_file": "export/animations/aim_level_right.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_level_right.aim_level_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch level / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_left",
+      "form": "pose",
+      "source_action": "aim_up_left",
+      "baked_action": "BAKED_aim_up_left",
+      "export_file": "export/animations/aim_up_left.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_up_left.aim_up_left",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch up / yaw left; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_center",
+      "form": "pose",
+      "source_action": "aim_up_center",
+      "baked_action": "BAKED_aim_up_center",
+      "export_file": "export/animations/aim_up_center.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_up_center.aim_up_center",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch up / yaw center; nine calibrated grid samples, stable wrists and shoulders."
+    },
+    {
+      "id": "aim_up_right",
+      "form": "pose",
+      "source_action": "aim_up_right",
+      "baked_action": "BAKED_aim_up_right",
+      "export_file": "export/animations/aim_up_right.fbx",
+      "export_take": "TESSERA / Operative 07",
+      "export_frame_count": 2,
+      "unreal_asset": "/Game/Operative/Animations/aim_up_right.aim_up_right",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_count": 1,
+      "sample_rate": 30,
+      "duration_seconds": 0.0,
+      "loop": false,
+      "root_motion_policy": "in_place",
+      "nominal_speed_cm_s": 0,
+      "intended_layer": "upper_body",
+      "event_markers": [],
+      "entry_state": "aim_layer",
+      "exit_state": "aim_layer",
+      "required_behavior": "Aim pose at pitch up / yaw right; nine calibrated grid samples, stable wrists and shoulders."
+    }
+  ]
+}
