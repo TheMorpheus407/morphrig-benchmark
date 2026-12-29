@@ -1,0 +1,19 @@
+# MorphRig performance sample
+cpu=AMD Ryzen 9 9950X 16-Core Processor (16 cores / 32 threads)
+ram_gib=92
+gpu=NVIDIA GeForce RTX 5090 driver=595.71 rhi=Vulkan
+os=nixos26.05
+build=Development resolution=1920x1080 offscreen=1
+r.ScreenPercentage=100
+r.VSync=0
+t.MaxFPS=0
+r.AntiAliasingMethod=4
+r.DynamicGlobalIlluminationMethod=0
+r.ReflectionMethod=2
+r.Shadow.Virtual.Enable=1
+sg.ShadowQuality=3
+sg.PostProcessQuality=3
+sg.TextureQuality=3
+frame generation: none; warm-up 15 s (1 instance) and 8 s (10 instances), then 30 s samples
+instances=1 frames=2606 seconds=30.0 avg_ms=11.518 avg_fps=86.8 median_ms=10.258 p95_ms=22.481 p99_ms=31.628 max_ms=47.725 frames_over_16.67ms=359 game_ms=5.303 render_ms=10.302 gpu_ms=3.804
+instances=10 frames=2466 seconds=30.0 avg_ms=12.166 avg_fps=82.2 median_ms=10.989 p95_ms=21.777 p99_ms=30.022 max_ms=83.900 frames_over_16.67ms=366 game_ms=6.246 render_ms=10.907 gpu_ms=5.235

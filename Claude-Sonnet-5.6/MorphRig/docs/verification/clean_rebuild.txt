@@ -1,0 +1,20 @@
+Clean rebuild from source inputs only (2026-12-23)
+
+Copied into an empty folder: source/generators, source/audio, tools, unreal/MorphRig.uproject, unreal/Config,
+unreal/Source and the hand-written documents. No generated file was carried over. Then the three documented steps:
+build_operative.py, export_and_bake.py, build_linux.sh --import.
+
+  Blender file      321 hashes of meshes, skin weights, UVs, shape keys, bones and actions equal to the previous build
+  textures, facial curves, the three JSON files in docs/, export/unreal_import.json    byte-identical
+  import            96 animation sequences, 0 problems, no asset names a source folder
+  asset checks      same inventory, penetration, clip-join and per-clip values as in animation_checks.txt
+  packaged client   self-test 109 checks / 0 failures, input test 83 / 0; self-test, input test and showcase
+                    traces byte-identical to the records in this folder
+
+The first attempt crashed in the Unreal editor: the import script changed a sequence's curves while the engine was
+compressing that sequence in the background. The script now waits for that and edits each sequence in one step.
+
+After the rebuild, three remaining traces of the build folders (image paths in the .blend, run paths and the engine
+directory compiled into the binary) were fixed; the .blend was regenerated and the package rebuilt and retested
+with the same results. A byte scan of the delivered files and of the unpacked .pak found no home directory, user
+name or host name. (The compressed IoStore container holds cooked assets only and was not unpacked.)

@@ -1,0 +1,1523 @@
+{
+ "units": "Blender source in metres; exported FBX in centimetres",
+ "axes": {
+  "blender": "metres, Z up, character faces -Y, +X is the character's left",
+  "unreal": "centimetres, Z up, mesh faces +Y in component space (actor mesh rotated -90 yaw to face +X)",
+  "aim": "yaw positive = character's right, pitch positive = up",
+  "travel": "nominal_travel rows are [x_m, y_m, yaw_deg] per frame in Blender axes, applied by the host"
+ },
+ "root_bone": "root",
+ "bone_count": 77,
+ "skinned_bone_count": 76,
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "head_component_cm_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "local_translation_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "length_cm": 12.0,
+   "skinned": false
+  },
+  {
+   "name": "pelvis",
+   "parent": "root",
+   "head_component_cm_ue": [
+    0.0,
+    -0.4,
+    96.5
+   ],
+   "local_translation_cm": [
+    0.0,
+    -0.4,
+    96.5
+   ],
+   "length_cm": 9.0,
+   "skinned": true
+  },
+  {
+   "name": "spine_01",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    0.0,
+    -0.4,
+    105.5
+   ],
+   "local_translation_cm": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "length_cm": 11.516,
+   "skinned": true
+  },
+  {
+   "name": "spine_02",
+   "parent": "spine_01",
+   "head_component_cm_ue": [
+    0.0,
+    -1.0,
+    117.0
+   ],
+   "local_translation_cm": [
+    0.0,
+    11.5157,
+    0.0
+   ],
+   "length_cm": 12.514,
+   "skinned": true
+  },
+  {
+   "name": "spine_03",
+   "parent": "spine_02",
+   "head_component_cm_ue": [
+    0.0,
+    -1.6,
+    129.5
+   ],
+   "local_translation_cm": [
+    -0.0,
+    12.5144,
+    0.0
+   ],
+   "length_cm": 19.704,
+   "skinned": true
+  },
+  {
+   "name": "neck_01",
+   "parent": "spine_03",
+   "head_component_cm_ue": [
+    0.0,
+    -2.0,
+    149.2
+   ],
+   "local_translation_cm": [
+    0.0,
+    19.7041,
+    -0.0
+   ],
+   "length_cm": 8.857,
+   "skinned": true
+  },
+  {
+   "name": "head",
+   "parent": "neck_01",
+   "head_component_cm_ue": [
+    0.0,
+    -1.0,
+    158.0
+   ],
+   "local_translation_cm": [
+    0.0,
+    8.8566,
+    -0.0
+   ],
+   "length_cm": 21.004,
+   "skinned": true
+  },
+  {
+   "name": "jaw",
+   "parent": "head",
+   "head_component_cm_ue": [
+    0.0,
+    -1.2,
+    162.8
+   ],
+   "local_translation_cm": [
+    0.0,
+    4.7953,
+    -0.2914
+   ],
+   "length_cm": 9.764,
+   "skinned": true
+  },
+  {
+   "name": "tongue_01",
+   "parent": "jaw",
+   "head_component_cm_ue": [
+    0.0,
+    3.2,
+    159.6
+   ],
+   "local_translation_cm": [
+    -0.0,
+    5.4324,
+    -0.2991
+   ],
+   "length_cm": 3.821,
+   "skinned": true
+  },
+  {
+   "name": "eye_l",
+   "parent": "head",
+   "head_component_cm_ue": [
+    3.1,
+    5.9,
+    166.8
+   ],
+   "local_translation_cm": [
+    3.1,
+    8.9298,
+    6.7312
+   ],
+   "length_cm": 3.0,
+   "skinned": true
+  },
+  {
+   "name": "eye_r",
+   "parent": "head",
+   "head_component_cm_ue": [
+    -3.1,
+    5.9,
+    166.8
+   ],
+   "local_translation_cm": [
+    -3.1,
+    8.9298,
+    6.7312
+   ],
+   "length_cm": 3.0,
+   "skinned": true
+  },
+  {
+   "name": "pony_01",
+   "parent": "head",
+   "head_component_cm_ue": [
+    0.0,
+    -8.3,
+    174.2
+   ],
+   "local_translation_cm": [
+    0.0,
+    16.058,
+    -7.6072
+   ],
+   "length_cm": 5.576,
+   "skinned": true
+  },
+  {
+   "name": "pony_02",
+   "parent": "pony_01",
+   "head_component_cm_ue": [
+    0.0,
+    -13.0,
+    171.2
+   ],
+   "local_translation_cm": [
+    -0.0,
+    5.5758,
+    0.0
+   ],
+   "length_cm": 6.888,
+   "skinned": true
+  },
+  {
+   "name": "pony_03",
+   "parent": "pony_02",
+   "head_component_cm_ue": [
+    0.0,
+    -14.6,
+    164.5
+   ],
+   "local_translation_cm": [
+    -0.0,
+    6.8884,
+    -0.0
+   ],
+   "length_cm": 8.022,
+   "skinned": true
+  },
+  {
+   "name": "clavicle_l",
+   "parent": "spine_03",
+   "head_component_cm_ue": [
+    2.2,
+    -0.2,
+    145.2
+   ],
+   "local_translation_cm": [
+    2.2,
+    15.6684,
+    1.7184
+   ],
+   "length_cm": 14.736,
+   "skinned": true
+  },
+  {
+   "name": "upperarm_l",
+   "parent": "clavicle_l",
+   "head_component_cm_ue": [
+    16.6,
+    -1.6,
+    142.4
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.7364,
+    -0.0
+   ],
+   "length_cm": 28.453,
+   "skinned": true
+  },
+  {
+   "name": "upperarm_twist_l",
+   "parent": "upperarm_l",
+   "head_component_cm_ue": [
+    24.195,
+    -2.09,
+    135.9775
+   ],
+   "local_translation_cm": [
+    -0.0,
+    9.9586,
+    0.0
+   ],
+   "length_cm": 8.536,
+   "skinned": true
+  },
+  {
+   "name": "lowerarm_l",
+   "parent": "upperarm_l",
+   "head_component_cm_ue": [
+    38.3,
+    -3.0,
+    124.05
+   ],
+   "local_translation_cm": [
+    -0.0,
+    28.453,
+    0.0
+   ],
+   "length_cm": 25.767,
+   "skinned": true
+  },
+  {
+   "name": "lowerarm_twist_l",
+   "parent": "lowerarm_l",
+   "head_component_cm_ue": [
+    49.135,
+    -2.23,
+    114.9475
+   ],
+   "local_translation_cm": [
+    -0.0,
+    14.172,
+    -0.0
+   ],
+   "length_cm": 9.019,
+   "skinned": true
+  },
+  {
+   "name": "hand_l",
+   "parent": "lowerarm_l",
+   "head_component_cm_ue": [
+    58.0,
+    -1.6,
+    107.5
+   ],
+   "local_translation_cm": [
+    -0.0,
+    25.7673,
+    -0.0
+   ],
+   "length_cm": 9.05,
+   "skinned": true
+  },
+  {
+   "name": "thumb_01_l",
+   "parent": "hand_l",
+   "head_component_cm_ue": [
+    59.0229,
+    1.2155,
+    105.5305
+   ],
+   "local_translation_cm": [
+    -2.4541,
+    2.4713,
+    0.85
+   ],
+   "length_cm": 4.0,
+   "skinned": true
+  },
+  {
+   "name": "thumb_02_l",
+   "parent": "thumb_01_l",
+   "head_component_cm_ue": [
+    60.231,
+    4.1571,
+    103.104
+   ],
+   "local_translation_cm": [
+    0.0,
+    4.0,
+    -0.0
+   ],
+   "length_cm": 3.1,
+   "skinned": true
+  },
+  {
+   "name": "thumb_03_l",
+   "parent": "thumb_02_l",
+   "head_component_cm_ue": [
+    61.3918,
+    6.1374,
+    101.0206
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.1,
+    0.0
+   ],
+   "length_cm": 2.5,
+   "skinned": true
+  },
+  {
+   "name": "index_01_l",
+   "parent": "hand_l",
+   "head_component_cm_ue": [
+    64.5187,
+    1.763,
+    102.1543
+   ],
+   "local_translation_cm": [
+    -1.9812,
+    8.8569,
+    -0.1
+   ],
+   "length_cm": 3.8,
+   "skinned": true
+  },
+  {
+   "name": "index_02_l",
+   "parent": "index_01_l",
+   "head_component_cm_ue": [
+    67.2938,
+    2.3455,
+    99.6245
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.8,
+    0.0
+   ],
+   "length_cm": 2.5,
+   "skinned": true
+  },
+  {
+   "name": "index_03_l",
+   "parent": "index_02_l",
+   "head_component_cm_ue": [
+    68.9802,
+    2.7263,
+    97.8187
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "length_cm": 2.15,
+   "skinned": true
+  },
+  {
+   "name": "middle_01_l",
+   "parent": "hand_l",
+   "head_component_cm_ue": [
+    64.8413,
+    -0.1624,
+    101.7526
+   ],
+   "local_translation_cm": [
+    -0.0,
+    9.05,
+    0.0
+   ],
+   "length_cm": 4.2,
+   "skinned": true
+  },
+  {
+   "name": "middle_02_l",
+   "parent": "middle_01_l",
+   "head_component_cm_ue": [
+    67.9377,
+    0.1493,
+    98.9321
+   ],
+   "local_translation_cm": [
+    -0.0,
+    4.2,
+    0.0
+   ],
+   "length_cm": 2.85,
+   "skinned": true
+  },
+  {
+   "name": "middle_03_l",
+   "parent": "middle_02_l",
+   "head_component_cm_ue": [
+    69.8799,
+    0.3596,
+    96.857
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.85,
+    0.0
+   ],
+   "length_cm": 2.3,
+   "skinned": true
+  },
+  {
+   "name": "ring_01_l",
+   "parent": "hand_l",
+   "head_component_cm_ue": [
+    64.6045,
+    -2.1367,
+    102.0822
+   ],
+   "local_translation_cm": [
+    1.8867,
+    8.3481,
+    -0.1
+   ],
+   "length_cm": 3.9,
+   "skinned": true
+  },
+  {
+   "name": "ring_02_l",
+   "parent": "ring_01_l",
+   "head_component_cm_ue": [
+    67.4879,
+    -2.1584,
+    99.4563
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.9,
+    0.0
+   ],
+   "length_cm": 2.7,
+   "skinned": true
+  },
+  {
+   "name": "ring_03_l",
+   "parent": "ring_02_l",
+   "head_component_cm_ue": [
+    69.3335,
+    -2.1733,
+    97.4856
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.7,
+    -0.0
+   ],
+   "length_cm": 2.15,
+   "skinned": true
+  },
+  {
+   "name": "pinky_01_l",
+   "parent": "hand_l",
+   "head_component_cm_ue": [
+    64.0577,
+    -4.0329,
+    102.6722
+   ],
+   "local_translation_cm": [
+    3.632,
+    7.2588,
+    -0.2
+   ],
+   "length_cm": 3.1,
+   "skinned": true
+  },
+  {
+   "name": "pinky_02_l",
+   "parent": "pinky_01_l",
+   "head_component_cm_ue": [
+    66.3411,
+    -4.295,
+    100.592
+   ],
+   "local_translation_cm": [
+    -0.0,
+    3.1,
+    0.0
+   ],
+   "length_cm": 2.05,
+   "skinned": true
+  },
+  {
+   "name": "pinky_03_l",
+   "parent": "pinky_02_l",
+   "head_component_cm_ue": [
+    67.7369,
+    -4.4673,
+    99.1004
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.05,
+    -0.0
+   ],
+   "length_cm": 2.0,
+   "skinned": true
+  },
+  {
+   "name": "elbow_half_l",
+   "parent": "upperarm_l",
+   "head_component_cm_ue": [
+    38.3,
+    -3.0,
+    124.05
+   ],
+   "local_translation_cm": [
+    -0.0,
+    28.453,
+    0.0
+   ],
+   "length_cm": 6.0,
+   "skinned": true
+  },
+  {
+   "name": "shoulder_half_l",
+   "parent": "clavicle_l",
+   "head_component_cm_ue": [
+    16.6,
+    -1.6,
+    142.4
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.7364,
+    -0.0
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "clavicle_r",
+   "parent": "spine_03",
+   "head_component_cm_ue": [
+    -2.2,
+    -0.2,
+    145.2
+   ],
+   "local_translation_cm": [
+    -2.2,
+    15.6684,
+    1.7184
+   ],
+   "length_cm": 14.736,
+   "skinned": true
+  },
+  {
+   "name": "upperarm_r",
+   "parent": "clavicle_r",
+   "head_component_cm_ue": [
+    -16.6,
+    -1.6,
+    142.4
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.7364,
+    -0.0
+   ],
+   "length_cm": 28.453,
+   "skinned": true
+  },
+  {
+   "name": "upperarm_twist_r",
+   "parent": "upperarm_r",
+   "head_component_cm_ue": [
+    -24.195,
+    -2.09,
+    135.9775
+   ],
+   "local_translation_cm": [
+    0.0,
+    9.9585,
+    -0.0
+   ],
+   "length_cm": 8.536,
+   "skinned": true
+  },
+  {
+   "name": "lowerarm_r",
+   "parent": "upperarm_r",
+   "head_component_cm_ue": [
+    -38.3,
+    -3.0,
+    124.05
+   ],
+   "local_translation_cm": [
+    0.0,
+    28.453,
+    -0.0
+   ],
+   "length_cm": 25.767,
+   "skinned": true
+  },
+  {
+   "name": "lowerarm_twist_r",
+   "parent": "lowerarm_r",
+   "head_component_cm_ue": [
+    -49.135,
+    -2.23,
+    114.9475
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.172,
+    0.0
+   ],
+   "length_cm": 9.019,
+   "skinned": true
+  },
+  {
+   "name": "cell_r",
+   "parent": "lowerarm_twist_r",
+   "head_component_cm_ue": [
+    -53.895,
+    -2.23,
+    120.6134
+   ],
+   "local_translation_cm": [
+    7.4,
+    0.0,
+    -0.0
+   ],
+   "length_cm": 4.0,
+   "skinned": true
+  },
+  {
+   "name": "blade_r",
+   "parent": "lowerarm_twist_r",
+   "head_component_cm_ue": [
+    -55.45,
+    -6.7886,
+    109.6423
+   ],
+   "local_translation_cm": [
+    -0.0,
+    7.9879,
+    -5.0
+   ],
+   "length_cm": 10.0,
+   "skinned": true
+  },
+  {
+   "name": "hand_r",
+   "parent": "lowerarm_r",
+   "head_component_cm_ue": [
+    -58.0,
+    -1.6,
+    107.5
+   ],
+   "local_translation_cm": [
+    0.0,
+    25.7673,
+    0.0
+   ],
+   "length_cm": 9.05,
+   "skinned": true
+  },
+  {
+   "name": "thumb_01_r",
+   "parent": "hand_r",
+   "head_component_cm_ue": [
+    -59.0229,
+    1.2155,
+    105.5305
+   ],
+   "local_translation_cm": [
+    2.4541,
+    2.4713,
+    0.85
+   ],
+   "length_cm": 4.0,
+   "skinned": true
+  },
+  {
+   "name": "thumb_02_r",
+   "parent": "thumb_01_r",
+   "head_component_cm_ue": [
+    -60.231,
+    4.1571,
+    103.104
+   ],
+   "local_translation_cm": [
+    -0.0,
+    4.0,
+    0.0
+   ],
+   "length_cm": 3.1,
+   "skinned": true
+  },
+  {
+   "name": "thumb_03_r",
+   "parent": "thumb_02_r",
+   "head_component_cm_ue": [
+    -61.3918,
+    6.1374,
+    101.0206
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.1,
+    -0.0
+   ],
+   "length_cm": 2.5,
+   "skinned": true
+  },
+  {
+   "name": "index_01_r",
+   "parent": "hand_r",
+   "head_component_cm_ue": [
+    -64.5187,
+    1.763,
+    102.1543
+   ],
+   "local_translation_cm": [
+    1.9812,
+    8.8569,
+    -0.1
+   ],
+   "length_cm": 3.8,
+   "skinned": true
+  },
+  {
+   "name": "index_02_r",
+   "parent": "index_01_r",
+   "head_component_cm_ue": [
+    -67.2938,
+    2.3455,
+    99.6245
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.8,
+    -0.0
+   ],
+   "length_cm": 2.5,
+   "skinned": true
+  },
+  {
+   "name": "index_03_r",
+   "parent": "index_02_r",
+   "head_component_cm_ue": [
+    -68.9802,
+    2.7263,
+    97.8187
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "length_cm": 2.15,
+   "skinned": true
+  },
+  {
+   "name": "middle_01_r",
+   "parent": "hand_r",
+   "head_component_cm_ue": [
+    -64.8413,
+    -0.1624,
+    101.7526
+   ],
+   "local_translation_cm": [
+    -0.0,
+    9.05,
+    0.0
+   ],
+   "length_cm": 4.2,
+   "skinned": true
+  },
+  {
+   "name": "middle_02_r",
+   "parent": "middle_01_r",
+   "head_component_cm_ue": [
+    -67.9377,
+    0.1493,
+    98.9321
+   ],
+   "local_translation_cm": [
+    -0.0,
+    4.2,
+    0.0
+   ],
+   "length_cm": 2.85,
+   "skinned": true
+  },
+  {
+   "name": "middle_03_r",
+   "parent": "middle_02_r",
+   "head_component_cm_ue": [
+    -69.8799,
+    0.3596,
+    96.857
+   ],
+   "local_translation_cm": [
+    -0.0,
+    2.85,
+    0.0
+   ],
+   "length_cm": 2.3,
+   "skinned": true
+  },
+  {
+   "name": "ring_01_r",
+   "parent": "hand_r",
+   "head_component_cm_ue": [
+    -64.6045,
+    -2.1367,
+    102.0822
+   ],
+   "local_translation_cm": [
+    -1.8867,
+    8.3481,
+    -0.1
+   ],
+   "length_cm": 3.9,
+   "skinned": true
+  },
+  {
+   "name": "ring_02_r",
+   "parent": "ring_01_r",
+   "head_component_cm_ue": [
+    -67.4879,
+    -2.1584,
+    99.4563
+   ],
+   "local_translation_cm": [
+    -0.0,
+    3.9,
+    0.0
+   ],
+   "length_cm": 2.7,
+   "skinned": true
+  },
+  {
+   "name": "ring_03_r",
+   "parent": "ring_02_r",
+   "head_component_cm_ue": [
+    -69.3335,
+    -2.1733,
+    97.4856
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.7,
+    -0.0
+   ],
+   "length_cm": 2.15,
+   "skinned": true
+  },
+  {
+   "name": "pinky_01_r",
+   "parent": "hand_r",
+   "head_component_cm_ue": [
+    -64.0577,
+    -4.0329,
+    102.6722
+   ],
+   "local_translation_cm": [
+    -3.632,
+    7.2588,
+    -0.2
+   ],
+   "length_cm": 3.1,
+   "skinned": true
+  },
+  {
+   "name": "pinky_02_r",
+   "parent": "pinky_01_r",
+   "head_component_cm_ue": [
+    -66.3411,
+    -4.295,
+    100.592
+   ],
+   "local_translation_cm": [
+    0.0,
+    3.1,
+    0.0
+   ],
+   "length_cm": 2.05,
+   "skinned": true
+  },
+  {
+   "name": "pinky_03_r",
+   "parent": "pinky_02_r",
+   "head_component_cm_ue": [
+    -67.7369,
+    -4.4673,
+    99.1004
+   ],
+   "local_translation_cm": [
+    0.0,
+    2.05,
+    -0.0
+   ],
+   "length_cm": 2.0,
+   "skinned": true
+  },
+  {
+   "name": "elbow_half_r",
+   "parent": "upperarm_r",
+   "head_component_cm_ue": [
+    -38.3,
+    -3.0,
+    124.05
+   ],
+   "local_translation_cm": [
+    0.0,
+    28.453,
+    -0.0
+   ],
+   "length_cm": 6.0,
+   "skinned": true
+  },
+  {
+   "name": "shoulder_half_r",
+   "parent": "clavicle_r",
+   "head_component_cm_ue": [
+    -16.6,
+    -1.6,
+    142.4
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.7364,
+    -0.0
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "thigh_l",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    9.0,
+    -0.2,
+    93.5
+   ],
+   "local_translation_cm": [
+    9.0,
+    -3.0,
+    0.2
+   ],
+   "length_cm": 42.005,
+   "skinned": true
+  },
+  {
+   "name": "thigh_twist_l",
+   "parent": "thigh_l",
+   "head_component_cm_ue": [
+    9.18,
+    -0.11,
+    80.9
+   ],
+   "local_translation_cm": [
+    0.0,
+    12.6016,
+    0.0
+   ],
+   "length_cm": 12.602,
+   "skinned": true
+  },
+  {
+   "name": "calf_l",
+   "parent": "thigh_l",
+   "head_component_cm_ue": [
+    9.6,
+    0.1,
+    51.5
+   ],
+   "local_translation_cm": [
+    0.0,
+    42.0054,
+    0.0
+   ],
+   "length_cm": 42.753,
+   "skinned": true
+  },
+  {
+   "name": "foot_l",
+   "parent": "calf_l",
+   "head_component_cm_ue": [
+    10.0,
+    -2.0,
+    8.8
+   ],
+   "local_translation_cm": [
+    0.0,
+    42.7535,
+    0.0
+   ],
+   "length_cm": 14.14,
+   "skinned": true
+  },
+  {
+   "name": "ball_l",
+   "parent": "foot_l",
+   "head_component_cm_ue": [
+    10.3,
+    10.8,
+    2.8
+   ],
+   "local_translation_cm": [
+    -0.0,
+    14.1397,
+    -0.0
+   ],
+   "length_cm": 7.004,
+   "skinned": true
+  },
+  {
+   "name": "knee_half_l",
+   "parent": "thigh_l",
+   "head_component_cm_ue": [
+    9.6,
+    0.1,
+    51.5
+   ],
+   "local_translation_cm": [
+    0.0,
+    42.0054,
+    0.0
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "hip_half_l",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    9.0,
+    -0.2,
+    93.5
+   ],
+   "local_translation_cm": [
+    9.0,
+    -3.0,
+    0.2
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "thigh_r",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    -9.0,
+    -0.2,
+    93.5
+   ],
+   "local_translation_cm": [
+    -9.0,
+    -3.0,
+    0.2
+   ],
+   "length_cm": 42.005,
+   "skinned": true
+  },
+  {
+   "name": "thigh_twist_r",
+   "parent": "thigh_r",
+   "head_component_cm_ue": [
+    -9.18,
+    -0.11,
+    80.9
+   ],
+   "local_translation_cm": [
+    -0.0,
+    12.6016,
+    0.0
+   ],
+   "length_cm": 12.602,
+   "skinned": true
+  },
+  {
+   "name": "calf_r",
+   "parent": "thigh_r",
+   "head_component_cm_ue": [
+    -9.6,
+    0.1,
+    51.5
+   ],
+   "local_translation_cm": [
+    -0.0,
+    42.0054,
+    -0.0
+   ],
+   "length_cm": 42.753,
+   "skinned": true
+  },
+  {
+   "name": "foot_r",
+   "parent": "calf_r",
+   "head_component_cm_ue": [
+    -10.0,
+    -2.0,
+    8.8
+   ],
+   "local_translation_cm": [
+    0.0,
+    42.7535,
+    -0.0
+   ],
+   "length_cm": 14.14,
+   "skinned": true
+  },
+  {
+   "name": "ball_r",
+   "parent": "foot_r",
+   "head_component_cm_ue": [
+    -10.3,
+    10.8,
+    2.8
+   ],
+   "local_translation_cm": [
+    0.0,
+    14.1397,
+    -0.0
+   ],
+   "length_cm": 7.004,
+   "skinned": true
+  },
+  {
+   "name": "knee_half_r",
+   "parent": "thigh_r",
+   "head_component_cm_ue": [
+    -9.6,
+    0.1,
+    51.5
+   ],
+   "local_translation_cm": [
+    -0.0,
+    42.0054,
+    -0.0
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "hip_half_r",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    -9.0,
+    -0.2,
+    93.5
+   ],
+   "local_translation_cm": [
+    -9.0,
+    -3.0,
+    0.2
+   ],
+   "length_cm": 8.0,
+   "skinned": true
+  },
+  {
+   "name": "beacon",
+   "parent": "pelvis",
+   "head_component_cm_ue": [
+    11.0,
+    -13.5,
+    100.0
+   ],
+   "local_translation_cm": [
+    11.0,
+    3.5,
+    -13.1
+   ],
+   "length_cm": 5.0,
+   "skinned": true
+  }
+ ],
+ "sockets": [
+  {
+   "name": "socket_hand_l",
+   "bone": "hand_l",
+   "position": [
+    0.62105,
+    0.00737,
+    1.04052
+   ],
+   "forward": [
+    0.75594,
+    -0.15885,
+    -0.63507
+   ],
+   "note": "grip point in the palm",
+   "position_cm_ue": [
+    62.105,
+    -0.737,
+    104.052
+   ],
+   "forward_ue": [
+    0.75594,
+    0.15885,
+    -0.63507
+   ]
+  },
+  {
+   "name": "socket_hand_r",
+   "bone": "hand_r",
+   "position": [
+    -0.62105,
+    0.00737,
+    1.04052
+   ],
+   "forward": [
+    -0.75594,
+    -0.15885,
+    -0.63507
+   ],
+   "note": "grip point in the palm",
+   "position_cm_ue": [
+    -62.105,
+    -0.737,
+    104.052
+   ],
+   "forward_ue": [
+    -0.75594,
+    0.15885,
+    -0.63507
+   ]
+  },
+  {
+   "name": "socket_muzzle",
+   "bone": "lowerarm_twist_r",
+   "position": [
+    -0.62527,
+    0.01516,
+    1.10488
+   ],
+   "forward": [
+    -0.76454,
+    -0.05433,
+    -0.64229
+   ],
+   "note": "wrist emitter muzzle (ranged, casts)",
+   "position_cm_ue": [
+    -62.527,
+    -1.516,
+    110.488
+   ],
+   "forward_ue": [
+    -0.76454,
+    0.05433,
+    -0.64229
+   ]
+  },
+  {
+   "name": "socket_blade_base",
+   "bone": "blade_r",
+   "position": [
+    -0.53156,
+    0.06952,
+    1.11569
+   ],
+   "forward": [
+    0.76454,
+    0.05433,
+    0.64229
+   ],
+   "note": "blade root; rotates with the blade",
+   "position_cm_ue": [
+    -53.156,
+    -6.952,
+    111.569
+   ],
+   "forward_ue": [
+    0.76454,
+    -0.05433,
+    0.64229
+   ]
+  },
+  {
+   "name": "socket_blade_tip",
+   "bone": "blade_r",
+   "position": [
+    -0.33661,
+    0.08337,
+    1.27947
+   ],
+   "forward": [
+    0.76454,
+    0.05433,
+    0.64229
+   ],
+   "note": "blade tip (folded position at rest, extended when the blade bone rotates 180 degrees)",
+   "position_cm_ue": [
+    -33.661,
+    -8.337,
+    127.947
+   ],
+   "forward_ue": [
+    0.76454,
+    -0.05433,
+    0.64229
+   ]
+  },
+  {
+   "name": "socket_cell",
+   "bone": "cell_r",
+   "position": [
+    -0.53895,
+    0.0223,
+    1.20613
+   ],
+   "forward": [
+    -0.76454,
+    -0.05433,
+    -0.64229
+   ],
+   "note": "removable power cell centre",
+   "position_cm_ue": [
+    -53.895,
+    -2.23,
+    120.613
+   ],
+   "forward_ue": [
+    -0.76454,
+    0.05433,
+    -0.64229
+   ]
+  },
+  {
+   "name": "socket_beacon_dock",
+   "bone": "pelvis",
+   "position": [
+    0.11,
+    0.135,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "note": "belt dock of the beacon",
+   "position_cm_ue": [
+    11.0,
+    -13.5,
+    100.0
+   ],
+   "forward_ue": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "fx_chest",
+   "bone": "spine_03",
+   "position": [
+    0.0,
+    -0.11,
+    1.36
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "note": "chest effect anchor (self casts, hits)",
+   "position_cm_ue": [
+    0.0,
+    11.0,
+    136.0
+   ],
+   "forward_ue": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "fx_back_node",
+   "bone": "spine_03",
+   "position": [
+    0.0,
+    0.13,
+    1.355
+   ],
+   "forward": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "note": "uplink node on the back plate",
+   "position_cm_ue": [
+    0.0,
+    -13.0,
+    135.5
+   ],
+   "forward_ue": [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "fx_head",
+   "bone": "head",
+   "position": [
+    0.0,
+    0.0,
+    1.86
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "note": "status indicator anchor above the head",
+   "position_cm_ue": [
+    0.0,
+    -0.0,
+    186.0
+   ],
+   "forward_ue": [
+    0.0,
+    -0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "fx_ground",
+   "bone": "root",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "note": "ground anchor (ground casts, blink)",
+   "position_cm_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "forward_ue": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  }
+ ]
+}

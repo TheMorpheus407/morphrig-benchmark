@@ -41,6 +41,7 @@ at the end of its run, including its own copy of the inputs above.
 | [`MiniMax-M4/`](MiniMax-M4/) | MiniMax M4 (M3.1 Flash subagents) | 2026-12-03 |
 | [`GPT-6.3-Astra/`](GPT-6.3-Astra/) | GPT-6.3 Astra | 2026-12-12 |
 | [`Claude-Opus-5.6/`](Claude-Opus-5.6/) | Claude Opus 5.6 | 2026-12-22 |
+| [`Claude-Sonnet-5.6/`](Claude-Sonnet-5.6/) | Claude Sonnet 5.6 | 2026-12-22 |
 
 When a run includes `RELEASE_ASSETS.txt`, it lists the packaged build or other
 large files available as GitHub release assets, including sizes and SHA-256

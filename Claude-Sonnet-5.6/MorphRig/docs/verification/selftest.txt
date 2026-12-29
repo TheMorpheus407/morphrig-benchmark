@@ -1,0 +1,679 @@
+t=   0.000  MorphRig self test (ball joint rest height 2.80 cm)
+t=   0.000  PASS  clip library loaded  
+t=   0.000  PASS  96 named entries  96
+t=   0.000  PASS  every entry has a sequence  0
+t=   0.000  PASS  sequence lengths match the manifest  0
+t=   0.000  PASS  facial curves survived import  0 missing
+t=   0.000  PASS  36 morph targets on the mesh  36 of 36
+t=   0.000      reset
+t=   0.000      preview walk_f
+t=   0.000      reset
+t=   0.000      preview walk_fl
+t=   0.000      reset
+t=   0.000      preview walk_l
+t=   0.000      reset
+t=   0.000      preview walk_bl
+t=   0.000      reset
+t=   0.000      preview walk_b
+t=   0.000      reset
+t=   0.000      preview walk_br
+t=   0.000      reset
+t=   0.000      preview walk_r
+t=   0.000      reset
+t=   0.000      preview walk_fr
+t=   0.000      reset
+t=   0.000      preview run_f
+t=   0.000      reset
+t=   0.000      preview run_fl
+t=   0.000      reset
+t=   0.000      preview run_l
+t=   0.000      reset
+t=   0.000      preview run_bl
+t=   0.000      reset
+t=   0.000      preview run_b
+t=   0.000      reset
+t=   0.000      preview run_br
+t=   0.000      reset
+t=   0.000      preview run_r
+t=   0.000      reset
+t=   0.000      preview run_fr
+t=   0.000      reset
+t=   0.000      preview sprint_f
+t=   0.000      reset
+t=   0.000      preview idle_relaxed
+t=   0.000      reset
+t=   0.000      preview idle_combat
+t=   0.000      reset
+t=   0.000      preview idle_wounded
+t=   0.000      reset
+t=   0.000      preview start_f
+t=   0.000      reset
+t=   0.000      preview stop_f
+t=   0.000      reset
+t=   0.000      preview turn_l90
+t=   0.000      reset
+t=   0.000      preview turn_r90
+t=   0.000      reset
+t=   0.000      preview pivot_l180
+t=   0.000      reset
+t=   0.000      preview pivot_r180
+t=   0.000      reset
+t=   0.000      preview jump_start
+t=   0.000      reset
+t=   0.000      preview jump_air
+t=   0.000      reset
+t=   0.000      preview jump_land
+t=   0.000      reset
+t=   0.000      preview fall
+t=   0.000      reset
+t=   0.000      preview land_heavy
+t=   0.000      reset
+t=   0.000      preview dash_f
+t=   0.000      reset
+t=   0.000      preview dash_b
+t=   0.000      reset
+t=   0.000      preview dash_l
+t=   0.000      reset
+t=   0.000      preview dash_r
+t=   0.000      reset
+t=   0.000      preview blink_out
+t=   0.000      reset
+t=   0.000      preview blink_in
+t=   0.000      reset
+t=   0.000      preview melee_1
+t=   0.000      reset
+t=   0.000      preview melee_2
+t=   0.000      reset
+t=   0.000      preview melee_3
+t=   0.000      reset
+t=   0.000      preview ranged_fire
+t=   0.000      reset
+t=   0.000      preview ranged_burst
+t=   0.000      reset
+t=   0.000      preview reload
+t=   0.000      reset
+t=   0.000      preview cast_directional
+t=   0.000      reset
+t=   0.000      preview cast_ground
+t=   0.000      reset
+t=   0.000      preview cast_self
+t=   0.000      reset
+t=   0.000      preview channel_start
+t=   0.000      reset
+t=   0.000      preview channel_loop
+t=   0.000      reset
+t=   0.000      preview channel_end
+t=   0.000      reset
+t=   0.000      preview channel_interrupt
+t=   0.000      reset
+t=   0.000      preview charge_start
+t=   0.000      reset
+t=   0.000      preview charge_hold
+t=   0.000      reset
+t=   0.000      preview charge_release
+t=   0.000      reset
+t=   0.000      preview charge_cancel
+t=   0.000      reset
+t=   0.000      preview deploy
+t=   0.000      reset
+t=   0.000      preview uplink_start
+t=   0.000      reset
+t=   0.000      preview uplink_loop
+t=   0.000      reset
+t=   0.000      preview uplink_end
+t=   0.000      reset
+t=   0.000      preview uplink_cancel
+t=   0.000      reset
+t=   0.000      hit_f (additive)
+t=   0.000      reset
+t=   0.000      hit_b (additive)
+t=   0.000      reset
+t=   0.000      hit_l (additive)
+t=   0.000      reset
+t=   0.000      hit_r (additive)
+t=   0.000      reset
+t=   0.000      preview stun_start
+t=   0.000      reset
+t=   0.000      preview stun_loop
+t=   0.000      reset
+t=   0.000      preview stun_end
+t=   0.000      reset
+t=   0.000      preview knockback
+t=   0.000      reset
+t=   0.000      preview knockup_start
+t=   0.000      reset
+t=   0.000      preview knockup_air
+t=   0.000      reset
+t=   0.000      preview knockdown_front
+t=   0.000      reset
+t=   0.000      preview knockdown_back
+t=   0.000      reset
+t=   0.000      preview prone_front
+t=   0.000      reset
+t=   0.000      preview prone_back
+t=   0.000      reset
+t=   0.000      preview getup_front
+t=   0.000      reset
+t=   0.000      preview getup_back
+t=   0.000      reset
+t=   0.000      preview sleep_start
+t=   0.000      reset
+t=   0.000      preview sleep_loop
+t=   0.000      reset
+t=   0.000      preview sleep_end
+t=   0.000      reset
+t=   0.000      preview death_front
+t=   0.000      reset
+t=   0.000      preview death_back
+t=   0.000      reset
+t=   0.000      preview dead_front
+t=   0.000      reset
+t=   0.000      preview dead_back
+t=   0.000      reset
+t=   0.000      preview respawn
+t=   0.000      reset
+t=   0.000      preview greet
+t=   0.000      reset
+t=   0.000      preview victory
+t=   0.000      reset
+t=   0.000      preview defeat
+t=   0.000      reset
+t=   0.000      preview Dialogue
+t=   0.000      reset
+t=   0.000      preview aim_down_left
+t=   0.000      reset
+t=   0.000      preview aim_down_center
+t=   0.000      reset
+t=   0.000      preview aim_down_right
+t=   0.000      reset
+t=   0.000      preview aim_level_left
+t=   0.000      reset
+t=   0.000      preview aim_level_center
+t=   0.000      reset
+t=   0.000      preview aim_level_right
+t=   0.000      reset
+t=   0.000      preview aim_up_left
+t=   0.000      reset
+t=   0.000      preview aim_up_center
+t=   0.000      reset
+t=   0.000      preview aim_up_right
+t=   0.000      reset
+t=   0.000  PASS  every clip selectable  0
+t=   0.300      reset
+t=   1.117      walk_f: foot_r
+t=   1.583      walk_f: foot_l
+t=   1.700  PASS  locomotion walk_f  [status=none action=none locomotion=walk_f clip=walk_f]
+t=   2.150      action start_f
+t=   2.417      start_f: foot_l @0.27s
+t=   2.783      start_f: foot_r @0.63s
+t=   3.000  PASS  locomotion run_f  [status=none action=none locomotion=run_f clip=run_f]
+t=   3.017      action stop_f
+t=   3.250      stop_f: foot_l @0.23s
+t=   3.700      walk_fl: foot_r
+t=   4.133      walk_fl: foot_l
+t=   4.300  PASS  locomotion walk_fl  [status=none action=none locomotion=walk_fl clip=walk_fl]
+t=   4.983      run_fl: foot_r
+t=   5.300      run_fl: foot_l
+t=   5.600  PASS  locomotion run_fl  [status=none action=none locomotion=run_fl clip=run_fl]
+t=   5.617      run_fl: foot_r
+t=   6.267      walk_l: foot_r
+t=   6.633      walk_l: foot_l
+t=   6.900  PASS  locomotion walk_l  [status=none action=none locomotion=walk_l clip=walk_l]
+t=   7.550      run_l: foot_r
+t=   7.867      run_l: foot_l
+t=   8.167      run_l: foot_r
+t=   8.200  PASS  locomotion run_l  [status=none action=none locomotion=run_l clip=run_l]
+t=   8.883      walk_bl: foot_r
+t=   9.283      walk_bl: foot_l
+t=   9.500  PASS  locomotion walk_bl  [status=none action=none locomotion=walk_bl clip=walk_bl]
+t=  10.167      run_bl: foot_r
+t=  10.467      run_bl: foot_l
+t=  10.767      run_bl: foot_r
+t=  10.800  PASS  locomotion run_bl  [status=none action=none locomotion=run_bl clip=run_bl]
+t=  11.500      walk_b: foot_r
+t=  11.933      walk_b: foot_l
+t=  12.100  PASS  locomotion walk_b  [status=none action=none locomotion=walk_b clip=walk_b]
+t=  12.783      run_b: foot_r
+t=  13.100      run_b: foot_l
+t=  13.400  PASS  locomotion run_b  [status=none action=none locomotion=run_b clip=run_b]
+t=  13.417      run_b: foot_r
+t=  14.083      walk_br: foot_r
+t=  14.483      walk_br: foot_l
+t=  14.700  PASS  locomotion walk_br  [status=none action=none locomotion=walk_br clip=walk_br]
+t=  15.367      run_br: foot_r
+t=  15.667      run_br: foot_l
+t=  15.967      run_br: foot_r
+t=  16.000  PASS  locomotion run_br  [status=none action=none locomotion=run_br clip=run_br]
+t=  16.667      walk_r: foot_r
+t=  17.033      walk_r: foot_l
+t=  17.300  PASS  locomotion walk_r  [status=none action=none locomotion=walk_r clip=walk_r]
+t=  17.950      run_r: foot_r
+t=  18.267      run_r: foot_l
+t=  18.567      run_r: foot_r
+t=  18.617  PASS  locomotion run_r  [status=none action=none locomotion=run_r clip=run_r]
+t=  19.317      walk_fr: foot_r
+t=  19.750      walk_fr: foot_l
+t=  19.917  PASS  locomotion walk_fr  [status=none action=none locomotion=walk_fr clip=walk_fr]
+t=  20.600      run_fr: foot_r
+t=  20.917      run_fr: foot_l
+t=  21.217  PASS  locomotion run_fr  [status=none action=none locomotion=run_fr clip=run_fr]
+t=  21.233      run_fr: foot_r
+t=  21.667      action start_f
+t=  21.933      start_f: foot_l @0.27s
+t=  22.300      start_f: foot_r @0.63s
+t=  22.666      sprint_f: foot_l
+t=  22.816  PASS  sprint forward  [status=none action=none locomotion=sprint_f clip=sprint_f]
+t=  22.833      action stop_f
+t=  22.966  PASS  stop clip after sprint  [status=none action=transition locomotion=run_f clip=stop_f]
+t=  23.066      stop_f: foot_l @0.23s
+t=  23.300      stop_f: foot_r @0.47s
+t=  24.166  PASS  returns to idle  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  24.166      reset
+t=  24.666      action jump_start
+t=  24.866  PASS  jump start  [status=none action=jump locomotion=idle_relaxed clip=jump_start]
+t=  24.966      jump_start: takeoff @0.38s
+t=  25.100      action jump_air
+t=  25.216  PASS  airborne  [status=none action=jump locomotion=idle_relaxed clip=jump_air]
+t=  25.833      action fall
+t=  26.016      action jump_land
+t=  26.116      jump_land: land @0.10s
+t=  27.216  PASS  landed and recovered  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  27.216      action fall
+t=  28.166  PASS  long fall clip  [status=none action=jump locomotion=idle_relaxed clip=fall]
+t=  28.250      action land_heavy
+t=  28.350      land_heavy: land @0.10s
+t=  28.466  PASS  heavy landing  [status=none action=jump locomotion=idle_relaxed clip=land_heavy]
+t=  28.550      land_heavy: body_impact @0.30s
+t=  29.966      reset
+t=  30.466      status dash_f
+t=  30.516      reset
+t=  30.516      status dash_f
+t=  30.616      dash_f: dash_start @0.10s
+t=  30.850      dash_f: land @0.33s
+t=  31.316  PASS  dash 0 moves the capsule 2 m  moved (200.0, 0.0)
+t=  31.316      status dash_f
+t=  31.366      reset
+t=  31.366      status dash_b
+t=  31.466      dash_b: dash_start @0.10s
+t=  31.700      dash_b: land @0.33s
+t=  32.166  PASS  dash 1 moves the capsule 2 m  moved (-200.0, -0.0)
+t=  32.166      status dash_f
+t=  32.216      reset
+t=  32.216      status dash_l
+t=  32.316      dash_l: dash_start @0.10s
+t=  32.550      dash_l: land @0.33s
+t=  33.016  PASS  dash 2 moves the capsule 2 m  moved (0.0, -200.0)
+t=  33.016      status dash_f
+t=  33.066      reset
+t=  33.066      status dash_r
+t=  33.166      dash_r: dash_start @0.10s
+t=  33.400      dash_r: land @0.33s
+t=  33.866  PASS  dash 3 moves the capsule 2 m  moved (-0.0, 200.0)
+t=  33.866      reset
+t=  34.366      status blink_out
+t=  34.666      blink_out: blink_teleport @0.30s
+t=  34.700      status blink_in
+t=  34.716      blink_in: blink_appear @0.02s
+t=  34.866      blink_in: blink_settle @0.17s
+t=  35.566  PASS  blink teleports by event  400.0 cm
+t=  35.566      reset
+t=  36.066      action ranged_burst
+t=  36.333      ranged_burst: muzzle @0.13s
+t=  36.533      ranged_burst: muzzle @0.23s
+t=  36.733      ranged_burst: muzzle @0.33s
+t=  37.083      ranged_burst: recovery @0.51s
+t=  37.966  PASS  burst fires 3 muzzle events at 0.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  37.966      action melee_1
+t=  38.633      melee_1: hit_start @0.33s
+t=  38.916      melee_1: hit_end @0.47s
+t=  39.116      melee_1: recovery @0.57s
+t=  40.066  PASS  one hit window at 0.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  40.066      action reload
+t=  41.350      reload: cell_out @0.64s
+t=  43.350      reload: cell_in @1.64s
+t=  43.750      reload: cell_seated @1.84s
+t=  43.883      reload: recovery @1.91s
+t=  44.366  PASS  reload hands the cell out and in once at 0.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  44.366      reset
+t=  44.866      action ranged_burst
+t=  44.999      ranged_burst: muzzle @0.13s
+t=  45.099      ranged_burst: muzzle @0.23s
+t=  45.199      ranged_burst: muzzle @0.33s
+t=  45.366      ranged_burst: recovery @0.50s
+t=  45.966  PASS  burst fires 3 muzzle events at 1.0x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  45.966      action melee_1
+t=  46.299      melee_1: hit_start @0.33s
+t=  46.433      melee_1: hit_end @0.47s
+t=  46.533      melee_1: recovery @0.57s
+t=  47.166  PASS  one hit window at 1.0x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  47.166      action reload
+t=  47.799      reload: cell_out @0.63s
+t=  48.816      reload: cell_in @1.65s
+t=  49.016      reload: cell_seated @1.85s
+t=  49.083      reload: recovery @1.92s
+t=  49.466  PASS  reload hands the cell out and in once at 1.0x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  49.466      reset
+t=  49.966      action ranged_burst
+t=  50.066      ranged_burst: muzzle @0.15s
+t=  50.133      ranged_burst: muzzle @0.25s
+t=  50.199      ranged_burst: muzzle @0.35s
+t=  50.299      ranged_burst: recovery @0.50s
+t=  50.799  PASS  burst fires 3 muzzle events at 1.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  50.799      action melee_1
+t=  51.033      melee_1: hit_start @0.35s
+t=  51.116      melee_1: hit_end @0.48s
+t=  51.183      melee_1: recovery @0.57s
+t=  51.699  PASS  one hit window at 1.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  51.699      action reload
+t=  52.133      reload: cell_out @0.65s
+t=  52.799      reload: cell_in @1.65s
+t=  52.933      reload: cell_seated @1.85s
+t=  52.983      reload: recovery @1.92s
+t=  53.333  PASS  reload hands the cell out and in once at 1.5x  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  53.333      reset
+t=  53.833      action melee_1
+t=  54.166      melee_1: hit_start @0.33s
+t=  54.299      melee_1: hit_end @0.47s
+t=  54.399      melee_1: recovery @0.57s
+t=  54.399      action melee_2
+t=  54.733      melee_2: hit_start @0.33s
+t=  54.866      melee_2: hit_end @0.47s
+t=  54.966      melee_2: recovery @0.57s
+t=  54.966      action melee_3
+t=  55.399      melee_3: hit_start @0.43s
+t=  55.433      melee_3: foot_l @0.47s
+t=  55.466      melee_3: body_impact @0.50s
+t=  55.533      melee_3: hit_end @0.57s
+t=  55.749      melee_3: recovery @0.78s
+t=  57.333  PASS  combo plays three swings with one window each  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  57.333      reset
+t=  57.833      action melee_1
+t=  58.033      status stun_start
+t=  58.099      stun_start: stun_begin @0.07s
+t=  58.699      status stun_loop
+t=  59.033  PASS  interrupted swing never opens its window later  [status=stun action=none locomotion=idle_relaxed clip=stun_loop]
+t=  59.033      reset
+t=  59.533      action channel_start
+t=  59.783      action channel_interrupt
+t=  59.799      channel_interrupt: channel_interrupted @0.02s
+t=  59.833  PASS  channel interrupted during start  [status=none action=channel locomotion=idle_relaxed clip=channel_interrupt]
+t=  60.833  PASS  control returns after interrupt  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  60.833      action channel_start
+t=  61.233      channel_start: channel_begin @0.40s
+t=  61.366      action channel_loop
+t=  62.233  PASS  channel sustains  [status=none action=channel locomotion=idle_relaxed clip=channel_loop]
+t=  62.233      action channel_end
+t=  62.333  PASS  channel finishes  [status=none action=channel locomotion=idle_relaxed clip=channel_end]
+t=  62.366      channel_end: channel_release @0.13s
+t=  63.333      action channel_start
+t=  63.733      channel_start: channel_begin @0.40s
+t=  63.866      action channel_loop
+t=  64.449      action channel_interrupt
+t=  64.466      channel_interrupt: channel_interrupted @0.02s
+t=  64.533  PASS  moving interrupts the channel  [status=none action=channel locomotion=idle_relaxed clip=channel_interrupt]
+t=  64.699      action start_f
+t=  64.966      start_f: foot_l @0.27s
+t=  65.133  PASS  walks away after the interrupt  [status=none action=transition locomotion=run_f clip=start_f]
+t=  65.133      reset
+t=  65.633      action charge_start
+t=  65.833      charge_start: charge_begin @0.20s
+t=  65.833      action charge_release
+t=  66.133      charge_release: charge_release @0.30s
+t=  66.333      charge_release: recovery @0.50s
+t=  67.083  PASS  immediate charge release fires once  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  67.083      action charge_start
+t=  67.283      charge_start: charge_begin @0.20s
+t=  67.783      charge_start: charge_ready @0.70s
+t=  67.833      action charge_hold
+t=  68.967  PASS  charge holds  [status=none action=charge locomotion=idle_relaxed clip=charge_hold]
+t=  68.984      action charge_release
+t=  69.284      charge_release: charge_release @0.30s
+t=  69.484      charge_release: recovery @0.50s
+t=  70.367  PASS  held charge release fires once  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  70.367      action charge_start
+t=  70.567      charge_start: charge_begin @0.20s
+t=  71.067      charge_start: charge_ready @0.70s
+t=  71.117      action charge_hold
+t=  71.367      action charge_cancel
+t=  71.401      charge_cancel: charge_cancelled @0.03s
+t=  72.368  PASS  charge cancel releases nothing  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  72.368      action uplink_start
+t=  73.001      uplink_start: uplink_begin @0.63s
+t=  73.118      action uplink_loop
+t=  76.335      action uplink_end
+t=  76.502      uplink_end: uplink_complete @0.17s
+t=  77.769  PASS  uplink completes once  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.769      action uplink_start
+t=  78.402      uplink_start: uplink_begin @0.63s
+t=  78.519      action uplink_loop
+t=  79.269      action uplink_cancel
+t=  79.302      uplink_cancel: uplink_cancelled @0.03s
+t=  80.269  PASS  uplink cancels  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  80.269      reset
+t=  81.019      run_l: foot_r
+t=  81.336      run_l: foot_l
+t=  81.470      action ranged_fire
+t=  81.570      ranged_fire: muzzle @0.10s
+t=  81.620  PASS  fires while running sideways  [status=none action=ranged locomotion=run_l clip=ranged_fire]
+t=  81.636      run_l: foot_r
+t=  81.703      ranged_fire: recovery @0.23s
+t=  81.820      hit_f (additive)
+t=  81.853      hit_f: hit_impact @0.03s
+t=  81.920  PASS  hit while moving keeps moving  [status=none action=none locomotion=run_l clip=run_l]
+t=  81.936      run_l: foot_l
+t=  82.720      reset
+t=  84.020  PASS  muzzle follows aim yaw +0 pitch +0  error 0.0 deg
+t=  84.820  PASS  muzzle follows aim yaw +60 pitch +0  error 0.0 deg
+t=  85.620  PASS  muzzle follows aim yaw -60 pitch +0  error 0.1 deg
+t=  86.421  PASS  muzzle follows aim yaw +30 pitch +35  error 0.1 deg
+t=  87.221  PASS  muzzle follows aim yaw -30 pitch -35  error 1.2 deg
+t=  87.488      walk_l: foot_r
+t=  87.854      walk_l: foot_l
+t=  88.021  PASS  muzzle follows aim yaw +0 pitch +0 while strafing  error 0.0 deg
+t=  88.288      walk_l: foot_r
+t=  88.654      walk_l: foot_l
+t=  88.821  PASS  muzzle follows aim yaw +60 pitch +0 while strafing  error 0.0 deg
+t=  89.088      walk_l: foot_r
+t=  89.455      walk_l: foot_l
+t=  89.621  PASS  muzzle follows aim yaw -60 pitch +0 while strafing  error 0.1 deg
+t=  89.888      walk_l: foot_r
+t=  90.255      walk_l: foot_l
+t=  90.422  PASS  muzzle follows aim yaw +30 pitch +35 while strafing  error 0.1 deg
+t=  90.688      walk_l: foot_r
+t=  91.055      walk_l: foot_l
+t=  91.222  PASS  muzzle follows aim yaw -30 pitch -35 while strafing  error 1.2 deg
+t=  91.822      action ranged_fire
+t=  91.922      ranged_fire: muzzle @0.10s
+t=  92.055      ranged_fire: recovery @0.23s
+t=  92.122       muzzle error at the marker 0.6 deg
+t=  92.122  PASS  firing while aiming: on target when the shot leaves  [status=none action=ranged locomotion=idle_relaxed clip=ranged_fire]
+t=  92.922  PASS  back on target after the recoil  error 0.6 deg
+t=  92.922      reset
+t=  93.422      status knockdown_back
+t=  93.455      knockdown_back: hit_impact @0.03s
+t=  93.722      ignored stun_start during higher priority state
+t=  93.722  PASS  stun ignored during knockdown  [status=knockdown action=none locomotion=idle_relaxed clip=knockdown_back]
+t=  93.822      knockdown_back: body_impact @0.40s
+t=  94.206      knockdown_back: body_impact @0.78s
+t=  94.572      status prone_back
+t=  94.922  PASS  front hit ends face up  [status=knockdown action=none locomotion=idle_relaxed clip=prone_back]
+t=  96.189      status getup_back
+t=  96.856      getup_back: sit_up @0.67s
+t=  97.273      getup_back: push_off @1.08s
+t=  97.940      getup_back: control_regained @1.75s
+t=  98.923  PASS  got up  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  98.923      status knockdown_front
+t=  98.957      knockdown_front: hit_impact @0.03s
+t=  99.290      knockdown_front: body_impact @0.37s
+t=  99.707      knockdown_front: body_impact @0.78s
+t= 100.074      status prone_front
+t= 100.424  PASS  rear hit ends face down  [status=knockdown action=none locomotion=idle_relaxed clip=prone_front]
+t= 101.691      status getup_front
+t= 102.124  PASS  matching get up  [status=knockdown action=none locomotion=idle_relaxed clip=getup_front]
+t= 102.357      getup_front: push_off @0.67s
+t= 102.741      getup_front: foot_l @1.05s
+t= 103.374      getup_front: control_regained @1.68s
+t= 104.725      reset
+t= 105.225      action cast_ground
+t= 105.525      status death_front
+t= 105.525  PASS  death overrides a cast  [status=death action=none locomotion=idle_relaxed clip=death_front]
+t= 105.558      death_front: hit_impact @0.03s
+t= 105.991      death_front: foot_r @0.47s
+t= 106.525      refused melee_1 (state status=death action=none locomotion=idle_relaxed)
+t= 106.525  PASS  death happens once  [status=death action=none locomotion=idle_relaxed clip=death_front]
+t= 106.675      death_front: body_impact @1.15s
+t= 106.942      death_front: body_impact @1.42s
+t= 107.542      death_front: dead @2.02s
+t= 107.675      status dead_front
+t= 108.525  PASS  holds the dead pose  [status=death action=none locomotion=idle_relaxed clip=dead_front]
+t= 108.525      status respawn
+t= 108.542      respawn: respawn_begin @0.02s
+t= 108.792      respawn: reconstruct_pulse @0.27s
+t= 109.476      respawn: eyes_open @0.95s
+t= 111.343      respawn: control_regained @2.82s
+t= 111.926  PASS  respawn restores a living state  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 111.926      action deploy
+t= 112.360      deploy: beacon_grab @0.43s
+t= 112.910      deploy: beacon_release @0.98s
+t= 112.910      beacon set down 48 cm ahead, -8 cm right, floor -2 cm
+t= 113.210      deploy: recovery @1.28s
+t= 113.927  PASS  beacon placed in the world  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 113.927      action jump_start
+t= 114.227      jump_start: takeoff @0.38s
+t= 114.360      action jump_air
+t= 114.527      status death_back
+t= 114.560      death_back: hit_impact @0.03s
+t= 114.960      death_back: foot_l @0.43s
+t= 115.310      death_back: body_impact @0.78s
+t= 115.977      death_back: body_impact @1.45s
+t= 116.544      death_back: dead @2.02s
+t= 116.677      status dead_back
+t= 117.027  PASS  death during a jump lands dead  [status=death action=none locomotion=idle_relaxed clip=dead_back]
+t= 117.027      status respawn
+t= 117.044      respawn: respawn_begin @0.02s
+t= 117.294      respawn: reconstruct_pulse @0.27s
+t= 117.977      respawn: eyes_open @0.95s
+t= 119.844      respawn: control_regained @2.82s
+t= 120.428  PASS  props are clean after respawn  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 120.428      reset
+t= 121.428  PASS  root prevents travel  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 121.428      action cast_self
+t= 121.428  PASS  root allows casting  [status=none action=cast locomotion=idle_relaxed clip=cast_self]
+t= 121.995      cast_self: cast_release @0.57s
+t= 122.278      cast_self: recovery @0.85s
+t= 122.928      reset
+t= 123.429      refused cast_directional (state status=none action=none locomotion=idle_relaxed)
+t= 123.429      refused channel_start (state status=none action=none locomotion=idle_relaxed)
+t= 123.429  PASS  silence blocks casts  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 123.429      action melee_1
+t= 123.429  PASS  silence allows melee  [status=none action=melee locomotion=idle_relaxed clip=melee_1]
+t= 123.429      reset
+t= 123.929      refused melee_1 (state status=none action=none locomotion=idle_relaxed)
+t= 123.929      refused ranged_fire (state status=none action=none locomotion=idle_relaxed)
+t= 123.929  PASS  disarm blocks weapons  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 123.929      reset
+t= 124.429      action cast_self
+t= 125.829  PASS  stasis holds the pose  [status=none action=cast locomotion=idle_relaxed clip=cast_self]
+t= 125.996      cast_self: cast_release @0.57s
+t= 126.279      cast_self: recovery @0.85s
+t= 127.329      reset
+t= 128.063      run_fl: foot_r
+t= 128.396      run_f: foot_l
+t= 128.729      run_f: foot_r
+t= 129.029  PASS  fear flees from the source  [status=none action=none locomotion=run_f clip=run_f]
+t= 129.046      action stop_f
+t= 129.279      stop_f: foot_l @0.23s
+t= 129.512      stop_f: foot_r @0.47s
+t= 129.629      reset
+t= 130.429      walk_f: foot_r
+t= 130.895      walk_f: foot_l
+t= 131.362      walk_f: foot_r
+t= 131.629  PASS  charm walks to the source  [status=none action=none locomotion=walk_f clip=walk_f]
+t= 131.629      reset
+t= 132.129      reset
+t= 133.245      walk_f: foot_r
+t= 133.711      walk_f: foot_l
+t= 134.178      walk_f: foot_r
+t= 134.645      walk_f: foot_l
+t= 135.111      walk_f: foot_r
+t= 135.578      walk_f: foot_l
+t= 136.044      walk_f: foot_r
+t= 136.511      walk_f: foot_l
+t= 136.927  PASS  flat walk: planted feet stay put and on the ground  steady: max slip 0.4 cm, max sink 0.1 cm, max float 1.0 cm, 212 samples; while starting: slip 1.7 cm; ended at (191, 0, 94)
+t= 137.527      reset
+t= 138.377      action start_f
+t= 138.644      start_f: foot_l @0.27s
+t= 139.010      start_f: foot_r @0.63s
+t= 139.393      run_f: foot_l
+t= 139.727      run_f: foot_r
+t= 140.060      run_f: foot_l
+t= 140.393      run_f: foot_r
+t= 140.726      run_f: foot_l
+t= 141.060      run_f: foot_r
+t= 141.326  PASS  flat run: planted feet stay put and on the ground  steady: max slip 2.0 cm, max sink 3.3 cm, max float 0.4 cm, 79 samples; while starting: slip 2.9 cm; ended at (442, 0, 94)
+t= 141.343      action stop_f
+t= 141.576      stop_f: foot_l @0.23s
+t= 141.809      stop_f: foot_r @0.47s
+t= 141.926      reset
+t= 143.043      walk_f: foot_r
+t= 143.509      walk_f: foot_l
+t= 143.976      walk_f: foot_r
+t= 144.442      walk_f: foot_l
+t= 144.909      walk_f: foot_r
+t= 145.375      walk_f: foot_l
+t= 145.842      walk_f: foot_r
+t= 146.308      walk_f: foot_l
+t= 146.775      walk_f: foot_r
+t= 146.925  PASS  ramp up: planted feet stay put and on the ground  steady: max slip 4.1 cm, max sink 3.9 cm, max float 1.6 cm, 228 samples; while starting: slip 1.7 cm; ended at (201, 650, 203)
+t= 147.525      reset
+t= 148.641      walk_f: foot_r
+t= 149.108      walk_f: foot_l
+t= 149.574      walk_f: foot_r
+t= 150.041      walk_f: foot_l
+t= 150.507      walk_f: foot_r
+t= 150.974      walk_f: foot_l
+t= 151.440      walk_f: foot_r
+t= 151.907      walk_f: foot_l
+t= 152.374      walk_f: foot_r
+t= 152.524  PASS  ramp down: planted feet stay put and on the ground  steady: max slip 3.5 cm, max sink 2.4 cm, max float 5.8 cm, 228 samples; while starting: slip 1.7 cm; ended at (-411, 650, 94)
+t= 153.123      reset
+t= 154.240      walk_f: foot_r
+t= 154.706      walk_f: foot_l
+t= 155.173      walk_f: foot_r
+t= 155.639      walk_f: foot_l
+t= 156.106      walk_f: foot_r
+t= 156.573      walk_f: foot_l
+t= 157.039      walk_f: foot_r
+t= 157.506      walk_f: foot_l
+t= 157.522  PASS  steps up: planted feet stay put and on the ground  steady: max slip 0.5 cm, max sink 0.1 cm, max float 5.2 cm, 186 samples; while starting: slip 1.7 cm; ended at (201, -620, 194)
+t= 158.122      reset
+t= 159.239      walk_f: foot_r
+t= 159.705      walk_f: foot_l
+t= 160.172      walk_f: foot_r
+t= 160.638      walk_f: foot_l
+t= 161.105      walk_f: foot_r
+t= 161.571      walk_f: foot_l
+t= 162.038      walk_f: foot_r
+t= 162.504      walk_f: foot_l
+t= 162.521  PASS  steps down: planted feet stay put and on the ground  steady: max slip 2.1 cm, max sink 5.3 cm, max float 12.4 cm, 186 samples; while starting: slip 1.7 cm; ended at (-341, -620, 94)
+t= 163.121      reset
+t= 163.621      action Dialogue
+t= 163.637      Dialogue: audio_start @0.02s
+t= 164.087      Dialogue: line_command @0.47s
+t= 166.004      Dialogue: line_confident @2.38s
+t= 166.620  PASS  speech starts its audio once and moves the mouth  [status=none action=dialogue locomotion=idle_relaxed clip=Dialogue]
+t= 168.486      Dialogue: line_concern @4.87s
+t= 171.219      Dialogue: line_alarm @7.60s
+t= 172.685      Dialogue: line_resolve @9.07s
+t= 175.701      Dialogue: line_determined @12.08s
+t= 179.617  PASS  speech ends in control  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 180.617  PASS  ten instances  
+t= 181.233  PASS  LOD0 selectable  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 181.533  PASS  LOD1 selectable  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 181.833  PASS  LOD2 selectable  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t= 182.633  PASS  camera 4 shows LOD0 automatically  LOD0
+t= 183.433  PASS  camera 1 shows LOD0 automatically  LOD0
+t= 184.232  PASS  camera 7 shows LOD1 automatically  LOD1
+t= 185.032  PASS  camera 3 shows LOD2 automatically  LOD2
+t= 185.532  end of script
+t= 185.532  SELFTEST PASSED: 109 checks, 0 failures

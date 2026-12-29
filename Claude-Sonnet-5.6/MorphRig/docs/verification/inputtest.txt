@@ -1,0 +1,504 @@
+t=   0.000  MorphRig input test: simulated key presses through the player controller and clicks on the Slate panel
+t=   1.017      action melee_1
+t=   1.100  PASS  key 1 starts melee  [status=none action=melee locomotion=idle_relaxed clip=melee_1]
+t=   1.350      melee_1: hit_start @0.33s
+t=   1.483      melee_1: hit_end @0.47s
+t=   1.583      melee_1: recovery @0.57s
+t=   1.583      action melee_2
+t=   1.900  PASS  key 1 again chains the combo  [status=none action=melee locomotion=idle_relaxed clip=melee_2]
+t=   1.917      melee_2: hit_start @0.33s
+t=   2.050      melee_2: hit_end @0.47s
+t=   2.150      melee_2: recovery @0.57s
+t=   3.417      reset
+t=   3.917      action channel_start
+t=   4.317      channel_start: channel_begin @0.40s
+t=   4.450      action channel_loop
+t=   5.200  PASS  key F channels  [status=none action=channel locomotion=idle_relaxed clip=channel_loop]
+t=   5.217      action channel_interrupt
+t=   5.233      channel_interrupt: channel_interrupted @0.02s
+t=   5.300  PASS  key X interrupts the channel midway  [status=none action=channel locomotion=idle_relaxed clip=channel_interrupt]
+t=   6.317      reset
+t=   7.067      run_fr: foot_r
+t=   7.400      run_f: foot_l
+t=   7.733      run_f: foot_r
+t=   8.000  PASS  holding W runs  [status=none action=none locomotion=run_f clip=run_f]
+t=   8.067      run_f: foot_l
+t=   8.350      sprint_f: foot_r
+t=   8.633      sprint_f: foot_l
+t=   8.917      sprint_f: foot_r
+t=   9.000  PASS  Shift sprints  [status=none action=none locomotion=sprint_f clip=sprint_f]
+t=   9.300      walk_f: foot_l
+t=   9.767      walk_f: foot_r
+t=   9.800  PASS  Ctrl walks  [status=none action=none locomotion=walk_f clip=walk_f]
+t=   9.883      action turn_l90
+t=  10.250      turn_l90: foot_l @0.37s
+t=  10.483      turn_l90: foot_r @0.60s
+t=  11.017      reset
+t=  11.767      run_br: foot_r
+t=  12.050      run_br: foot_l
+t=  12.333      run_br: foot_r
+t=  12.500  PASS  right mouse aims while moving  [status=none action=none locomotion=run_br clip=run_br]
+t=  12.517      action ranged_fire
+t=  12.600  PASS  left mouse fires while moving  [status=none action=ranged locomotion=run_br clip=ranged_fire]
+t=  12.617      ranged_fire: muzzle @0.10s
+t=  12.617      run_br: foot_l
+t=  12.750      ranged_fire: recovery @0.23s
+t=  13.617      reset
+t=  14.117      action jump_start
+t=  14.250  PASS  key SpaceBar -> jump_start  [status=none action=jump locomotion=idle_relaxed clip=jump_start]
+t=  14.417      jump_start: takeoff @0.38s
+t=  14.550      action jump_air
+t=  15.283      action fall
+t=  15.467      action jump_land
+t=  15.567      jump_land: land @0.10s
+t=  16.467      reset
+t=  16.967      status dash_f
+t=  17.050  PASS  key Q -> dash_f  [status=dash action=none locomotion=idle_relaxed clip=dash_f]
+t=  17.067      dash_f: dash_start @0.10s
+t=  17.300      dash_f: land @0.33s
+t=  17.867      reset
+t=  18.383      status blink_out
+t=  18.467  PASS  key E -> blink_out  [status=blink action=none locomotion=idle_relaxed clip=blink_out]
+t=  18.683      blink_out: blink_teleport @0.30s
+t=  18.717      status blink_in
+t=  18.733      blink_in: blink_appear @0.02s
+t=  18.883      blink_in: blink_settle @0.17s
+t=  19.683      reset
+t=  20.183      action ranged_fire
+t=  20.267  PASS  key Two -> ranged_fire  [status=none action=ranged locomotion=idle_relaxed clip=ranged_fire]
+t=  20.283      ranged_fire: muzzle @0.10s
+t=  20.417      ranged_fire: recovery @0.23s
+t=  20.883      reset
+t=  21.383      action ranged_burst
+t=  21.467  PASS  key Three -> ranged_burst  [status=none action=ranged locomotion=idle_relaxed clip=ranged_burst]
+t=  21.517      ranged_burst: muzzle @0.13s
+t=  21.617      ranged_burst: muzzle @0.23s
+t=  21.717      ranged_burst: muzzle @0.33s
+t=  21.883      ranged_burst: recovery @0.50s
+t=  22.383      reset
+t=  22.883      action reload
+t=  22.966  PASS  key R -> reload  [status=none action=reload locomotion=idle_relaxed clip=reload]
+t=  23.516      reload: cell_out @0.63s
+t=  24.533      reload: cell_in @1.65s
+t=  24.733      reload: cell_seated @1.85s
+t=  24.800      reload: recovery @1.92s
+t=  25.283      reset
+t=  25.783      action cast_directional
+t=  25.866  PASS  key Four -> cast_directional  [status=none action=cast locomotion=idle_relaxed clip=cast_directional]
+t=  26.150      cast_directional: cast_release @0.37s
+t=  26.350      cast_directional: recovery @0.57s
+t=  27.083      reset
+t=  27.583      action cast_ground
+t=  27.666  PASS  key Five -> cast_ground  [status=none action=cast locomotion=idle_relaxed clip=cast_ground]
+t=  28.250      cast_ground: cast_release @0.67s
+t=  28.500      cast_ground: recovery @0.92s
+t=  29.183      reset
+t=  29.683      action cast_self
+t=  29.766  PASS  key Six -> cast_self  [status=none action=cast locomotion=idle_relaxed clip=cast_self]
+t=  30.250      cast_self: cast_release @0.57s
+t=  30.533      cast_self: recovery @0.85s
+t=  31.183      reset
+t=  31.683      action charge_start
+t=  31.766  PASS  key C -> charge_start  [status=none action=charge locomotion=idle_relaxed clip=charge_start]
+t=  31.883      charge_start: charge_begin @0.20s
+t=  32.383      charge_start: charge_ready @0.70s
+t=  32.433      action charge_hold
+t=  33.000      action charge_release
+t=  33.166  PASS  key C again releases the charge  [status=none action=charge locomotion=idle_relaxed clip=charge_release]
+t=  33.300      charge_release: charge_release @0.30s
+t=  33.500      charge_release: recovery @0.50s
+t=  34.083      reset
+t=  34.583      action deploy
+t=  34.666  PASS  key G -> deploy  [status=none action=deploy locomotion=idle_relaxed clip=deploy]
+t=  35.016      deploy: beacon_grab @0.43s
+t=  35.566      deploy: beacon_release @0.98s
+t=  35.566      beacon set down 48 cm ahead, -8 cm right, floor -2 cm
+t=  35.866      deploy: recovery @1.28s
+t=  36.583      reset
+t=  37.083      action uplink_start
+t=  37.166  PASS  key V -> uplink_start  [status=none action=uplink locomotion=idle_relaxed clip=uplink_start]
+t=  37.583      reset
+t=  38.083      status stun_start
+t=  38.150      stun_start: stun_begin @0.07s
+t=  38.166  PASS  key U -> stun_start  [status=stun action=none locomotion=idle_relaxed clip=stun_start]
+t=  38.750      status stun_loop
+t=  41.166      status stun_end
+t=  41.733      stun_end: control_regained @0.57s
+t=  42.483      reset
+t=  42.983      status sleep_start
+t=  43.066  PASS  key O -> sleep_start  [status=sleep action=none locomotion=idle_relaxed clip=sleep_start]
+t=  43.583      reset
+t=  44.083      status knockback
+t=  44.116      knockback: knockback_begin @0.03s
+t=  44.166  PASS  key Semicolon -> knockback  [status=knockback action=none locomotion=walk_b clip=knockback]
+t=  44.249      knockback: foot_r @0.17s
+t=  44.383      knockback: foot_l @0.30s
+t=  44.583      knockback: foot_r @0.50s
+t=  45.383      reset
+t=  45.883      status knockup_start
+t=  45.916      knockup_start: forced_launch @0.03s
+t=  45.966  PASS  key Apostrophe -> knockup_start  [status=knockup action=none locomotion=idle_relaxed clip=knockup_start]
+t=  46.283      status knockup_air
+t=  47.233      status land_heavy
+t=  47.333      land_heavy: land @0.10s
+t=  47.533      land_heavy: body_impact @0.30s
+t=  48.783      reset
+t=  49.283      status knockdown_back
+t=  49.316      knockdown_back: hit_impact @0.03s
+t=  49.366  PASS  key P -> knockdown_back  [status=knockdown action=none locomotion=idle_relaxed clip=knockdown_back]
+t=  49.683      knockdown_back: body_impact @0.40s
+t=  50.066      knockdown_back: body_impact @0.78s
+t=  50.433      status prone_back
+t=  52.049      status getup_back
+t=  52.716      getup_back: sit_up @0.67s
+t=  53.133      getup_back: push_off @1.08s
+t=  53.799      getup_back: control_regained @1.75s
+t=  54.183      reset
+t=  54.683      status knockdown_front
+t=  54.716      knockdown_front: hit_impact @0.03s
+t=  54.766  PASS  key Shift+P -> knockdown_front  [status=knockdown action=none locomotion=idle_relaxed clip=knockdown_front]
+t=  55.049      knockdown_front: body_impact @0.37s
+t=  55.466      knockdown_front: body_impact @0.78s
+t=  55.833      status prone_front
+t=  57.449      status getup_front
+t=  58.116      getup_front: push_off @0.67s
+t=  58.499      getup_front: foot_l @1.05s
+t=  59.133      getup_front: control_regained @1.68s
+t=  59.583      reset
+t=  60.083      status death_front
+t=  60.116      death_front: hit_impact @0.03s
+t=  60.166  PASS  key Z -> death_front  [status=death action=none locomotion=idle_relaxed clip=death_front]
+t=  60.549      death_front: foot_r @0.47s
+t=  61.233      death_front: body_impact @1.15s
+t=  61.499      death_front: body_impact @1.42s
+t=  62.099      death_front: dead @2.02s
+t=  62.233      status dead_front
+t=  62.783      status respawn
+t=  62.799      respawn: respawn_begin @0.02s
+t=  63.049      respawn: reconstruct_pulse @0.27s
+t=  63.066  PASS  key T respawns  [status=respawn action=none locomotion=idle_relaxed clip=respawn]
+t=  63.733      respawn: eyes_open @0.95s
+t=  65.600      respawn: control_regained @2.82s
+t=  66.383      reset
+t=  66.883      action greet
+t=  66.966  PASS  key Seven -> greet  [status=none action=social locomotion=idle_relaxed clip=greet]
+t=  67.283      greet: greet_visible @0.40s
+t=  69.267      reset
+t=  69.767      action victory
+t=  69.850  PASS  key Eight -> victory  [status=none action=social locomotion=idle_relaxed clip=victory]
+t=  70.367      reset
+t=  70.867      action defeat
+t=  70.951  PASS  key Nine -> defeat  [status=none action=social locomotion=idle_relaxed clip=defeat]
+t=  71.401      defeat: defeat_visible @0.53s
+t=  71.467      reset
+t=  71.968      action Dialogue
+t=  71.984      Dialogue: audio_start @0.02s
+t=  72.051  PASS  key Zero -> dialogue  [status=none action=dialogue locomotion=idle_relaxed clip=Dialogue]
+t=  72.434      Dialogue: line_command @0.47s
+t=  72.568      reset
+t=  73.068      hit_f (additive)
+t=  73.101      hit_f: hit_impact @0.03s
+t=  73.651  PASS  key I -> hit_f  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  73.668      hit_b (additive)
+t=  73.701      hit_b: hit_impact @0.03s
+t=  74.251  PASS  key K -> hit_b  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  74.268      hit_l (additive)
+t=  74.301      hit_l: hit_impact @0.03s
+t=  74.852  PASS  key J -> hit_l  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  74.868      hit_r (additive)
+t=  74.902      hit_r: hit_impact @0.03s
+t=  75.452  PASS  key L -> hit_r  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  75.552  PASS  key B roots  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  75.952  PASS  keys [ ] / set silence, disarm, stasis  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  75.968      reset
+t=  76.652  PASS  keys Y and N: team B with outline  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  76.952  PASS  key M changes the material view  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.352  PASS  key . selects LOD0  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.552  PASS  key - lowers the action rate  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.752  PASS  key F1 selects camera 0, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.852  PASS  key F2 selects camera 1, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  77.952  PASS  key F3 selects camera 2, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.052  PASS  key F4 selects camera 3, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.152  PASS  key F5 selects camera 4, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.252  PASS  key F6 selects camera 5, rendering stays lit  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.452  PASS  key F7 shows the skeleton  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.652  PASS  key H shows help  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  78.852  PASS  key Tab hides the panel  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  79.553  PASS  key F10 shows ten instances  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  79.969      reset
+t=  80.453      action channel_start
+t=  80.453  PASS  click channel start / finish [F]  
+t=  80.853      channel_start: channel_begin @0.40s
+t=  80.986      action channel_loop
+t=  81.753      action channel_interrupt
+t=  81.753  PASS  click INTERRUPT / cancel [X]  
+t=  81.770      channel_interrupt: channel_interrupted @0.02s
+t=  81.853  PASS  panel: interrupt a channel midway  [status=none action=channel locomotion=idle_relaxed clip=channel_interrupt]
+t=  82.653  PASS  click forward  
+t=  82.703      action start_f
+t=  82.970      start_f: foot_l @0.27s
+t=  83.337      start_f: foot_r @0.63s
+t=  83.553      action ranged_fire
+t=  83.553  PASS  click shot [2]  
+t=  83.653      ranged_fire: muzzle @0.10s
+t=  83.653  PASS  panel: fire while moving  [status=none action=ranged locomotion=run_f clip=ranged_fire]
+t=  83.653  PASS  click STOP  
+t=  83.737      walk_f: foot_l
+t=  83.787      ranged_fire: recovery @0.23s
+t=  84.354      reset
+t=  84.354  PASS  click RESET character [Enter]  
+t=  84.454  PASS  panel: reset the character  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  84.754      action Dialogue
+t=  84.754  PASS  click PLAY SPEECH SAMPLE [0]  
+t=  84.770      Dialogue: audio_start @0.02s
+t=  85.154  PASS  panel: play the speech sample  [status=none action=dialogue locomotion=idle_relaxed clip=Dialogue]
+t=  85.154      reset
+t=  85.154  PASS  click Face  
+t=  85.454  PASS  click joy  
+t=  85.554  PASS  panel: expression preset  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  85.554  PASS  click PP  
+t=  85.654  PASS  panel: viseme control  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  85.654  PASS  click clear face  
+t=  85.754  PASS  click View  
+t=  86.054  PASS  click top-down [F4]  
+t=  86.154  PASS  click team B  amber / rings  
+t=  86.254  PASS  panel: camera and team buttons  [status=none action=none locomotion=idle_relaxed clip=idle_relaxed]
+t=  86.254  PASS  click team A  cyan / triangle  
+t=  86.354  PASS  click orbit [F1]  
+t=  86.454  PASS  click Browser  
+t=  86.854  PASS  click search: name, loop, pose, upper_body ...  
+t=  87.254      reset
+t=  87.254      preview sleep_start
+t=  87.254  PASS  click sleep_start  
+t=  87.354  PASS  browser: search and select a clip  [status=none action=preview locomotion=idle_relaxed clip=sleep_start]
+t=  87.354      reset
+t=  87.354      preview sleep_loop
+t=  87.404      reset
+t=  87.404      preview sleep_end
+t=  87.454      reset
+t=  87.454      preview death_front
+t=  87.488      death_front: hit_impact @0.03s
+t=  87.504      reset
+t=  87.504      preview death_back
+t=  87.538      death_back: hit_impact @0.03s
+t=  87.554      reset
+t=  87.554      preview dead_front
+t=  87.604      reset
+t=  87.604      preview dead_back
+t=  87.654      reset
+t=  87.654      preview respawn
+t=  87.671      respawn: respawn_begin @0.02s
+t=  87.704      reset
+t=  87.704      preview greet
+t=  87.754      reset
+t=  87.754      preview victory
+t=  87.804      reset
+t=  87.804      preview defeat
+t=  87.854      reset
+t=  87.854      preview Dialogue
+t=  87.871      Dialogue: audio_start @0.02s
+t=  87.904      reset
+t=  87.904      preview aim_down_left
+t=  87.954      reset
+t=  87.954      preview aim_down_center
+t=  88.004      reset
+t=  88.004      preview aim_down_right
+t=  88.054      reset
+t=  88.054      preview aim_level_left
+t=  88.104      reset
+t=  88.104      preview aim_level_center
+t=  88.154      reset
+t=  88.154      preview aim_level_right
+t=  88.204      reset
+t=  88.204      preview aim_up_left
+t=  88.254      reset
+t=  88.254      preview aim_up_center
+t=  88.304      reset
+t=  88.304      preview aim_up_right
+t=  88.354      reset
+t=  88.354      preview walk_f
+t=  88.371      walk_f: foot_l @0.02s
+t=  88.404      reset
+t=  88.404      preview walk_fl
+t=  88.421      walk_fl: foot_l @0.02s
+t=  88.454      reset
+t=  88.454      preview walk_l
+t=  88.471      walk_l: foot_l @0.02s
+t=  88.504      reset
+t=  88.504      preview walk_bl
+t=  88.521      walk_bl: foot_l @0.02s
+t=  88.554      reset
+t=  88.554      preview walk_b
+t=  88.571      walk_b: foot_l @0.02s
+t=  88.604      reset
+t=  88.604      preview walk_br
+t=  88.621      walk_br: foot_l @0.02s
+t=  88.654      reset
+t=  88.654      preview walk_r
+t=  88.671      walk_r: foot_l @0.02s
+t=  88.704      reset
+t=  88.704      preview walk_fr
+t=  88.721      walk_fr: foot_l @0.02s
+t=  88.754      reset
+t=  88.754      preview run_f
+t=  88.771      run_f: foot_l @0.02s
+t=  88.804      reset
+t=  88.804      preview run_fl
+t=  88.821      run_fl: foot_l @0.02s
+t=  88.854      reset
+t=  88.854      preview run_l
+t=  88.871      run_l: foot_l @0.02s
+t=  88.905      reset
+t=  88.905      preview run_bl
+t=  88.921      run_bl: foot_l @0.02s
+t=  88.955      reset
+t=  88.955      preview run_b
+t=  88.971      run_b: foot_l @0.02s
+t=  89.005      reset
+t=  89.005      preview run_br
+t=  89.021      run_br: foot_l @0.02s
+t=  89.055      reset
+t=  89.055      preview run_r
+t=  89.071      run_r: foot_l @0.02s
+t=  89.105      reset
+t=  89.105      preview run_fr
+t=  89.121      run_fr: foot_l @0.02s
+t=  89.155      reset
+t=  89.155      preview sprint_f
+t=  89.171      sprint_f: foot_l @0.02s
+t=  89.205      reset
+t=  89.205      preview idle_relaxed
+t=  89.255      reset
+t=  89.255      preview idle_combat
+t=  89.305      reset
+t=  89.305      preview idle_wounded
+t=  89.355      reset
+t=  89.355      preview start_f
+t=  89.405      reset
+t=  89.405      preview stop_f
+t=  89.455      reset
+t=  89.455      preview turn_l90
+t=  89.505      reset
+t=  89.505      preview turn_r90
+t=  89.555      reset
+t=  89.555      preview pivot_l180
+t=  89.605      reset
+t=  89.605      preview pivot_r180
+t=  89.655      reset
+t=  89.655      preview jump_start
+t=  89.705      reset
+t=  89.705      preview jump_air
+t=  89.755      reset
+t=  89.755      preview jump_land
+t=  89.805      reset
+t=  89.805      preview fall
+t=  89.855      reset
+t=  89.855      preview land_heavy
+t=  89.905      reset
+t=  89.905      preview dash_f
+t=  89.955      reset
+t=  89.955      preview dash_b
+t=  90.005      reset
+t=  90.005      preview dash_l
+t=  90.055      reset
+t=  90.055      preview dash_r
+t=  90.105      reset
+t=  90.105      preview blink_out
+t=  90.155      reset
+t=  90.155      preview blink_in
+t=  90.171      blink_in: blink_appear @0.02s
+t=  90.205      reset
+t=  90.205      preview melee_1
+t=  90.255      reset
+t=  90.255      preview melee_2
+t=  90.305      reset
+t=  90.305      preview melee_3
+t=  90.355      reset
+t=  90.355      preview ranged_fire
+t=  90.405      reset
+t=  90.405      preview ranged_burst
+t=  90.455      reset
+t=  90.455      preview reload
+t=  90.505      reset
+t=  90.505      preview cast_directional
+t=  90.555      reset
+t=  90.555      preview cast_ground
+t=  90.605      reset
+t=  90.605      preview cast_self
+t=  90.655      reset
+t=  90.655      preview channel_start
+t=  90.705      reset
+t=  90.705      preview channel_loop
+t=  90.755      reset
+t=  90.755      preview channel_end
+t=  90.805      reset
+t=  90.805      preview channel_interrupt
+t=  90.822      channel_interrupt: channel_interrupted @0.02s
+t=  90.855      reset
+t=  90.855      preview charge_start
+t=  90.905      reset
+t=  90.905      preview charge_hold
+t=  90.955      reset
+t=  90.955      preview charge_release
+t=  91.005      reset
+t=  91.005      preview charge_cancel
+t=  91.038      charge_cancel: charge_cancelled @0.03s
+t=  91.055      reset
+t=  91.055      preview deploy
+t=  91.105      reset
+t=  91.105      preview uplink_start
+t=  91.155      reset
+t=  91.155      preview uplink_loop
+t=  91.205      reset
+t=  91.205      preview uplink_end
+t=  91.255      reset
+t=  91.255      preview uplink_cancel
+t=  91.288      uplink_cancel: uplink_cancelled @0.03s
+t=  91.305      reset
+t=  91.305      hit_f (additive)
+t=  91.338      hit_f: hit_impact @0.03s
+t=  91.355      reset
+t=  91.355      hit_b (additive)
+t=  91.388      hit_b: hit_impact @0.03s
+t=  91.405      reset
+t=  91.405      hit_l (additive)
+t=  91.438      hit_l: hit_impact @0.03s
+t=  91.455      reset
+t=  91.455      hit_r (additive)
+t=  91.488      hit_r: hit_impact @0.03s
+t=  91.505      reset
+t=  91.505      preview stun_start
+t=  91.555      reset
+t=  91.555      preview stun_loop
+t=  91.605      reset
+t=  91.605      preview stun_end
+t=  91.655      reset
+t=  91.655      preview knockback
+t=  91.688      knockback: knockback_begin @0.03s
+t=  91.705      reset
+t=  91.705      preview knockup_start
+t=  91.738      knockup_start: forced_launch @0.03s
+t=  91.755      reset
+t=  91.755      preview knockup_air
+t=  91.805      reset
+t=  91.805      preview knockdown_front
+t=  91.838      knockdown_front: hit_impact @0.03s
+t=  91.855      reset
+t=  91.855      preview knockdown_back
+t=  91.888      knockdown_back: hit_impact @0.03s
+t=  91.905      reset
+t=  91.905      preview prone_front
+t=  91.955      reset
+t=  91.955      preview prone_back
+t=  92.005      reset
+t=  92.005      preview getup_front
+t=  92.055      reset
+t=  92.055      preview getup_back
+t=  92.105      reset
+t=  92.105      preview sleep_start
+t=  92.155       96 of 96
+t=  92.155  PASS  browser: next steps through all 96 entries  [status=none action=preview locomotion=idle_relaxed clip=sleep_start]
+t=  92.155  PASS  click stop preview  
+t=  92.272      reset
+t=  92.955  end of script
+t=  92.955  SELFTEST PASSED: 83 checks, 0 failures

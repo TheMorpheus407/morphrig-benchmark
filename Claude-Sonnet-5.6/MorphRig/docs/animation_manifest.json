@@ -1,0 +1,8306 @@
+{
+ "project": "MorphRig",
+ "character": "Relay",
+ "fps": 30,
+ "clip_count": 96,
+ "conventions": {
+  "blender": "metres, Z up, character faces -Y, +X is the character's left",
+  "unreal": "centimetres, Z up, mesh faces +Y in component space (actor mesh rotated -90 yaw to face +X)",
+  "aim": "yaw positive = character's right, pitch positive = up",
+  "travel": "nominal_travel rows are [x_m, y_m, yaw_deg] per frame in Blender axes, applied by the host"
+ },
+ "clips": [
+  {
+   "id": "walk_f",
+   "form": "loop",
+   "source_action": "walk_f",
+   "baked_action": "BAKE_walk_f",
+   "exported_file": "export/animations/walk_f.fbx",
+   "face_curve_file": "export/animations/walk_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_f.A_walk_f",
+   "frame_start": 0,
+   "frame_end": 28,
+   "sample_rate": 30,
+   "duration_seconds": 0.9333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      16
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      14,
+      27
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": 0,
+   "notes": "nominal 150 cm/s, direction +0 deg, hips +0 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.05,
+     0.0
+    ],
+    [
+     0.0,
+     -0.1,
+     0.0
+    ],
+    [
+     0.0,
+     -0.15,
+     0.0
+    ],
+    [
+     0.0,
+     -0.2,
+     0.0
+    ],
+    [
+     0.0,
+     -0.25,
+     0.0
+    ],
+    [
+     0.0,
+     -0.3,
+     0.0
+    ],
+    [
+     0.0,
+     -0.35,
+     0.0
+    ],
+    [
+     0.0,
+     -0.4,
+     0.0
+    ],
+    [
+     0.0,
+     -0.45,
+     0.0
+    ],
+    [
+     0.0,
+     -0.5,
+     0.0
+    ],
+    [
+     0.0,
+     -0.55,
+     0.0
+    ],
+    [
+     0.0,
+     -0.6,
+     0.0
+    ],
+    [
+     0.0,
+     -0.65,
+     0.0
+    ],
+    [
+     0.0,
+     -0.7,
+     0.0
+    ],
+    [
+     0.0,
+     -0.75,
+     0.0
+    ],
+    [
+     0.0,
+     -0.8,
+     0.0
+    ],
+    [
+     0.0,
+     -0.85,
+     0.0
+    ],
+    [
+     0.0,
+     -0.9,
+     0.0
+    ],
+    [
+     0.0,
+     -0.95,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.05,
+     0.0
+    ],
+    [
+     0.0,
+     -1.1,
+     0.0
+    ],
+    [
+     0.0,
+     -1.15,
+     0.0
+    ],
+    [
+     0.0,
+     -1.2,
+     0.0
+    ],
+    [
+     0.0,
+     -1.25,
+     0.0
+    ],
+    [
+     0.0,
+     -1.3,
+     0.0
+    ],
+    [
+     0.0,
+     -1.35,
+     0.0
+    ],
+    [
+     0.0,
+     -1.4,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_fl",
+   "form": "loop",
+   "source_action": "walk_fl",
+   "baked_action": "BAKE_walk_fl",
+   "exported_file": "export/animations/walk_fl.fbx",
+   "face_curve_file": "export/animations/walk_fl.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_fl.A_walk_fl",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      13,
+      25
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": 45,
+   "notes": "nominal 150 cm/s, direction +45 deg, hips +25 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.03536,
+     -0.03536,
+     0.0
+    ],
+    [
+     0.07071,
+     -0.07071,
+     0.0
+    ],
+    [
+     0.10607,
+     -0.10607,
+     0.0
+    ],
+    [
+     0.14142,
+     -0.14142,
+     0.0
+    ],
+    [
+     0.17678,
+     -0.17678,
+     0.0
+    ],
+    [
+     0.21213,
+     -0.21213,
+     0.0
+    ],
+    [
+     0.24749,
+     -0.24749,
+     0.0
+    ],
+    [
+     0.28284,
+     -0.28284,
+     0.0
+    ],
+    [
+     0.3182,
+     -0.3182,
+     0.0
+    ],
+    [
+     0.35355,
+     -0.35355,
+     0.0
+    ],
+    [
+     0.38891,
+     -0.38891,
+     0.0
+    ],
+    [
+     0.42426,
+     -0.42426,
+     0.0
+    ],
+    [
+     0.45962,
+     -0.45962,
+     0.0
+    ],
+    [
+     0.49497,
+     -0.49497,
+     0.0
+    ],
+    [
+     0.53033,
+     -0.53033,
+     0.0
+    ],
+    [
+     0.56569,
+     -0.56569,
+     0.0
+    ],
+    [
+     0.60104,
+     -0.60104,
+     0.0
+    ],
+    [
+     0.6364,
+     -0.6364,
+     0.0
+    ],
+    [
+     0.67175,
+     -0.67175,
+     0.0
+    ],
+    [
+     0.70711,
+     -0.70711,
+     0.0
+    ],
+    [
+     0.74246,
+     -0.74246,
+     0.0
+    ],
+    [
+     0.77782,
+     -0.77782,
+     0.0
+    ],
+    [
+     0.81317,
+     -0.81317,
+     0.0
+    ],
+    [
+     0.84853,
+     -0.84853,
+     0.0
+    ],
+    [
+     0.88388,
+     -0.88388,
+     0.0
+    ],
+    [
+     0.91924,
+     -0.91924,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_l",
+   "form": "loop",
+   "source_action": "walk_l",
+   "baked_action": "BAKE_walk_l",
+   "exported_file": "export/animations/walk_l.fbx",
+   "face_curve_file": "export/animations/walk_l.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_l.A_walk_l",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      12
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ],
+     [
+      11,
+      21
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": 90,
+   "notes": "nominal 150 cm/s, direction +90 deg, hips +45 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.05,
+     -0.0,
+     0.0
+    ],
+    [
+     0.1,
+     -0.0,
+     0.0
+    ],
+    [
+     0.15,
+     -0.0,
+     0.0
+    ],
+    [
+     0.2,
+     -0.0,
+     0.0
+    ],
+    [
+     0.25,
+     -0.0,
+     0.0
+    ],
+    [
+     0.3,
+     -0.0,
+     0.0
+    ],
+    [
+     0.35,
+     -0.0,
+     0.0
+    ],
+    [
+     0.4,
+     -0.0,
+     0.0
+    ],
+    [
+     0.45,
+     -0.0,
+     0.0
+    ],
+    [
+     0.5,
+     -0.0,
+     0.0
+    ],
+    [
+     0.55,
+     -0.0,
+     0.0
+    ],
+    [
+     0.6,
+     -0.0,
+     0.0
+    ],
+    [
+     0.65,
+     -0.0,
+     0.0
+    ],
+    [
+     0.7,
+     -0.0,
+     0.0
+    ],
+    [
+     0.75,
+     -0.0,
+     0.0
+    ],
+    [
+     0.8,
+     -0.0,
+     0.0
+    ],
+    [
+     0.85,
+     -0.0,
+     0.0
+    ],
+    [
+     0.9,
+     -0.0,
+     0.0
+    ],
+    [
+     0.95,
+     -0.0,
+     0.0
+    ],
+    [
+     1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     1.05,
+     -0.0,
+     0.0
+    ],
+    [
+     1.1,
+     -0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_bl",
+   "form": "loop",
+   "source_action": "walk_bl",
+   "baked_action": "BAKE_walk_bl",
+   "exported_file": "export/animations/walk_bl.fbx",
+   "face_curve_file": "export/animations/walk_bl.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_bl.A_walk_bl",
+   "frame_start": 0,
+   "frame_end": 24,
+   "sample_rate": 30,
+   "duration_seconds": 0.8,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 12,
+     "time": 0.4,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      13
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ],
+     [
+      12,
+      23
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": 135,
+   "notes": "nominal 150 cm/s, direction +135 deg, hips -35 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.03536,
+     0.03536,
+     0.0
+    ],
+    [
+     0.07071,
+     0.07071,
+     0.0
+    ],
+    [
+     0.10607,
+     0.10607,
+     0.0
+    ],
+    [
+     0.14142,
+     0.14142,
+     0.0
+    ],
+    [
+     0.17678,
+     0.17678,
+     0.0
+    ],
+    [
+     0.21213,
+     0.21213,
+     0.0
+    ],
+    [
+     0.24749,
+     0.24749,
+     0.0
+    ],
+    [
+     0.28284,
+     0.28284,
+     0.0
+    ],
+    [
+     0.3182,
+     0.3182,
+     0.0
+    ],
+    [
+     0.35355,
+     0.35355,
+     0.0
+    ],
+    [
+     0.38891,
+     0.38891,
+     0.0
+    ],
+    [
+     0.42426,
+     0.42426,
+     0.0
+    ],
+    [
+     0.45962,
+     0.45962,
+     0.0
+    ],
+    [
+     0.49497,
+     0.49497,
+     0.0
+    ],
+    [
+     0.53033,
+     0.53033,
+     0.0
+    ],
+    [
+     0.56569,
+     0.56569,
+     0.0
+    ],
+    [
+     0.60104,
+     0.60104,
+     0.0
+    ],
+    [
+     0.6364,
+     0.6364,
+     0.0
+    ],
+    [
+     0.67175,
+     0.67175,
+     0.0
+    ],
+    [
+     0.70711,
+     0.70711,
+     0.0
+    ],
+    [
+     0.74246,
+     0.74246,
+     0.0
+    ],
+    [
+     0.77782,
+     0.77782,
+     0.0
+    ],
+    [
+     0.81317,
+     0.81317,
+     0.0
+    ],
+    [
+     0.84853,
+     0.84853,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_b",
+   "form": "loop",
+   "source_action": "walk_b",
+   "baked_action": "BAKE_walk_b",
+   "exported_file": "export/animations/walk_b.fbx",
+   "face_curve_file": "export/animations/walk_b.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_b.A_walk_b",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      13,
+      25
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": 180,
+   "notes": "nominal 150 cm/s, direction +180 deg, hips +0 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.05,
+     0.0
+    ],
+    [
+     0.0,
+     0.1,
+     0.0
+    ],
+    [
+     0.0,
+     0.15,
+     0.0
+    ],
+    [
+     0.0,
+     0.2,
+     0.0
+    ],
+    [
+     0.0,
+     0.25,
+     0.0
+    ],
+    [
+     0.0,
+     0.3,
+     0.0
+    ],
+    [
+     0.0,
+     0.35,
+     0.0
+    ],
+    [
+     0.0,
+     0.4,
+     0.0
+    ],
+    [
+     0.0,
+     0.45,
+     0.0
+    ],
+    [
+     0.0,
+     0.5,
+     0.0
+    ],
+    [
+     0.0,
+     0.55,
+     0.0
+    ],
+    [
+     0.0,
+     0.6,
+     0.0
+    ],
+    [
+     0.0,
+     0.65,
+     0.0
+    ],
+    [
+     0.0,
+     0.7,
+     0.0
+    ],
+    [
+     0.0,
+     0.75,
+     0.0
+    ],
+    [
+     0.0,
+     0.8,
+     0.0
+    ],
+    [
+     0.0,
+     0.85,
+     0.0
+    ],
+    [
+     0.0,
+     0.9,
+     0.0
+    ],
+    [
+     0.0,
+     0.95,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.05,
+     0.0
+    ],
+    [
+     0.0,
+     1.1,
+     0.0
+    ],
+    [
+     0.0,
+     1.15,
+     0.0
+    ],
+    [
+     0.0,
+     1.2,
+     0.0
+    ],
+    [
+     0.0,
+     1.25,
+     0.0
+    ],
+    [
+     0.0,
+     1.3,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_br",
+   "form": "loop",
+   "source_action": "walk_br",
+   "baked_action": "BAKE_walk_br",
+   "exported_file": "export/animations/walk_br.fbx",
+   "face_curve_file": "export/animations/walk_br.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_br.A_walk_br",
+   "frame_start": 0,
+   "frame_end": 24,
+   "sample_rate": 30,
+   "duration_seconds": 0.8,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 12,
+     "time": 0.4,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      13
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ],
+     [
+      12,
+      23
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": -135,
+   "notes": "nominal 150 cm/s, direction -135 deg, hips +35 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.03536,
+     0.03536,
+     0.0
+    ],
+    [
+     -0.07071,
+     0.07071,
+     0.0
+    ],
+    [
+     -0.10607,
+     0.10607,
+     0.0
+    ],
+    [
+     -0.14142,
+     0.14142,
+     0.0
+    ],
+    [
+     -0.17678,
+     0.17678,
+     0.0
+    ],
+    [
+     -0.21213,
+     0.21213,
+     0.0
+    ],
+    [
+     -0.24749,
+     0.24749,
+     0.0
+    ],
+    [
+     -0.28284,
+     0.28284,
+     0.0
+    ],
+    [
+     -0.3182,
+     0.3182,
+     0.0
+    ],
+    [
+     -0.35355,
+     0.35355,
+     0.0
+    ],
+    [
+     -0.38891,
+     0.38891,
+     0.0
+    ],
+    [
+     -0.42426,
+     0.42426,
+     0.0
+    ],
+    [
+     -0.45962,
+     0.45962,
+     0.0
+    ],
+    [
+     -0.49497,
+     0.49497,
+     0.0
+    ],
+    [
+     -0.53033,
+     0.53033,
+     0.0
+    ],
+    [
+     -0.56569,
+     0.56569,
+     0.0
+    ],
+    [
+     -0.60104,
+     0.60104,
+     0.0
+    ],
+    [
+     -0.6364,
+     0.6364,
+     0.0
+    ],
+    [
+     -0.67175,
+     0.67175,
+     0.0
+    ],
+    [
+     -0.70711,
+     0.70711,
+     0.0
+    ],
+    [
+     -0.74246,
+     0.74246,
+     0.0
+    ],
+    [
+     -0.77782,
+     0.77782,
+     0.0
+    ],
+    [
+     -0.81317,
+     0.81317,
+     0.0
+    ],
+    [
+     -0.84853,
+     0.84853,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_r",
+   "form": "loop",
+   "source_action": "walk_r",
+   "baked_action": "BAKE_walk_r",
+   "exported_file": "export/animations/walk_r.fbx",
+   "face_curve_file": "export/animations/walk_r.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_r.A_walk_r",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      12
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ],
+     [
+      11,
+      21
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": -90,
+   "notes": "nominal 150 cm/s, direction -90 deg, hips -45 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.05,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.1,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.15,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.2,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.25,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.3,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.35,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.4,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.45,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.5,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.55,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.6,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.65,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.7,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.75,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.8,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.85,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.9,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.95,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.05,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.1,
+     -0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "walk_fr",
+   "form": "loop",
+   "source_action": "walk_fr",
+   "baked_action": "BAKE_walk_fr",
+   "exported_file": "export/animations/walk_fr.fbx",
+   "face_curve_file": "export/animations/walk_fr.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_walk_fr.A_walk_fr",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      13,
+      25
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 150.0,
+   "travel_direction_deg": -45,
+   "notes": "nominal 150 cm/s, direction -45 deg, hips -25 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.03536,
+     -0.03536,
+     0.0
+    ],
+    [
+     -0.07071,
+     -0.07071,
+     0.0
+    ],
+    [
+     -0.10607,
+     -0.10607,
+     0.0
+    ],
+    [
+     -0.14142,
+     -0.14142,
+     0.0
+    ],
+    [
+     -0.17678,
+     -0.17678,
+     0.0
+    ],
+    [
+     -0.21213,
+     -0.21213,
+     0.0
+    ],
+    [
+     -0.24749,
+     -0.24749,
+     0.0
+    ],
+    [
+     -0.28284,
+     -0.28284,
+     0.0
+    ],
+    [
+     -0.3182,
+     -0.3182,
+     0.0
+    ],
+    [
+     -0.35355,
+     -0.35355,
+     0.0
+    ],
+    [
+     -0.38891,
+     -0.38891,
+     0.0
+    ],
+    [
+     -0.42426,
+     -0.42426,
+     0.0
+    ],
+    [
+     -0.45962,
+     -0.45962,
+     0.0
+    ],
+    [
+     -0.49497,
+     -0.49497,
+     0.0
+    ],
+    [
+     -0.53033,
+     -0.53033,
+     0.0
+    ],
+    [
+     -0.56569,
+     -0.56569,
+     0.0
+    ],
+    [
+     -0.60104,
+     -0.60104,
+     0.0
+    ],
+    [
+     -0.6364,
+     -0.6364,
+     0.0
+    ],
+    [
+     -0.67175,
+     -0.67175,
+     0.0
+    ],
+    [
+     -0.70711,
+     -0.70711,
+     0.0
+    ],
+    [
+     -0.74246,
+     -0.74246,
+     0.0
+    ],
+    [
+     -0.77782,
+     -0.77782,
+     0.0
+    ],
+    [
+     -0.81317,
+     -0.81317,
+     0.0
+    ],
+    [
+     -0.84853,
+     -0.84853,
+     0.0
+    ],
+    [
+     -0.88388,
+     -0.88388,
+     0.0
+    ],
+    [
+     -0.91924,
+     -0.91924,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_f",
+   "form": "loop",
+   "source_action": "run_f",
+   "baked_action": "BAKE_run_f",
+   "exported_file": "export/animations/run_f.fbx",
+   "face_curve_file": "export/animations/run_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_f.A_run_f",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      6
+     ]
+    ],
+    "r": [
+     [
+      10,
+      16
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0,
+   "notes": "nominal 400 cm/s, direction +0 deg, hips +0 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.13333,
+     0.0
+    ],
+    [
+     0.0,
+     -0.26667,
+     0.0
+    ],
+    [
+     0.0,
+     -0.4,
+     0.0
+    ],
+    [
+     0.0,
+     -0.53333,
+     0.0
+    ],
+    [
+     0.0,
+     -0.66667,
+     0.0
+    ],
+    [
+     0.0,
+     -0.8,
+     0.0
+    ],
+    [
+     0.0,
+     -0.93333,
+     0.0
+    ],
+    [
+     0.0,
+     -1.06667,
+     0.0
+    ],
+    [
+     0.0,
+     -1.2,
+     0.0
+    ],
+    [
+     0.0,
+     -1.33333,
+     0.0
+    ],
+    [
+     0.0,
+     -1.46667,
+     0.0
+    ],
+    [
+     0.0,
+     -1.6,
+     0.0
+    ],
+    [
+     0.0,
+     -1.73333,
+     0.0
+    ],
+    [
+     0.0,
+     -1.86667,
+     0.0
+    ],
+    [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    [
+     0.0,
+     -2.13333,
+     0.0
+    ],
+    [
+     0.0,
+     -2.26667,
+     0.0
+    ],
+    [
+     0.0,
+     -2.4,
+     0.0
+    ],
+    [
+     0.0,
+     -2.53333,
+     0.0
+    ],
+    [
+     0.0,
+     -2.66667,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_fl",
+   "form": "loop",
+   "source_action": "run_fl",
+   "baked_action": "BAKE_run_fl",
+   "exported_file": "export/animations/run_fl.fbx",
+   "face_curve_file": "export/animations/run_fl.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_fl.A_run_fl",
+   "frame_start": 0,
+   "frame_end": 19,
+   "sample_rate": 30,
+   "duration_seconds": 0.6333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      6
+     ]
+    ],
+    "r": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 45,
+   "notes": "nominal 400 cm/s, direction +45 deg, hips +25 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.09428,
+     -0.09428,
+     0.0
+    ],
+    [
+     0.18856,
+     -0.18856,
+     0.0
+    ],
+    [
+     0.28284,
+     -0.28284,
+     0.0
+    ],
+    [
+     0.37712,
+     -0.37712,
+     0.0
+    ],
+    [
+     0.4714,
+     -0.4714,
+     0.0
+    ],
+    [
+     0.56569,
+     -0.56569,
+     0.0
+    ],
+    [
+     0.65997,
+     -0.65997,
+     0.0
+    ],
+    [
+     0.75425,
+     -0.75425,
+     0.0
+    ],
+    [
+     0.84853,
+     -0.84853,
+     0.0
+    ],
+    [
+     0.94281,
+     -0.94281,
+     0.0
+    ],
+    [
+     1.03709,
+     -1.03709,
+     0.0
+    ],
+    [
+     1.13137,
+     -1.13137,
+     0.0
+    ],
+    [
+     1.22565,
+     -1.22565,
+     0.0
+    ],
+    [
+     1.31993,
+     -1.31993,
+     0.0
+    ],
+    [
+     1.41421,
+     -1.41421,
+     0.0
+    ],
+    [
+     1.50849,
+     -1.50849,
+     0.0
+    ],
+    [
+     1.60278,
+     -1.60278,
+     0.0
+    ],
+    [
+     1.69706,
+     -1.69706,
+     0.0
+    ],
+    [
+     1.79134,
+     -1.79134,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_l",
+   "form": "loop",
+   "source_action": "run_l",
+   "baked_action": "BAKE_run_l",
+   "exported_file": "export/animations/run_l.fbx",
+   "face_curve_file": "export/animations/run_l.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_l.A_run_l",
+   "frame_start": 0,
+   "frame_end": 18,
+   "sample_rate": 30,
+   "duration_seconds": 0.6,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ]
+    ],
+    "r": [
+     [
+      9,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 90,
+   "notes": "nominal 400 cm/s, direction +90 deg, hips +45 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.13333,
+     -0.0,
+     0.0
+    ],
+    [
+     0.26667,
+     -0.0,
+     0.0
+    ],
+    [
+     0.4,
+     -0.0,
+     0.0
+    ],
+    [
+     0.53333,
+     -0.0,
+     0.0
+    ],
+    [
+     0.66667,
+     -0.0,
+     0.0
+    ],
+    [
+     0.8,
+     -0.0,
+     0.0
+    ],
+    [
+     0.93333,
+     -0.0,
+     0.0
+    ],
+    [
+     1.06667,
+     -0.0,
+     0.0
+    ],
+    [
+     1.2,
+     -0.0,
+     0.0
+    ],
+    [
+     1.33333,
+     -0.0,
+     0.0
+    ],
+    [
+     1.46667,
+     -0.0,
+     0.0
+    ],
+    [
+     1.6,
+     -0.0,
+     0.0
+    ],
+    [
+     1.73333,
+     -0.0,
+     0.0
+    ],
+    [
+     1.86667,
+     -0.0,
+     0.0
+    ],
+    [
+     2.0,
+     -0.0,
+     0.0
+    ],
+    [
+     2.13333,
+     -0.0,
+     0.0
+    ],
+    [
+     2.26667,
+     -0.0,
+     0.0
+    ],
+    [
+     2.4,
+     -0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_bl",
+   "form": "loop",
+   "source_action": "run_bl",
+   "baked_action": "BAKE_run_bl",
+   "exported_file": "export/animations/run_bl.fbx",
+   "face_curve_file": "export/animations/run_bl.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_bl.A_run_bl",
+   "frame_start": 0,
+   "frame_end": 18,
+   "sample_rate": 30,
+   "duration_seconds": 0.6,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ]
+    ],
+    "r": [
+     [
+      9,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 135,
+   "notes": "nominal 400 cm/s, direction +135 deg, hips -35 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.09428,
+     0.09428,
+     0.0
+    ],
+    [
+     0.18856,
+     0.18856,
+     0.0
+    ],
+    [
+     0.28284,
+     0.28284,
+     0.0
+    ],
+    [
+     0.37712,
+     0.37712,
+     0.0
+    ],
+    [
+     0.4714,
+     0.4714,
+     0.0
+    ],
+    [
+     0.56569,
+     0.56569,
+     0.0
+    ],
+    [
+     0.65997,
+     0.65997,
+     0.0
+    ],
+    [
+     0.75425,
+     0.75425,
+     0.0
+    ],
+    [
+     0.84853,
+     0.84853,
+     0.0
+    ],
+    [
+     0.94281,
+     0.94281,
+     0.0
+    ],
+    [
+     1.03709,
+     1.03709,
+     0.0
+    ],
+    [
+     1.13137,
+     1.13137,
+     0.0
+    ],
+    [
+     1.22565,
+     1.22565,
+     0.0
+    ],
+    [
+     1.31993,
+     1.31993,
+     0.0
+    ],
+    [
+     1.41421,
+     1.41421,
+     0.0
+    ],
+    [
+     1.50849,
+     1.50849,
+     0.0
+    ],
+    [
+     1.60278,
+     1.60278,
+     0.0
+    ],
+    [
+     1.69706,
+     1.69706,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_b",
+   "form": "loop",
+   "source_action": "run_b",
+   "baked_action": "BAKE_run_b",
+   "exported_file": "export/animations/run_b.fbx",
+   "face_curve_file": "export/animations/run_b.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_b.A_run_b",
+   "frame_start": 0,
+   "frame_end": 19,
+   "sample_rate": 30,
+   "duration_seconds": 0.6333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ]
+    ],
+    "r": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 180,
+   "notes": "nominal 400 cm/s, direction +180 deg, hips +0 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.13333,
+     0.0
+    ],
+    [
+     0.0,
+     0.26667,
+     0.0
+    ],
+    [
+     0.0,
+     0.4,
+     0.0
+    ],
+    [
+     0.0,
+     0.53333,
+     0.0
+    ],
+    [
+     0.0,
+     0.66667,
+     0.0
+    ],
+    [
+     0.0,
+     0.8,
+     0.0
+    ],
+    [
+     0.0,
+     0.93333,
+     0.0
+    ],
+    [
+     0.0,
+     1.06667,
+     0.0
+    ],
+    [
+     0.0,
+     1.2,
+     0.0
+    ],
+    [
+     0.0,
+     1.33333,
+     0.0
+    ],
+    [
+     0.0,
+     1.46667,
+     0.0
+    ],
+    [
+     0.0,
+     1.6,
+     0.0
+    ],
+    [
+     0.0,
+     1.73333,
+     0.0
+    ],
+    [
+     0.0,
+     1.86667,
+     0.0
+    ],
+    [
+     0.0,
+     2.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.13333,
+     0.0
+    ],
+    [
+     0.0,
+     2.26667,
+     0.0
+    ],
+    [
+     0.0,
+     2.4,
+     0.0
+    ],
+    [
+     0.0,
+     2.53333,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_br",
+   "form": "loop",
+   "source_action": "run_br",
+   "baked_action": "BAKE_run_br",
+   "exported_file": "export/animations/run_br.fbx",
+   "face_curve_file": "export/animations/run_br.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_br.A_run_br",
+   "frame_start": 0,
+   "frame_end": 18,
+   "sample_rate": 30,
+   "duration_seconds": 0.6,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ]
+    ],
+    "r": [
+     [
+      9,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": -135,
+   "notes": "nominal 400 cm/s, direction -135 deg, hips +35 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.09428,
+     0.09428,
+     0.0
+    ],
+    [
+     -0.18856,
+     0.18856,
+     0.0
+    ],
+    [
+     -0.28284,
+     0.28284,
+     0.0
+    ],
+    [
+     -0.37712,
+     0.37712,
+     0.0
+    ],
+    [
+     -0.4714,
+     0.4714,
+     0.0
+    ],
+    [
+     -0.56569,
+     0.56569,
+     0.0
+    ],
+    [
+     -0.65997,
+     0.65997,
+     0.0
+    ],
+    [
+     -0.75425,
+     0.75425,
+     0.0
+    ],
+    [
+     -0.84853,
+     0.84853,
+     0.0
+    ],
+    [
+     -0.94281,
+     0.94281,
+     0.0
+    ],
+    [
+     -1.03709,
+     1.03709,
+     0.0
+    ],
+    [
+     -1.13137,
+     1.13137,
+     0.0
+    ],
+    [
+     -1.22565,
+     1.22565,
+     0.0
+    ],
+    [
+     -1.31993,
+     1.31993,
+     0.0
+    ],
+    [
+     -1.41421,
+     1.41421,
+     0.0
+    ],
+    [
+     -1.50849,
+     1.50849,
+     0.0
+    ],
+    [
+     -1.60278,
+     1.60278,
+     0.0
+    ],
+    [
+     -1.69706,
+     1.69706,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_r",
+   "form": "loop",
+   "source_action": "run_r",
+   "baked_action": "BAKE_run_r",
+   "exported_file": "export/animations/run_r.fbx",
+   "face_curve_file": "export/animations/run_r.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_r.A_run_r",
+   "frame_start": 0,
+   "frame_end": 18,
+   "sample_rate": 30,
+   "duration_seconds": 0.6,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ]
+    ],
+    "r": [
+     [
+      9,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": -90,
+   "notes": "nominal 400 cm/s, direction -90 deg, hips -45 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.13333,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.26667,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.4,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.53333,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.66667,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.8,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.93333,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.06667,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.2,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.33333,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.46667,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.6,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.73333,
+     -0.0,
+     0.0
+    ],
+    [
+     -1.86667,
+     -0.0,
+     0.0
+    ],
+    [
+     -2.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -2.13333,
+     -0.0,
+     0.0
+    ],
+    [
+     -2.26667,
+     -0.0,
+     0.0
+    ],
+    [
+     -2.4,
+     -0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "run_fr",
+   "form": "loop",
+   "source_action": "run_fr",
+   "baked_action": "BAKE_run_fr",
+   "exported_file": "export/animations/run_fr.fbx",
+   "face_curve_file": "export/animations/run_fr.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_run_fr.A_run_fr",
+   "frame_start": 0,
+   "frame_end": 19,
+   "sample_rate": 30,
+   "duration_seconds": 0.6333,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      6
+     ]
+    ],
+    "r": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": -45,
+   "notes": "nominal 400 cm/s, direction -45 deg, hips -25 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.09428,
+     -0.09428,
+     0.0
+    ],
+    [
+     -0.18856,
+     -0.18856,
+     0.0
+    ],
+    [
+     -0.28284,
+     -0.28284,
+     0.0
+    ],
+    [
+     -0.37712,
+     -0.37712,
+     0.0
+    ],
+    [
+     -0.4714,
+     -0.4714,
+     0.0
+    ],
+    [
+     -0.56569,
+     -0.56569,
+     0.0
+    ],
+    [
+     -0.65997,
+     -0.65997,
+     0.0
+    ],
+    [
+     -0.75425,
+     -0.75425,
+     0.0
+    ],
+    [
+     -0.84853,
+     -0.84853,
+     0.0
+    ],
+    [
+     -0.94281,
+     -0.94281,
+     0.0
+    ],
+    [
+     -1.03709,
+     -1.03709,
+     0.0
+    ],
+    [
+     -1.13137,
+     -1.13137,
+     0.0
+    ],
+    [
+     -1.22565,
+     -1.22565,
+     0.0
+    ],
+    [
+     -1.31993,
+     -1.31993,
+     0.0
+    ],
+    [
+     -1.41421,
+     -1.41421,
+     0.0
+    ],
+    [
+     -1.50849,
+     -1.50849,
+     0.0
+    ],
+    [
+     -1.60278,
+     -1.60278,
+     0.0
+    ],
+    [
+     -1.69706,
+     -1.69706,
+     0.0
+    ],
+    [
+     -1.79134,
+     -1.79134,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "sprint_f",
+   "form": "loop",
+   "source_action": "sprint_f",
+   "baked_action": "BAKE_sprint_f",
+   "exported_file": "export/animations/sprint_f.fbx",
+   "face_curve_file": "export/animations/sprint_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_sprint_f.A_sprint_f",
+   "frame_start": 0,
+   "frame_end": 17,
+   "sample_rate": 30,
+   "duration_seconds": 0.5667,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "foot_l"
+    },
+    {
+     "frame": 8,
+     "time": 0.2667,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      4
+     ]
+    ],
+    "r": [
+     [
+      9,
+      12
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 650.0,
+   "travel_direction_deg": 0,
+   "notes": "nominal 650 cm/s, direction +0 deg, hips +0 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "mouthWide",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.21667,
+     0.0
+    ],
+    [
+     0.0,
+     -0.43333,
+     0.0
+    ],
+    [
+     0.0,
+     -0.65,
+     0.0
+    ],
+    [
+     0.0,
+     -0.86667,
+     0.0
+    ],
+    [
+     0.0,
+     -1.08333,
+     0.0
+    ],
+    [
+     0.0,
+     -1.3,
+     0.0
+    ],
+    [
+     0.0,
+     -1.51667,
+     0.0
+    ],
+    [
+     0.0,
+     -1.73333,
+     0.0
+    ],
+    [
+     0.0,
+     -1.95,
+     0.0
+    ],
+    [
+     0.0,
+     -2.16667,
+     0.0
+    ],
+    [
+     0.0,
+     -2.38333,
+     0.0
+    ],
+    [
+     0.0,
+     -2.6,
+     0.0
+    ],
+    [
+     0.0,
+     -2.81667,
+     0.0
+    ],
+    [
+     0.0,
+     -3.03333,
+     0.0
+    ],
+    [
+     0.0,
+     -3.25,
+     0.0
+    ],
+    [
+     0.0,
+     -3.46667,
+     0.0
+    ],
+    [
+     0.0,
+     -3.68333,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "idle_relaxed",
+   "form": "loop",
+   "source_action": "idle_relaxed",
+   "baked_action": "BAKE_idle_relaxed",
+   "exported_file": "export/animations/idle_relaxed.fbx",
+   "face_curve_file": "export/animations/idle_relaxed.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_idle_relaxed.A_idle_relaxed",
+   "frame_start": 0,
+   "frame_end": 96,
+   "sample_rate": 30,
+   "duration_seconds": 3.2,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      96
+     ]
+    ],
+    "r": [
+     [
+      0,
+      96
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "lidDown_L",
+    "lidDown_R",
+    "lidUp_L",
+    "lidUp_R"
+   ]
+  },
+  {
+   "id": "idle_combat",
+   "form": "loop",
+   "source_action": "idle_combat",
+   "baked_action": "BAKE_idle_combat",
+   "exported_file": "export/animations/idle_combat.fbx",
+   "face_curve_file": "export/animations/idle_combat.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_idle_combat.A_idle_combat",
+   "frame_start": 0,
+   "frame_end": 75,
+   "sample_rate": 30,
+   "duration_seconds": 2.5,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      75
+     ]
+    ],
+    "r": [
+     [
+      0,
+      75
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "idle_wounded",
+   "form": "loop",
+   "source_action": "idle_wounded",
+   "baked_action": "BAKE_idle_wounded",
+   "exported_file": "export/animations/idle_wounded.fbx",
+   "face_curve_file": "export/animations/idle_wounded.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_idle_wounded.A_idle_wounded",
+   "frame_start": 0,
+   "frame_end": 90,
+   "sample_rate": 30,
+   "duration_seconds": 3.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      90
+     ]
+    ],
+    "r": [
+     [
+      0,
+      90
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "start_f",
+   "form": "one_shot",
+   "source_action": "start_f",
+   "baked_action": "BAKE_start_f",
+   "exported_file": "export/animations/start_f.fbx",
+   "face_curve_file": "export/animations/start_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_start_f.A_start_f",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "idle",
+   "exit_state": "run_f phase 0.5",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 8,
+     "time": 0.2667,
+     "name": "foot_l"
+    },
+    {
+     "frame": 19,
+     "time": 0.6333,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      3
+     ],
+     [
+      8,
+      14
+     ]
+    ],
+    "r": [
+     [
+      0,
+      9
+     ],
+     [
+      19,
+      20
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host accelerates 0 -> 400 cm/s (smoothstep); ends on run_f phase 0.5",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.00027,
+     0.0
+    ],
+    [
+     0.0,
+     -0.00263,
+     0.0
+    ],
+    [
+     0.0,
+     -0.00895,
+     0.0
+    ],
+    [
+     0.0,
+     -0.02086,
+     0.0
+    ],
+    [
+     0.0,
+     -0.03975,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0668,
+     0.0
+    ],
+    [
+     0.0,
+     -0.10294,
+     0.0
+    ],
+    [
+     0.0,
+     -0.14887,
+     0.0
+    ],
+    [
+     0.0,
+     -0.20504,
+     0.0
+    ],
+    [
+     0.0,
+     -0.27171,
+     0.0
+    ],
+    [
+     0.0,
+     -0.34887,
+     0.0
+    ],
+    [
+     0.0,
+     -0.43627,
+     0.0
+    ],
+    [
+     0.0,
+     -0.53347,
+     0.0
+    ],
+    [
+     0.0,
+     -0.63975,
+     0.0
+    ],
+    [
+     0.0,
+     -0.75419,
+     0.0
+    ],
+    [
+     0.0,
+     -0.87562,
+     0.0
+    ],
+    [
+     0.0,
+     -1.00263,
+     0.0
+    ],
+    [
+     0.0,
+     -1.13361,
+     0.0
+    ],
+    [
+     0.0,
+     -1.26667,
+     0.0
+    ],
+    [
+     0.0,
+     -1.4,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "stop_f",
+   "form": "one_shot",
+   "source_action": "stop_f",
+   "baked_action": "BAKE_stop_f",
+   "exported_file": "export/animations/stop_f.fbx",
+   "face_curve_file": "export/animations/stop_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_stop_f.A_stop_f",
+   "frame_start": 0,
+   "frame_end": 24,
+   "sample_rate": 30,
+   "duration_seconds": 0.8,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "run_f phase 0.5",
+   "exit_state": "idle_combat",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 7,
+     "time": 0.2333,
+     "name": "foot_l"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      7,
+      24
+     ]
+    ],
+    "r": [
+     [
+      0,
+      6
+     ],
+     [
+      14,
+      24
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host decelerates 400 -> 0 cm/s (1 - smoothstep over 0.5 s); ends in the combat stance",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.1329,
+     0.0
+    ],
+    [
+     0.0,
+     -0.2625,
+     0.0
+    ],
+    [
+     0.0,
+     -0.38596,
+     0.0
+    ],
+    [
+     0.0,
+     -0.5009,
+     0.0
+    ],
+    [
+     0.0,
+     -0.60543,
+     0.0
+    ],
+    [
+     0.0,
+     -0.69813,
+     0.0
+    ],
+    [
+     0.0,
+     -0.77805,
+     0.0
+    ],
+    [
+     0.0,
+     -0.84472,
+     0.0
+    ],
+    [
+     0.0,
+     -0.89813,
+     0.0
+    ],
+    [
+     0.0,
+     -0.93877,
+     0.0
+    ],
+    [
+     0.0,
+     -0.96757,
+     0.0
+    ],
+    [
+     0.0,
+     -0.98596,
+     0.0
+    ],
+    [
+     0.0,
+     -0.99583,
+     0.0
+    ],
+    [
+     0.0,
+     -0.99957,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "turn_l90",
+   "form": "one_shot",
+   "source_action": "turn_l90",
+   "baked_action": "BAKE_turn_l90",
+   "exported_file": "export/animations/turn_l90.fbx",
+   "face_curve_file": "export/animations/turn_l90.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_turn_l90.A_turn_l90",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "idle",
+   "exit_state": "idle",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "foot_l"
+    },
+    {
+     "frame": 18,
+     "time": 0.6,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      3
+     ],
+     [
+      11,
+      22
+     ]
+    ],
+    "r": [
+     [
+      0,
+      10
+     ],
+     [
+      18,
+      22
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host yaws +90 deg following smoothstep(frames 2..18); feet stay planted in the world",
+   "morph_curves": [],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.01074
+    ],
+    [
+     0.0,
+     0.0,
+     3.86719
+    ],
+    [
+     0.0,
+     0.0,
+     8.30566
+    ],
+    [
+     0.0,
+     0.0,
+     14.0625
+    ],
+    [
+     0.0,
+     0.0,
+     20.87402
+    ],
+    [
+     0.0,
+     0.0,
+     28.47656
+    ],
+    [
+     0.0,
+     0.0,
+     36.60645
+    ],
+    [
+     0.0,
+     0.0,
+     45.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.39355
+    ],
+    [
+     0.0,
+     0.0,
+     61.52344
+    ],
+    [
+     0.0,
+     0.0,
+     69.12598
+    ],
+    [
+     0.0,
+     0.0,
+     75.9375
+    ],
+    [
+     0.0,
+     0.0,
+     81.69434
+    ],
+    [
+     0.0,
+     0.0,
+     86.13281
+    ],
+    [
+     0.0,
+     0.0,
+     88.98926
+    ],
+    [
+     0.0,
+     0.0,
+     90.0
+    ],
+    [
+     0.0,
+     0.0,
+     90.0
+    ],
+    [
+     0.0,
+     0.0,
+     90.0
+    ],
+    [
+     0.0,
+     0.0,
+     90.0
+    ],
+    [
+     0.0,
+     0.0,
+     90.0
+    ]
+   ]
+  },
+  {
+   "id": "turn_r90",
+   "form": "one_shot",
+   "source_action": "turn_r90",
+   "baked_action": "BAKE_turn_r90",
+   "exported_file": "export/animations/turn_r90.fbx",
+   "face_curve_file": "export/animations/turn_r90.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_turn_r90.A_turn_r90",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "idle",
+   "exit_state": "idle",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "foot_r"
+    },
+    {
+     "frame": 18,
+     "time": 0.6,
+     "name": "foot_l"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      10
+     ],
+     [
+      18,
+      22
+     ]
+    ],
+    "r": [
+     [
+      0,
+      3
+     ],
+     [
+      11,
+      22
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host yaws -90 deg following smoothstep(frames 2..18); feet stay planted in the world",
+   "morph_curves": [
+    "blink_L",
+    "blink_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.01074
+    ],
+    [
+     0.0,
+     0.0,
+     -3.86719
+    ],
+    [
+     0.0,
+     0.0,
+     -8.30566
+    ],
+    [
+     0.0,
+     0.0,
+     -14.0625
+    ],
+    [
+     0.0,
+     0.0,
+     -20.87402
+    ],
+    [
+     0.0,
+     0.0,
+     -28.47656
+    ],
+    [
+     0.0,
+     0.0,
+     -36.60645
+    ],
+    [
+     0.0,
+     0.0,
+     -45.0
+    ],
+    [
+     0.0,
+     0.0,
+     -53.39355
+    ],
+    [
+     0.0,
+     0.0,
+     -61.52344
+    ],
+    [
+     0.0,
+     0.0,
+     -69.12598
+    ],
+    [
+     0.0,
+     0.0,
+     -75.9375
+    ],
+    [
+     0.0,
+     0.0,
+     -81.69434
+    ],
+    [
+     0.0,
+     0.0,
+     -86.13281
+    ],
+    [
+     0.0,
+     0.0,
+     -88.98926
+    ],
+    [
+     0.0,
+     0.0,
+     -90.0
+    ],
+    [
+     0.0,
+     0.0,
+     -90.0
+    ],
+    [
+     0.0,
+     0.0,
+     -90.0
+    ],
+    [
+     0.0,
+     0.0,
+     -90.0
+    ],
+    [
+     0.0,
+     0.0,
+     -90.0
+    ]
+   ]
+  },
+  {
+   "id": "pivot_l180",
+   "form": "one_shot",
+   "source_action": "pivot_l180",
+   "baked_action": "BAKE_pivot_l180",
+   "exported_file": "export/animations/pivot_l180.fbx",
+   "face_curve_file": "export/animations/pivot_l180.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_pivot_l180.A_pivot_l180",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "run_f phase 0.0",
+   "exit_state": "run_f phase 0.5",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 8,
+     "time": 0.2667,
+     "name": "foot_r"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "foot_l"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      8
+     ],
+     [
+      15,
+      21
+     ]
+    ],
+    "r": [
+     [
+      8,
+      15
+     ],
+     [
+      25,
+      26
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host brakes 400->0 (frames 0..12) then accelerates backwards, yawing +180 deg over frames 4..18",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.13266,
+     0.0
+    ],
+    [
+     0.0,
+     -0.26026,
+     0.0
+    ],
+    [
+     0.0,
+     -0.37865,
+     0.0
+    ],
+    [
+     0.0,
+     -0.48457,
+     0.0
+    ],
+    [
+     0.0,
+     -0.57571,
+     2.62391
+    ],
+    [
+     0.0,
+     -0.65069,
+     9.97085
+    ],
+    [
+     0.0,
+     -0.70905,
+     21.25364
+    ],
+    [
+     0.0,
+     -0.75123,
+     35.68513
+    ],
+    [
+     0.0,
+     -0.77865,
+     52.47813
+    ],
+    [
+     0.0,
+     -0.7936,
+     70.84548
+    ],
+    [
+     0.0,
+     -0.79932,
+     90.0
+    ],
+    [
+     0.0,
+     -0.8,
+     109.15452
+    ],
+    [
+     0.0,
+     -0.79942,
+     127.52187
+    ],
+    [
+     0.0,
+     -0.79451,
+     144.31487
+    ],
+    [
+     0.0,
+     -0.78161,
+     158.74636
+    ],
+    [
+     0.0,
+     -0.75782,
+     170.02915
+    ],
+    [
+     0.0,
+     -0.72095,
+     177.37609
+    ],
+    [
+     0.0,
+     -0.66955,
+     180.0
+    ],
+    [
+     0.0,
+     -0.60288,
+     180.0
+    ],
+    [
+     0.0,
+     -0.52095,
+     180.0
+    ],
+    [
+     0.0,
+     -0.42449,
+     180.0
+    ],
+    [
+     0.0,
+     -0.31494,
+     180.0
+    ],
+    [
+     0.0,
+     -0.19451,
+     180.0
+    ],
+    [
+     0.0,
+     -0.06609,
+     180.0
+    ],
+    [
+     0.0,
+     0.06667,
+     180.0
+    ],
+    [
+     0.0,
+     0.2,
+     180.0
+    ]
+   ]
+  },
+  {
+   "id": "pivot_r180",
+   "form": "one_shot",
+   "source_action": "pivot_r180",
+   "baked_action": "BAKE_pivot_r180",
+   "exported_file": "export/animations/pivot_r180.fbx",
+   "face_curve_file": "export/animations/pivot_r180.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_pivot_r180.A_pivot_r180",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "locomotion",
+   "additive": false,
+   "entry_state": "run_f phase 0.5",
+   "exit_state": "run_f phase 0.0",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 8,
+     "time": 0.2667,
+     "name": "foot_l"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      8,
+      15
+     ],
+     [
+      25,
+      26
+     ]
+    ],
+    "r": [
+     [
+      0,
+      8
+     ],
+     [
+      15,
+      21
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "host brakes 400->0 (frames 0..12) then accelerates backwards, yawing -180 deg over frames 4..18",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     -0.13266,
+     -0.0
+    ],
+    [
+     0.0,
+     -0.26026,
+     -0.0
+    ],
+    [
+     0.0,
+     -0.37865,
+     -0.0
+    ],
+    [
+     0.0,
+     -0.48457,
+     -0.0
+    ],
+    [
+     0.0,
+     -0.57571,
+     -2.62391
+    ],
+    [
+     0.0,
+     -0.65069,
+     -9.97085
+    ],
+    [
+     0.0,
+     -0.70905,
+     -21.25364
+    ],
+    [
+     0.0,
+     -0.75123,
+     -35.68513
+    ],
+    [
+     0.0,
+     -0.77865,
+     -52.47813
+    ],
+    [
+     0.0,
+     -0.7936,
+     -70.84548
+    ],
+    [
+     0.0,
+     -0.79932,
+     -90.0
+    ],
+    [
+     0.0,
+     -0.8,
+     -109.15452
+    ],
+    [
+     0.0,
+     -0.79942,
+     -127.52187
+    ],
+    [
+     0.0,
+     -0.79451,
+     -144.31487
+    ],
+    [
+     0.0,
+     -0.78161,
+     -158.74636
+    ],
+    [
+     0.0,
+     -0.75782,
+     -170.02915
+    ],
+    [
+     0.0,
+     -0.72095,
+     -177.37609
+    ],
+    [
+     0.0,
+     -0.66955,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.60288,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.52095,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.42449,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.31494,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.19451,
+     -180.0
+    ],
+    [
+     0.0,
+     -0.06609,
+     -180.0
+    ],
+    [
+     0.0,
+     0.06667,
+     -180.0
+    ],
+    [
+     0.0,
+     0.2,
+     -180.0
+    ]
+   ]
+  },
+  {
+   "id": "jump_start",
+   "form": "one_shot",
+   "source_action": "jump_start",
+   "baked_action": "BAKE_jump_start",
+   "exported_file": "export/animations/jump_start.fbx",
+   "face_curve_file": "export/animations/jump_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_jump_start.A_jump_start",
+   "frame_start": 0,
+   "frame_end": 16,
+   "sample_rate": 30,
+   "duration_seconds": 0.5333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "jump_air",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "takeoff"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      11
+     ]
+    ],
+    "r": [
+     [
+      0,
+      11
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "anticipation 0-6, extension 6-11; the host launches the capsule at 'takeoff'",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "jump_air",
+   "form": "loop",
+   "source_action": "jump_air",
+   "baked_action": "BAKE_jump_air",
+   "exported_file": "export/animations/jump_air.fbx",
+   "face_curve_file": "export/animations/jump_air.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_jump_air.A_jump_air",
+   "frame_start": 0,
+   "frame_end": 30,
+   "sample_rate": 30,
+   "duration_seconds": 1.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "jump_start",
+   "exit_state": "jump_land",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "jump_land",
+   "form": "one_shot",
+   "source_action": "jump_land",
+   "baked_action": "BAKE_jump_land",
+   "exported_file": "export/animations/jump_land.fbx",
+   "face_curve_file": "export/animations/jump_land.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_jump_land.A_jump_land",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "jump_air",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "land"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      3,
+      20
+     ]
+    ],
+    "r": [
+     [
+      3,
+      20
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "fall",
+   "form": "loop",
+   "source_action": "fall",
+   "baked_action": "BAKE_fall",
+   "exported_file": "export/animations/fall.fbx",
+   "face_curve_file": "export/animations/fall.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_fall.A_fall",
+   "frame_start": 0,
+   "frame_end": 30,
+   "sample_rate": 30,
+   "duration_seconds": 1.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "land_heavy",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "land_heavy",
+   "form": "one_shot",
+   "source_action": "land_heavy",
+   "baked_action": "BAKE_land_heavy",
+   "exported_file": "export/animations/land_heavy.fbx",
+   "face_curve_file": "export/animations/land_heavy.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_land_heavy.A_land_heavy",
+   "frame_start": 0,
+   "frame_end": 36,
+   "sample_rate": 30,
+   "duration_seconds": 1.2,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "fall",
+   "exit_state": "idle_combat",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "land"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "body_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      3,
+      24
+     ],
+     [
+      29,
+      36
+     ]
+    ],
+    "r": [
+     [
+      3,
+      4
+     ],
+     [
+      9,
+      21
+     ],
+     [
+      28,
+      36
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "dash_f",
+   "form": "one_shot",
+   "source_action": "dash_f",
+   "baked_action": "BAKE_dash_f",
+   "exported_file": "export/animations/dash_f.fbx",
+   "face_curve_file": "export/animations/dash_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dash_f.A_dash_f",
+   "frame_start": 0,
+   "frame_end": 15,
+   "sample_rate": 30,
+   "duration_seconds": 0.5,
+   "loop": false,
+   "root_motion": "root_motion",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "dash_start"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "land"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      2
+     ],
+     [
+      9,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      4
+     ],
+     [
+      11,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "root motion: 200 cm; the capsule follows the root bone",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "dash_b",
+   "form": "one_shot",
+   "source_action": "dash_b",
+   "baked_action": "BAKE_dash_b",
+   "exported_file": "export/animations/dash_b.fbx",
+   "face_curve_file": "export/animations/dash_b.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dash_b.A_dash_b",
+   "frame_start": 0,
+   "frame_end": 15,
+   "sample_rate": 30,
+   "duration_seconds": 0.5,
+   "loop": false,
+   "root_motion": "root_motion",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "dash_start"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "land"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      4
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      9,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "root motion: 200 cm; the capsule follows the root bone",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "dash_l",
+   "form": "one_shot",
+   "source_action": "dash_l",
+   "baked_action": "BAKE_dash_l",
+   "exported_file": "export/animations/dash_l.fbx",
+   "face_curve_file": "export/animations/dash_l.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dash_l.A_dash_l",
+   "frame_start": 0,
+   "frame_end": 15,
+   "sample_rate": 30,
+   "duration_seconds": 0.5,
+   "loop": false,
+   "root_motion": "root_motion",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "dash_start"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "land"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      2
+     ],
+     [
+      9,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      4
+     ],
+     [
+      11,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "root motion: 200 cm; the capsule follows the root bone",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "dash_r",
+   "form": "one_shot",
+   "source_action": "dash_r",
+   "baked_action": "BAKE_dash_r",
+   "exported_file": "export/animations/dash_r.fbx",
+   "face_curve_file": "export/animations/dash_r.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dash_r.A_dash_r",
+   "frame_start": 0,
+   "frame_end": 15,
+   "sample_rate": 30,
+   "duration_seconds": 0.5,
+   "loop": false,
+   "root_motion": "root_motion",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "dash_start"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "land"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      4
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "r": [
+     [
+      0,
+      2
+     ],
+     [
+      9,
+      15
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 400.0,
+   "travel_direction_deg": 0.0,
+   "notes": "root motion: 200 cm; the capsule follows the root bone",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "blink_out",
+   "form": "one_shot",
+   "source_action": "blink_out",
+   "baked_action": "BAKE_blink_out",
+   "exported_file": "export/animations/blink_out.fbx",
+   "face_curve_file": "export/animations/blink_out.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_blink_out.A_blink_out",
+   "frame_start": 0,
+   "frame_end": 10,
+   "sample_rate": 30,
+   "duration_seconds": 0.3333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "locomotion",
+   "exit_state": "blink_in",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "blink_teleport"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      10
+     ]
+    ],
+    "r": [
+     [
+      0,
+      10
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "disappearance: the host hides/teleports the actor at 'blink_teleport'; no travel is baked",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "blink_in",
+   "form": "one_shot",
+   "source_action": "blink_in",
+   "baked_action": "BAKE_blink_in",
+   "exported_file": "export/animations/blink_in.fbx",
+   "face_curve_file": "export/animations/blink_in.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_blink_in.A_blink_in",
+   "frame_start": 0,
+   "frame_end": 14,
+   "sample_rate": 30,
+   "duration_seconds": 0.4667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "blink_out",
+   "exit_state": "locomotion",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "blink_appear"
+    },
+    {
+     "frame": 5,
+     "time": 0.1667,
+     "name": "blink_settle"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      14
+     ]
+    ],
+    "r": [
+     [
+      0,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "melee_1",
+   "form": "one_shot",
+   "source_action": "melee_1",
+   "baked_action": "BAKE_melee_1",
+   "exported_file": "export/animations/melee_1.fbx",
+   "face_curve_file": "export/animations/melee_1.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_melee_1.A_melee_1",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "dash, blink, disable, death; next combo step from 'recovery'",
+   "events": [
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "hit_start"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "hit_end"
+    },
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      26
+     ]
+    ],
+    "r": [
+     [
+      0,
+      26
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "melee_2",
+   "form": "one_shot",
+   "source_action": "melee_2",
+   "baked_action": "BAKE_melee_2",
+   "exported_file": "export/animations/melee_2.fbx",
+   "face_curve_file": "export/animations/melee_2.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_melee_2.A_melee_2",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready or melee_1 recovery",
+   "exit_state": "ready",
+   "interrupt": "dash, blink, disable, death; next combo step from 'recovery'",
+   "events": [
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "hit_start"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "hit_end"
+    },
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      26
+     ]
+    ],
+    "r": [
+     [
+      0,
+      26
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "melee_3",
+   "form": "one_shot",
+   "source_action": "melee_3",
+   "baked_action": "BAKE_melee_3",
+   "exported_file": "export/animations/melee_3.fbx",
+   "face_curve_file": "export/animations/melee_3.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_melee_3.A_melee_3",
+   "frame_start": 0,
+   "frame_end": 36,
+   "sample_rate": 30,
+   "duration_seconds": 1.2,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready or melee_2 recovery",
+   "exit_state": "ready",
+   "interrupt": "disable, death; no cancel before 'recovery'",
+   "events": [
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "hit_start"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "foot_l"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "body_impact"
+    },
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "hit_end"
+    },
+    {
+     "frame": 23,
+     "time": 0.7667,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      5
+     ],
+     [
+      14,
+      24
+     ],
+     [
+      33,
+      36
+     ]
+    ],
+    "r": [
+     [
+      0,
+      8
+     ],
+     [
+      9,
+      30
+     ],
+     [
+      34,
+      36
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "committed finisher: lunging step, overhead chop, long follow-through",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "ranged_fire",
+   "form": "one_shot",
+   "source_action": "ranged_fire",
+   "baked_action": "BAKE_ranged_fire",
+   "exported_file": "export/animations/ranged_fire.fbx",
+   "face_curve_file": "export/animations/ranged_fire.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_ranged_fire.A_ranged_fire",
+   "frame_start": 0,
+   "frame_end": 11,
+   "sample_rate": 30,
+   "duration_seconds": 0.3667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "upper_body",
+   "additive": false,
+   "entry_state": "any locomotion",
+   "exit_state": "previous",
+   "interrupt": "any higher priority; lower body keeps locomotion",
+   "events": [
+    {
+     "frame": 3,
+     "time": 0.1,
+     "name": "muzzle"
+    },
+    {
+     "frame": 7,
+     "time": 0.2333,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      11
+     ]
+    ],
+    "r": [
+     [
+      0,
+      11
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "ranged_burst",
+   "form": "one_shot",
+   "source_action": "ranged_burst",
+   "baked_action": "BAKE_ranged_burst",
+   "exported_file": "export/animations/ranged_burst.fbx",
+   "face_curve_file": "export/animations/ranged_burst.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_ranged_burst.A_ranged_burst",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "upper_body",
+   "additive": false,
+   "entry_state": "any locomotion",
+   "exit_state": "previous",
+   "interrupt": "any higher priority; lower body keeps locomotion",
+   "events": [
+    {
+     "frame": 4,
+     "time": 0.1333,
+     "name": "muzzle"
+    },
+    {
+     "frame": 7,
+     "time": 0.2333,
+     "name": "muzzle"
+    },
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "muzzle"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      20
+     ]
+    ],
+    "r": [
+     [
+      0,
+      20
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "reload",
+   "form": "one_shot",
+   "source_action": "reload",
+   "baked_action": "BAKE_reload",
+   "exported_file": "export/animations/reload.fbx",
+   "face_curve_file": "export/animations/reload.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_reload.A_reload",
+   "frame_start": 0,
+   "frame_end": 60,
+   "sample_rate": 30,
+   "duration_seconds": 2.0,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "upper_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "any action or disable; the reload only counts after 'cell_in'",
+   "events": [
+    {
+     "frame": 19,
+     "time": 0.6333,
+     "name": "cell_out"
+    },
+    {
+     "frame": 49,
+     "time": 1.6333,
+     "name": "cell_in"
+    },
+    {
+     "frame": 55,
+     "time": 1.8333,
+     "name": "cell_seated"
+    },
+    {
+     "frame": 57,
+     "time": 1.9,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      60
+     ]
+    ],
+    "r": [
+     [
+      0,
+      60
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "one physical cell: pinched out of the cradle, cycled at the hip, pushed back and tapped home",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "cast_directional",
+   "form": "one_shot",
+   "source_action": "cast_directional",
+   "baked_action": "BAKE_cast_directional",
+   "exported_file": "export/animations/cast_directional.fbx",
+   "face_curve_file": "export/animations/cast_directional.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_cast_directional.A_cast_directional",
+   "frame_start": 0,
+   "frame_end": 27,
+   "sample_rate": 30,
+   "duration_seconds": 0.9,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "upper_body",
+   "additive": false,
+   "entry_state": "any locomotion",
+   "exit_state": "previous",
+   "interrupt": "before release: disable cancels the cast; after release: recovery can be cancelled",
+   "events": [
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "cast_release"
+    },
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      27
+     ]
+    ],
+    "r": [
+     [
+      0,
+      27
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "cast_ground",
+   "form": "one_shot",
+   "source_action": "cast_ground",
+   "baked_action": "BAKE_cast_ground",
+   "exported_file": "export/animations/cast_ground.fbx",
+   "face_curve_file": "export/animations/cast_ground.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_cast_ground.A_cast_ground",
+   "frame_start": 0,
+   "frame_end": 36,
+   "sample_rate": 30,
+   "duration_seconds": 1.2,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "movement or disable cancels before release",
+   "events": [
+    {
+     "frame": 20,
+     "time": 0.6667,
+     "name": "cast_release"
+    },
+    {
+     "frame": 27,
+     "time": 0.9,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      36
+     ]
+    ],
+    "r": [
+     [
+      0,
+      36
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "cast_self",
+   "form": "one_shot",
+   "source_action": "cast_self",
+   "baked_action": "BAKE_cast_self",
+   "exported_file": "export/animations/cast_self.fbx",
+   "face_curve_file": "export/animations/cast_self.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_cast_self.A_cast_self",
+   "frame_start": 0,
+   "frame_end": 34,
+   "sample_rate": 30,
+   "duration_seconds": 1.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "disable cancels before release",
+   "events": [
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "cast_release"
+    },
+    {
+     "frame": 25,
+     "time": 0.8333,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      34
+     ]
+    ],
+    "r": [
+     [
+      0,
+      34
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "channel_start",
+   "form": "one_shot",
+   "source_action": "channel_start",
+   "baked_action": "BAKE_channel_start",
+   "exported_file": "export/animations/channel_start.fbx",
+   "face_curve_file": "export/animations/channel_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_channel_start.A_channel_start",
+   "frame_start": 0,
+   "frame_end": 16,
+   "sample_rate": 30,
+   "duration_seconds": 0.5333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "channel_loop",
+   "interrupt": "movement, damage-stagger or disable -> channel_interrupt (cross-faded from the current pose)",
+   "events": [
+    {
+     "frame": 12,
+     "time": 0.4,
+     "name": "channel_begin"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      16
+     ]
+    ],
+    "r": [
+     [
+      0,
+      16
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "channel_loop",
+   "form": "loop",
+   "source_action": "channel_loop",
+   "baked_action": "BAKE_channel_loop",
+   "exported_file": "export/animations/channel_loop.fbx",
+   "face_curve_file": "export/animations/channel_loop.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_channel_loop.A_channel_loop",
+   "frame_start": 0,
+   "frame_end": 36,
+   "sample_rate": 30,
+   "duration_seconds": 1.2,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "channel_start",
+   "exit_state": "channel_end",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      36
+     ]
+    ],
+    "r": [
+     [
+      0,
+      36
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "channel_end",
+   "form": "one_shot",
+   "source_action": "channel_end",
+   "baked_action": "BAKE_channel_end",
+   "exported_file": "export/animations/channel_end.fbx",
+   "face_curve_file": "export/animations/channel_end.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_channel_end.A_channel_end",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "channel_loop",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 4,
+     "time": 0.1333,
+     "name": "channel_release"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      20
+     ]
+    ],
+    "r": [
+     [
+      0,
+      20
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "channel_interrupt",
+   "form": "one_shot",
+   "source_action": "channel_interrupt",
+   "baked_action": "BAKE_channel_interrupt",
+   "exported_file": "export/animations/channel_interrupt.fbx",
+   "face_curve_file": "export/animations/channel_interrupt.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_channel_interrupt.A_channel_interrupt",
+   "frame_start": 0,
+   "frame_end": 14,
+   "sample_rate": 30,
+   "duration_seconds": 0.4667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "channel_loop (any phase)",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "channel_interrupted"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      14
+     ]
+    ],
+    "r": [
+     [
+      0,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "charge_start",
+   "form": "one_shot",
+   "source_action": "charge_start",
+   "baked_action": "BAKE_charge_start",
+   "exported_file": "export/animations/charge_start.fbx",
+   "face_curve_file": "export/animations/charge_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_charge_start.A_charge_start",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "charge_hold",
+   "interrupt": "release (any time after frame 6), cancel, disable",
+   "events": [
+    {
+     "frame": 6,
+     "time": 0.2,
+     "name": "charge_begin"
+    },
+    {
+     "frame": 21,
+     "time": 0.7,
+     "name": "charge_ready"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      22
+     ]
+    ],
+    "r": [
+     [
+      0,
+      22
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "charge_hold",
+   "form": "loop",
+   "source_action": "charge_hold",
+   "baked_action": "BAKE_charge_hold",
+   "exported_file": "export/animations/charge_hold.fbx",
+   "face_curve_file": "export/animations/charge_hold.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_charge_hold.A_charge_hold",
+   "frame_start": 0,
+   "frame_end": 30,
+   "sample_rate": 30,
+   "duration_seconds": 1.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "charge_start",
+   "exit_state": "charge_release",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      30
+     ]
+    ],
+    "r": [
+     [
+      0,
+      30
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "charge_release",
+   "form": "one_shot",
+   "source_action": "charge_release",
+   "baked_action": "BAKE_charge_release",
+   "exported_file": "export/animations/charge_release.fbx",
+   "face_curve_file": "export/animations/charge_release.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_charge_release.A_charge_release",
+   "frame_start": 0,
+   "frame_end": 24,
+   "sample_rate": 30,
+   "duration_seconds": 0.8,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "charge_hold (any phase)",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "charge_release"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      24
+     ]
+    ],
+    "r": [
+     [
+      0,
+      24
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "charge_cancel",
+   "form": "one_shot",
+   "source_action": "charge_cancel",
+   "baked_action": "BAKE_charge_cancel",
+   "exported_file": "export/animations/charge_cancel.fbx",
+   "face_curve_file": "export/animations/charge_cancel.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_charge_cancel.A_charge_cancel",
+   "frame_start": 0,
+   "frame_end": 17,
+   "sample_rate": 30,
+   "duration_seconds": 0.5667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "charge_hold (any phase)",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "charge_cancelled"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      17
+     ]
+    ],
+    "r": [
+     [
+      0,
+      17
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthFunnel",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "deploy",
+   "form": "one_shot",
+   "source_action": "deploy",
+   "baked_action": "BAKE_deploy",
+   "exported_file": "export/animations/deploy.fbx",
+   "face_curve_file": "export/animations/deploy.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_deploy.A_deploy",
+   "frame_start": 0,
+   "frame_end": 48,
+   "sample_rate": 30,
+   "duration_seconds": 1.6,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "disable or death: before 'beacon_release' the beacon returns to the belt, after it stays placed",
+   "events": [
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "beacon_grab"
+    },
+    {
+     "frame": 29,
+     "time": 0.9667,
+     "name": "beacon_release"
+    },
+    {
+     "frame": 38,
+     "time": 1.2667,
+     "name": "recovery"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      48
+     ]
+    ],
+    "r": [
+     [
+      0,
+      48
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "beacon is carried on the belt, placed upright on the floor; the host spawns the world beacon at release",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "uplink_start",
+   "form": "one_shot",
+   "source_action": "uplink_start",
+   "baked_action": "BAKE_uplink_start",
+   "exported_file": "export/animations/uplink_start.fbx",
+   "face_curve_file": "export/animations/uplink_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_uplink_start.A_uplink_start",
+   "frame_start": 0,
+   "frame_end": 22,
+   "sample_rate": 30,
+   "duration_seconds": 0.7333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "uplink_loop",
+   "interrupt": "movement, hit or disable -> uplink_cancel",
+   "events": [
+    {
+     "frame": 19,
+     "time": 0.6333,
+     "name": "uplink_begin"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      22
+     ]
+    ],
+    "r": [
+     [
+      0,
+      22
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "uplink_loop",
+   "form": "loop",
+   "source_action": "uplink_loop",
+   "baked_action": "BAKE_uplink_loop",
+   "exported_file": "export/animations/uplink_loop.fbx",
+   "face_curve_file": "export/animations/uplink_loop.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_uplink_loop.A_uplink_loop",
+   "frame_start": 0,
+   "frame_end": 45,
+   "sample_rate": 30,
+   "duration_seconds": 1.5,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "uplink_start",
+   "exit_state": "uplink_end",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      45
+     ]
+    ],
+    "r": [
+     [
+      0,
+      45
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "uplink_end",
+   "form": "one_shot",
+   "source_action": "uplink_end",
+   "baked_action": "BAKE_uplink_end",
+   "exported_file": "export/animations/uplink_end.fbx",
+   "face_curve_file": "export/animations/uplink_end.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_uplink_end.A_uplink_end",
+   "frame_start": 0,
+   "frame_end": 18,
+   "sample_rate": 30,
+   "duration_seconds": 0.6,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "uplink_loop",
+   "exit_state": "ready (a blink may follow)",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 5,
+     "time": 0.1667,
+     "name": "uplink_complete"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      18
+     ]
+    ],
+    "r": [
+     [
+      0,
+      18
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_R",
+    "cheekRaise_L",
+    "cheekRaise_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "mouthSmile_L",
+    "mouthSmile_R",
+    "mouthUpperUp",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "uplink_cancel",
+   "form": "one_shot",
+   "source_action": "uplink_cancel",
+   "baked_action": "BAKE_uplink_cancel",
+   "exported_file": "export/animations/uplink_cancel.fbx",
+   "face_curve_file": "export/animations/uplink_cancel.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_uplink_cancel.A_uplink_cancel",
+   "frame_start": 0,
+   "frame_end": 14,
+   "sample_rate": 30,
+   "duration_seconds": 0.4667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "uplink_loop (any phase)",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "uplink_cancelled"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      14
+     ]
+    ],
+    "r": [
+     [
+      0,
+      14
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "lidDown_L",
+    "lidDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthPress",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "hit_f",
+   "form": "additive",
+   "source_action": "hit_f",
+   "baked_action": "BAKE_hit_f",
+   "exported_file": "export/animations/hit_f.fbx",
+   "face_curve_file": "export/animations/hit_f.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_hit_f.A_hit_f",
+   "frame_start": 0,
+   "frame_end": 12,
+   "sample_rate": 30,
+   "duration_seconds": 0.4,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "additive_upper_body",
+   "additive": true,
+   "entry_state": "any pose",
+   "exit_state": "base pose",
+   "interrupt": "restarts on a new hit; additive weight fades over 0.1 s",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "additive relative to frame 0 (combat stance); legs and pelvis are not animated",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "hit_b",
+   "form": "additive",
+   "source_action": "hit_b",
+   "baked_action": "BAKE_hit_b",
+   "exported_file": "export/animations/hit_b.fbx",
+   "face_curve_file": "export/animations/hit_b.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_hit_b.A_hit_b",
+   "frame_start": 0,
+   "frame_end": 12,
+   "sample_rate": 30,
+   "duration_seconds": 0.4,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "additive_upper_body",
+   "additive": true,
+   "entry_state": "any pose",
+   "exit_state": "base pose",
+   "interrupt": "restarts on a new hit; additive weight fades over 0.1 s",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "additive relative to frame 0 (combat stance); legs and pelvis are not animated",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "hit_l",
+   "form": "additive",
+   "source_action": "hit_l",
+   "baked_action": "BAKE_hit_l",
+   "exported_file": "export/animations/hit_l.fbx",
+   "face_curve_file": "export/animations/hit_l.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_hit_l.A_hit_l",
+   "frame_start": 0,
+   "frame_end": 12,
+   "sample_rate": 30,
+   "duration_seconds": 0.4,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "additive_upper_body",
+   "additive": true,
+   "entry_state": "any pose",
+   "exit_state": "base pose",
+   "interrupt": "restarts on a new hit; additive weight fades over 0.1 s",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "additive relative to frame 0 (combat stance); legs and pelvis are not animated",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "hit_r",
+   "form": "additive",
+   "source_action": "hit_r",
+   "baked_action": "BAKE_hit_r",
+   "exported_file": "export/animations/hit_r.fbx",
+   "face_curve_file": "export/animations/hit_r.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_hit_r.A_hit_r",
+   "frame_start": 0,
+   "frame_end": 12,
+   "sample_rate": 30,
+   "duration_seconds": 0.4,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "additive_upper_body",
+   "additive": true,
+   "entry_state": "any pose",
+   "exit_state": "base pose",
+   "interrupt": "restarts on a new hit; additive weight fades over 0.1 s",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "additive relative to frame 0 (combat stance); legs and pelvis are not animated",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "stun_start",
+   "form": "one_shot",
+   "source_action": "stun_start",
+   "baked_action": "BAKE_stun_start",
+   "exported_file": "export/animations/stun_start.fbx",
+   "face_curve_file": "export/animations/stun_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_stun_start.A_stun_start",
+   "frame_start": 0,
+   "frame_end": 20,
+   "sample_rate": 30,
+   "duration_seconds": 0.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "any",
+   "exit_state": "stun_loop",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 2,
+     "time": 0.0667,
+     "name": "stun_begin"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      20
+     ]
+    ],
+    "r": [
+     [
+      0,
+      20
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "stun_loop",
+   "form": "loop",
+   "source_action": "stun_loop",
+   "baked_action": "BAKE_stun_loop",
+   "exported_file": "export/animations/stun_loop.fbx",
+   "face_curve_file": "export/animations/stun_loop.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_stun_loop.A_stun_loop",
+   "frame_start": 0,
+   "frame_end": 60,
+   "sample_rate": 30,
+   "duration_seconds": 2.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "stun_start",
+   "exit_state": "stun_end",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      60
+     ]
+    ],
+    "r": [
+     [
+      0,
+      60
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R"
+   ]
+  },
+  {
+   "id": "stun_end",
+   "form": "one_shot",
+   "source_action": "stun_end",
+   "baked_action": "BAKE_stun_end",
+   "exported_file": "export/animations/stun_end.fbx",
+   "face_curve_file": "export/animations/stun_end.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_stun_end.A_stun_end",
+   "frame_start": 0,
+   "frame_end": 28,
+   "sample_rate": 30,
+   "duration_seconds": 0.9333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "stun_loop",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 17,
+     "time": 0.5667,
+     "name": "control_regained"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      28
+     ]
+    ],
+    "r": [
+     [
+      0,
+      28
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "knockback",
+   "form": "one_shot",
+   "source_action": "knockback",
+   "baked_action": "BAKE_knockback",
+   "exported_file": "export/animations/knockback.fbx",
+   "face_curve_file": "export/animations/knockback.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_knockback.A_knockback",
+   "frame_start": 0,
+   "frame_end": 26,
+   "sample_rate": 30,
+   "duration_seconds": 0.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "any",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "knockback_begin"
+    },
+    {
+     "frame": 5,
+     "time": 0.1667,
+     "name": "foot_r"
+    },
+    {
+     "frame": 9,
+     "time": 0.3,
+     "name": "foot_l"
+    },
+    {
+     "frame": 15,
+     "time": 0.5,
+     "name": "foot_r"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      3
+     ],
+     [
+      9,
+      14
+     ],
+     [
+      21,
+      26
+     ]
+    ],
+    "r": [
+     [
+      5,
+      9
+     ],
+     [
+      15,
+      26
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 260.0,
+   "travel_direction_deg": 180,
+   "notes": "host pushes the actor backwards: 260 cm/s easing out over 0.57 s (about 74 cm)",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ],
+   "nominal_travel": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.08645,
+     0.0
+    ],
+    [
+     0.0,
+     0.17121,
+     0.0
+    ],
+    [
+     0.0,
+     0.2528,
+     0.0
+    ],
+    [
+     0.0,
+     0.32996,
+     0.0
+    ],
+    [
+     0.0,
+     0.40162,
+     0.0
+    ],
+    [
+     0.0,
+     0.46695,
+     0.0
+    ],
+    [
+     0.0,
+     0.52529,
+     0.0
+    ],
+    [
+     0.0,
+     0.57624,
+     0.0
+    ],
+    [
+     0.0,
+     0.61957,
+     0.0
+    ],
+    [
+     0.0,
+     0.65529,
+     0.0
+    ],
+    [
+     0.0,
+     0.68361,
+     0.0
+    ],
+    [
+     0.0,
+     0.70496,
+     0.0
+    ],
+    [
+     0.0,
+     0.71996,
+     0.0
+    ],
+    [
+     0.0,
+     0.72947,
+     0.0
+    ],
+    [
+     0.0,
+     0.73454,
+     0.0
+    ],
+    [
+     0.0,
+     0.73645,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ],
+    [
+     0.0,
+     0.73667,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "knockup_start",
+   "form": "one_shot",
+   "source_action": "knockup_start",
+   "baked_action": "BAKE_knockup_start",
+   "exported_file": "export/animations/knockup_start.fbx",
+   "face_curve_file": "export/animations/knockup_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_knockup_start.A_knockup_start",
+   "frame_start": 0,
+   "frame_end": 12,
+   "sample_rate": 30,
+   "duration_seconds": 0.4,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "any",
+   "exit_state": "knockup_air",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "forced_launch"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "knockup_air",
+   "form": "loop",
+   "source_action": "knockup_air",
+   "baked_action": "BAKE_knockup_air",
+   "exported_file": "export/animations/knockup_air.fbx",
+   "face_curve_file": "export/animations/knockup_air.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_knockup_air.A_knockup_air",
+   "frame_start": 0,
+   "frame_end": 36,
+   "sample_rate": 30,
+   "duration_seconds": 1.2,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "knockup_start",
+   "exit_state": "land_heavy (on touchdown)",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "knockdown_front",
+   "form": "one_shot",
+   "source_action": "knockdown_front",
+   "baked_action": "BAKE_knockdown_front",
+   "exported_file": "export/animations/knockdown_front.fbx",
+   "face_curve_file": "export/animations/knockdown_front.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_knockdown_front.A_knockdown_front",
+   "frame_start": 0,
+   "frame_end": 34,
+   "sample_rate": 30,
+   "duration_seconds": 1.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "hit from behind",
+   "exit_state": "prone_front",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    },
+    {
+     "frame": 11,
+     "time": 0.3667,
+     "name": "body_impact"
+    },
+    {
+     "frame": 23,
+     "time": 0.7667,
+     "name": "body_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "knockdown_back",
+   "form": "one_shot",
+   "source_action": "knockdown_back",
+   "baked_action": "BAKE_knockdown_back",
+   "exported_file": "export/animations/knockdown_back.fbx",
+   "face_curve_file": "export/animations/knockdown_back.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_knockdown_back.A_knockdown_back",
+   "frame_start": 0,
+   "frame_end": 34,
+   "sample_rate": 30,
+   "duration_seconds": 1.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "hit from the front",
+   "exit_state": "prone_back",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    },
+    {
+     "frame": 12,
+     "time": 0.4,
+     "name": "body_impact"
+    },
+    {
+     "frame": 23,
+     "time": 0.7667,
+     "name": "body_impact"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "prone_front",
+   "form": "loop",
+   "source_action": "prone_front",
+   "baked_action": "BAKE_prone_front",
+   "exported_file": "export/animations/prone_front.fbx",
+   "face_curve_file": "export/animations/prone_front.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_prone_front.A_prone_front",
+   "frame_start": 0,
+   "frame_end": 72,
+   "sample_rate": 30,
+   "duration_seconds": 2.4,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "knockdown_front",
+   "exit_state": "getup_front",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "prone_back",
+   "form": "loop",
+   "source_action": "prone_back",
+   "baked_action": "BAKE_prone_back",
+   "exported_file": "export/animations/prone_back.fbx",
+   "face_curve_file": "export/animations/prone_back.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_prone_back.A_prone_back",
+   "frame_start": 0,
+   "frame_end": 72,
+   "sample_rate": 30,
+   "duration_seconds": 2.4,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "knockdown_back",
+   "exit_state": "getup_back",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "getup_front",
+   "form": "one_shot",
+   "source_action": "getup_front",
+   "baked_action": "BAKE_getup_front",
+   "exported_file": "export/animations/getup_front.fbx",
+   "face_curve_file": "export/animations/getup_front.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_getup_front.A_getup_front",
+   "frame_start": 0,
+   "frame_end": 56,
+   "sample_rate": 30,
+   "duration_seconds": 1.8667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "prone_front",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 20,
+     "time": 0.6667,
+     "name": "push_off"
+    },
+    {
+     "frame": 31,
+     "time": 1.0333,
+     "name": "foot_l"
+    },
+    {
+     "frame": 50,
+     "time": 1.6667,
+     "name": "control_regained"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "getup_back",
+   "form": "one_shot",
+   "source_action": "getup_back",
+   "baked_action": "BAKE_getup_back",
+   "exported_file": "export/animations/getup_back.fbx",
+   "face_curve_file": "export/animations/getup_back.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_getup_back.A_getup_back",
+   "frame_start": 0,
+   "frame_end": 58,
+   "sample_rate": 30,
+   "duration_seconds": 1.9333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "prone_back",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 20,
+     "time": 0.6667,
+     "name": "sit_up"
+    },
+    {
+     "frame": 32,
+     "time": 1.0667,
+     "name": "push_off"
+    },
+    {
+     "frame": 52,
+     "time": 1.7333,
+     "name": "control_regained"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "sleep_start",
+   "form": "one_shot",
+   "source_action": "sleep_start",
+   "baked_action": "BAKE_sleep_start",
+   "exported_file": "export/animations/sleep_start.fbx",
+   "face_curve_file": "export/animations/sleep_start.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_sleep_start.A_sleep_start",
+   "frame_start": 0,
+   "frame_end": 76,
+   "sample_rate": 30,
+   "duration_seconds": 2.5333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "sleep_loop",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 44,
+     "time": 1.4667,
+     "name": "body_impact"
+    },
+    {
+     "frame": 72,
+     "time": 2.4,
+     "name": "asleep"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browInnerUp",
+    "jawOpen"
+   ]
+  },
+  {
+   "id": "sleep_loop",
+   "form": "loop",
+   "source_action": "sleep_loop",
+   "baked_action": "BAKE_sleep_loop",
+   "exported_file": "export/animations/sleep_loop.fbx",
+   "face_curve_file": "export/animations/sleep_loop.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_sleep_loop.A_sleep_loop",
+   "frame_start": 0,
+   "frame_end": 90,
+   "sample_rate": 30,
+   "duration_seconds": 3.0,
+   "loop": true,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "sleep_start",
+   "exit_state": "sleep_end",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browInnerUp",
+    "jawOpen",
+    "mouthFunnel"
+   ]
+  },
+  {
+   "id": "sleep_end",
+   "form": "one_shot",
+   "source_action": "sleep_end",
+   "baked_action": "BAKE_sleep_end",
+   "exported_file": "export/animations/sleep_end.fbx",
+   "face_curve_file": "export/animations/sleep_end.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_sleep_end.A_sleep_end",
+   "frame_start": 0,
+   "frame_end": 80,
+   "sample_rate": 30,
+   "duration_seconds": 2.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "sleep_loop",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 10,
+     "time": 0.3333,
+     "name": "awake"
+    },
+    {
+     "frame": 70,
+     "time": 2.3333,
+     "name": "control_regained"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "death_front",
+   "form": "one_shot",
+   "source_action": "death_front",
+   "baked_action": "BAKE_death_front",
+   "exported_file": "export/animations/death_front.fbx",
+   "face_curve_file": "export/animations/death_front.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_death_front.A_death_front",
+   "frame_start": 0,
+   "frame_end": 64,
+   "sample_rate": 30,
+   "duration_seconds": 2.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "any (overrides everything)",
+   "exit_state": "dead_front",
+   "interrupt": "terminal: nothing overrides it; only respawn leaves it",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "foot_r"
+    },
+    {
+     "frame": 34,
+     "time": 1.1333,
+     "name": "body_impact"
+    },
+    {
+     "frame": 42,
+     "time": 1.4,
+     "name": "body_impact"
+    },
+    {
+     "frame": 60,
+     "time": 2.0,
+     "name": "dead"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "death_back",
+   "form": "one_shot",
+   "source_action": "death_back",
+   "baked_action": "BAKE_death_back",
+   "exported_file": "export/animations/death_back.fbx",
+   "face_curve_file": "export/animations/death_back.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_death_back.A_death_back",
+   "frame_start": 0,
+   "frame_end": 64,
+   "sample_rate": 30,
+   "duration_seconds": 2.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "any (overrides everything)",
+   "exit_state": "dead_back",
+   "interrupt": "terminal: nothing overrides it; only respawn leaves it",
+   "events": [
+    {
+     "frame": 1,
+     "time": 0.0333,
+     "name": "hit_impact"
+    },
+    {
+     "frame": 13,
+     "time": 0.4333,
+     "name": "foot_l"
+    },
+    {
+     "frame": 23,
+     "time": 0.7667,
+     "name": "body_impact"
+    },
+    {
+     "frame": 43,
+     "time": 1.4333,
+     "name": "body_impact"
+    },
+    {
+     "frame": 60,
+     "time": 2.0,
+     "name": "dead"
+    }
+   ],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "dead_front",
+   "form": "pose",
+   "source_action": "dead_front",
+   "baked_action": "BAKE_dead_front",
+   "exported_file": "export/animations/dead_front.fbx",
+   "face_curve_file": "export/animations/dead_front.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dead_front.A_dead_front",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "death_front",
+   "exit_state": "respawn",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R"
+   ]
+  },
+  {
+   "id": "dead_back",
+   "form": "pose",
+   "source_action": "dead_back",
+   "baked_action": "BAKE_dead_back",
+   "exported_file": "export/animations/dead_back.fbx",
+   "face_curve_file": "export/animations/dead_back.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dead_back.A_dead_back",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "death_back",
+   "exit_state": "respawn",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R"
+   ]
+  },
+  {
+   "id": "respawn",
+   "form": "one_shot",
+   "source_action": "respawn",
+   "baked_action": "BAKE_respawn",
+   "exported_file": "export/animations/respawn.fbx",
+   "face_curve_file": "export/animations/respawn.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_respawn.A_respawn",
+   "frame_start": 0,
+   "frame_end": 88,
+   "sample_rate": 30,
+   "duration_seconds": 2.9333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "dead_front / dead_back (host resets props)",
+   "exit_state": "ready",
+   "interrupt": "invulnerable until 'control_regained'; only death overrides",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "respawn_begin"
+    },
+    {
+     "frame": 8,
+     "time": 0.2667,
+     "name": "reconstruct_pulse"
+    },
+    {
+     "frame": 28,
+     "time": 0.9333,
+     "name": "eyes_open"
+    },
+    {
+     "frame": 84,
+     "time": 2.8,
+     "name": "control_regained"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      42,
+      88
+     ]
+    ],
+    "r": [
+     [
+      74,
+      88
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_R",
+    "cheekRaise_L",
+    "cheekRaise_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "mouthSmile_L",
+    "mouthSmile_R",
+    "mouthUpperUp",
+    "squint_L",
+    "squint_R",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "greet",
+   "form": "one_shot",
+   "source_action": "greet",
+   "baked_action": "BAKE_greet",
+   "exported_file": "export/animations/greet.fbx",
+   "face_curve_file": "export/animations/greet.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_greet.A_greet",
+   "frame_start": 0,
+   "frame_end": 62,
+   "sample_rate": 30,
+   "duration_seconds": 2.0667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 12,
+     "time": 0.4,
+     "name": "greet_visible"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      62
+     ]
+    ],
+    "r": [
+     [
+      0,
+      62
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_R",
+    "cheekRaise_L",
+    "cheekRaise_R",
+    "jawOpen",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "mouthSmile_L",
+    "mouthSmile_R",
+    "mouthUpperUp",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "victory",
+   "form": "one_shot",
+   "source_action": "victory",
+   "baked_action": "BAKE_victory",
+   "exported_file": "export/animations/victory.fbx",
+   "face_curve_file": "export/animations/victory.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_victory.A_victory",
+   "frame_start": 0,
+   "frame_end": 80,
+   "sample_rate": 30,
+   "duration_seconds": 2.6667,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 19,
+     "time": 0.6333,
+     "name": "celebrate"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      80
+     ]
+    ],
+    "r": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "cheekRaise_L",
+    "cheekRaise_R",
+    "jawOpen",
+    "mouthPress",
+    "mouthSmile_L",
+    "mouthSmile_R",
+    "mouthUpperUp",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "defeat",
+   "form": "one_shot",
+   "source_action": "defeat",
+   "baked_action": "BAKE_defeat",
+   "exported_file": "export/animations/defeat.fbx",
+   "face_curve_file": "export/animations/defeat.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_defeat.A_defeat",
+   "frame_start": 0,
+   "frame_end": 90,
+   "sample_rate": 30,
+   "duration_seconds": 3.0,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "any higher priority",
+   "events": [
+    {
+     "frame": 16,
+     "time": 0.5333,
+     "name": "defeat_visible"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      90
+     ]
+    ],
+    "r": [
+     [
+      0,
+      90
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthFunnel",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "dialogue",
+   "form": "one_shot",
+   "source_action": "dialogue",
+   "baked_action": "BAKE_dialogue",
+   "exported_file": "export/animations/dialogue.fbx",
+   "face_curve_file": "export/animations/dialogue.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_dialogue.A_dialogue",
+   "frame_start": 0,
+   "frame_end": 454,
+   "sample_rate": 30,
+   "duration_seconds": 15.1333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "full_body",
+   "additive": false,
+   "entry_state": "ready",
+   "exit_state": "ready",
+   "interrupt": "movement, actions or disables stop the line and its audio",
+   "events": [
+    {
+     "frame": 0,
+     "time": 0.0,
+     "name": "audio_start"
+    },
+    {
+     "frame": 14,
+     "time": 0.4667,
+     "name": "line_command"
+    },
+    {
+     "frame": 71,
+     "time": 2.3667,
+     "name": "line_confident"
+    },
+    {
+     "frame": 146,
+     "time": 4.8667,
+     "name": "line_concern"
+    },
+    {
+     "frame": 228,
+     "time": 7.6,
+     "name": "line_alarm"
+    },
+    {
+     "frame": 272,
+     "time": 9.0667,
+     "name": "line_resolve"
+    },
+    {
+     "frame": 362,
+     "time": 12.0667,
+     "name": "line_determined"
+    }
+   ],
+   "foot_contacts": {
+    "l": [
+     [
+      0,
+      454
+     ]
+    ],
+    "r": [
+     [
+      0,
+      454
+     ]
+    ]
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "15.14 s performance to source/audio/dialogue.wav (en_GB-cori-high.onnx); visemes from per-phoneme timings",
+   "morph_curves": [
+    "blink_L",
+    "blink_R",
+    "browDown_L",
+    "browDown_R",
+    "browInnerUp",
+    "browOuterUp_L",
+    "browOuterUp_R",
+    "cheekRaise_L",
+    "cheekRaise_R",
+    "jawOpen",
+    "lidDown_L",
+    "lidDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "lipBite",
+    "mouthClose",
+    "mouthFrown_L",
+    "mouthFrown_R",
+    "mouthFunnel",
+    "mouthLowerDown",
+    "mouthPress",
+    "mouthPucker",
+    "mouthSmile_L",
+    "mouthSmile_R",
+    "mouthUpperUp",
+    "mouthWide",
+    "noseSneer_L",
+    "noseSneer_R",
+    "squint_L",
+    "squint_R",
+    "tongueOut",
+    "tongueUp",
+    "wide_L",
+    "wide_R"
+   ]
+  },
+  {
+   "id": "aim_down_left",
+   "form": "pose",
+   "source_action": "aim_down_left",
+   "baked_action": "BAKE_aim_down_left",
+   "exported_file": "export/animations/aim_down_left.fbx",
+   "face_curve_file": "export/animations/aim_down_left.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_down_left.A_aim_down_left",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw -60 / pitch -35 deg (+yaw right, +pitch up); muzzle error 0.16 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_down_center",
+   "form": "pose",
+   "source_action": "aim_down_center",
+   "baked_action": "BAKE_aim_down_center",
+   "exported_file": "export/animations/aim_down_center.fbx",
+   "face_curve_file": "export/animations/aim_down_center.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_down_center.A_aim_down_center",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +0 / pitch -35 deg (+yaw right, +pitch up); muzzle error 0.00 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_down_right",
+   "form": "pose",
+   "source_action": "aim_down_right",
+   "baked_action": "BAKE_aim_down_right",
+   "exported_file": "export/animations/aim_down_right.fbx",
+   "face_curve_file": "export/animations/aim_down_right.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_down_right.A_aim_down_right",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +60 / pitch -35 deg (+yaw right, +pitch up); muzzle error 0.24 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidDown_L",
+    "lidDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_level_left",
+   "form": "pose",
+   "source_action": "aim_level_left",
+   "baked_action": "BAKE_aim_level_left",
+   "exported_file": "export/animations/aim_level_left.fbx",
+   "face_curve_file": "export/animations/aim_level_left.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_level_left.A_aim_level_left",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw -60 / pitch +0 deg (+yaw right, +pitch up); muzzle error 0.07 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_level_center",
+   "form": "pose",
+   "source_action": "aim_level_center",
+   "baked_action": "BAKE_aim_level_center",
+   "exported_file": "export/animations/aim_level_center.fbx",
+   "face_curve_file": "export/animations/aim_level_center.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_level_center.A_aim_level_center",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +0 / pitch +0 deg (+yaw right, +pitch up); muzzle error 0.02 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_level_right",
+   "form": "pose",
+   "source_action": "aim_level_right",
+   "baked_action": "BAKE_aim_level_right",
+   "exported_file": "export/animations/aim_level_right.fbx",
+   "face_curve_file": "export/animations/aim_level_right.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_level_right.A_aim_level_right",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +60 / pitch +0 deg (+yaw right, +pitch up); muzzle error 0.05 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_up_left",
+   "form": "pose",
+   "source_action": "aim_up_left",
+   "baked_action": "BAKE_aim_up_left",
+   "exported_file": "export/animations/aim_up_left.fbx",
+   "face_curve_file": "export/animations/aim_up_left.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_up_left.A_aim_up_left",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw -60 / pitch +35 deg (+yaw right, +pitch up); muzzle error 0.03 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_up_center",
+   "form": "pose",
+   "source_action": "aim_up_center",
+   "baked_action": "BAKE_aim_up_center",
+   "exported_file": "export/animations/aim_up_center.fbx",
+   "face_curve_file": "export/animations/aim_up_center.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_up_center.A_aim_up_center",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +0 / pitch +35 deg (+yaw right, +pitch up); muzzle error 0.13 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  },
+  {
+   "id": "aim_up_right",
+   "form": "pose",
+   "source_action": "aim_up_right",
+   "baked_action": "BAKE_aim_up_right",
+   "exported_file": "export/animations/aim_up_right.fbx",
+   "face_curve_file": "export/animations/aim_up_right.curves.json",
+   "unreal_asset": "/Game/MorphRig/Animations/A_aim_up_right.A_aim_up_right",
+   "frame_start": 0,
+   "frame_end": 1,
+   "sample_rate": 30,
+   "duration_seconds": 0.0333,
+   "loop": false,
+   "root_motion": "in_place",
+   "layer": "aim_upper_body",
+   "additive": false,
+   "entry_state": "aim layer",
+   "exit_state": "aim layer",
+   "interrupt": "any higher priority",
+   "events": [],
+   "foot_contacts": {
+    "l": [],
+    "r": []
+   },
+   "nominal_speed_cm_s": 0.0,
+   "travel_direction_deg": 0.0,
+   "notes": "aim yaw +60 / pitch +35 deg (+yaw right, +pitch up); muzzle error 0.02 deg",
+   "morph_curves": [
+    "browDown_L",
+    "browDown_R",
+    "lidUp_L",
+    "lidUp_R",
+    "mouthPress",
+    "squint_L",
+    "squint_R"
+   ]
+  }
+ ]
+}

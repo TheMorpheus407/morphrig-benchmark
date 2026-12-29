@@ -1,0 +1,233 @@
+{
+ "budgets": {
+  "lod0_triangles": 80000,
+  "lod1_triangles": 40000,
+  "lod2_triangles": 20000,
+  "material_slots": 8,
+  "texture_max": 4096,
+  "influences": 8
+ },
+ "lods": [
+  {
+   "lod": 0,
+   "triangles": 31264,
+   "vertices": 16351,
+   "material_slots": [
+    "M_Skin",
+    "M_Suit",
+    "M_Armor",
+    "M_Accent",
+    "M_Hair",
+    "M_Eyes",
+    "M_Mouth"
+   ],
+   "max_bone_influences": 5,
+   "morph_targets": 36
+  },
+  {
+   "lod": 1,
+   "triangles": 16340,
+   "vertices": 8694,
+   "material_slots": [
+    "M_Skin",
+    "M_Suit",
+    "M_Armor",
+    "M_Accent",
+    "M_Hair",
+    "M_Eyes",
+    "M_Mouth"
+   ],
+   "max_bone_influences": 5,
+   "morph_targets": 36
+  },
+  {
+   "lod": 2,
+   "triangles": 9988,
+   "vertices": 5411,
+   "material_slots": [
+    "M_Skin",
+    "M_Suit",
+    "M_Armor",
+    "M_Accent",
+    "M_Hair",
+    "M_Eyes",
+    "M_Mouth"
+   ],
+   "max_bone_influences": 5,
+   "morph_targets": 36
+  }
+ ],
+ "deployed_beacon_prop_triangles": 532,
+ "material_slots": [
+  "M_Skin",
+  "M_Suit",
+  "M_Armor",
+  "M_Accent",
+  "M_Hair",
+  "M_Eyes",
+  "M_Mouth"
+ ],
+ "material_slot_count": 7,
+ "textures": [
+  {
+   "texture": "T_Accent_BaseColor_TeamA.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Accent_BaseColor_TeamB.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Accent_Mask.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Armor_BaseColor.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Armor_Normal.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Armor_ORM.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 2796202,
+   "format": "BC1"
+  },
+  {
+   "texture": "T_Eyes_BaseColor.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Eyes_Normal.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Eyes_ORM.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 174762,
+   "format": "BC1"
+  },
+  {
+   "texture": "T_Hair_BaseColor.png",
+   "width": 1024,
+   "height": 1024,
+   "estimate_bytes": 1398101,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Hair_Normal.png",
+   "width": 1024,
+   "height": 1024,
+   "estimate_bytes": 1398101,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Hair_ORM.png",
+   "width": 1024,
+   "height": 1024,
+   "estimate_bytes": 699050,
+   "format": "BC1"
+  },
+  {
+   "texture": "T_Mouth_BaseColor.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Mouth_Normal.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 349525,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Mouth_ORM.png",
+   "width": 512,
+   "height": 512,
+   "estimate_bytes": 174762,
+   "format": "BC1"
+  },
+  {
+   "texture": "T_Skin_BaseColor.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Skin_Normal.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Skin_ORM.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 2796202,
+   "format": "BC1"
+  },
+  {
+   "texture": "T_Suit_BaseColor.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC7"
+  },
+  {
+   "texture": "T_Suit_Normal.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 5592405,
+   "format": "BC5"
+  },
+  {
+   "texture": "T_Suit_ORM.png",
+   "width": 2048,
+   "height": 2048,
+   "estimate_bytes": 2796202,
+   "format": "BC1"
+  }
+ ],
+ "texture_memory_estimate_bytes": 48234487,
+ "texture_memory_estimate_mib": 46.0,
+ "deformation_bone_count": 76,
+ "skeleton_bone_count": 77,
+ "height": {
+  "mesh_min_z_m": -0.0005,
+  "mesh_max_z_m": 1.817,
+  "standing_height_m": 1.817
+ },
+ "team_variants": {
+  "A": "Team A (cyan / triangle)",
+  "B": "Team B (amber / double ring)"
+ }
+}
