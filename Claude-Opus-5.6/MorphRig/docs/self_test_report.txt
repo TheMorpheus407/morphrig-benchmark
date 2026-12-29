@@ -1,0 +1,75 @@
+Packaged Linux client, fixed 1/60 s step. Command: MorphRig.sh -MorphTest=<file>
+
+MORPHRIG self test: 748 cases, 748 passed, 0 failed, 32.9 s
+
+
+measured travel cases
+  slip/run/0deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/135deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/180deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/225deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/270deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/315deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/45deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/run/90deg  slip max 0.000 mean 0.000 cm/frame at 400 cm/s
+  slip/sprint/0deg  slip max 0.000 mean 0.000 cm/frame at 650 cm/s
+  slip/walk/0deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/135deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/180deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/225deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/270deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/315deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/45deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  slip/walk/90deg  slip max 0.000 mean 0.000 cm/frame at 150 cm/s
+  terrain/run/ramp_down  planted sole (lowest of heel, ball and toe tip) above ground -0.00..2.65 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 3.93 cm
+  terrain/run/ramp_up  planted sole (lowest of heel, ball and toe tip) above ground -1.58..0.08 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 5.63 cm
+  terrain/run/steps_down  planted sole (lowest of heel, ball and toe tip) above ground -1.54..1.53 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 5.16 cm
+  terrain/run/steps_up  planted sole (lowest of heel, ball and toe tip) above ground -1.56..1.55 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 7.48 cm
+  terrain/walk/ramp_down  planted sole (lowest of heel, ball and toe tip) above ground -0.06..2.72 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 1.79 cm
+  terrain/walk/ramp_up  planted sole (lowest of heel, ball and toe tip) above ground -1.03..1.01 cm, toe tip 0.00 cm into a riser, slip max 0.00, pelvis second difference 2.98 cm
+  terrain/walk/steps_down  planted sole (lowest of heel, ball and toe tip) above ground -0.07..0.74 cm, toe tip 0.00 cm into a riser, slip max 0.38, pelvis second difference 4.58 cm
+  terrain/walk/steps_up  planted sole (lowest of heel, ball and toe tip) above ground -0.06..0.77 cm, toe tip 0.09 cm into a riser, slip max 0.00, pelvis second difference 1.67 cm
+
+helper bones recomputed at runtime against the Blender bake: largest difference 0.21 degrees (viewer/Dialogue pauldron_r frame 426.0)
+
+largest per-frame joint rotation (60 Hz)
+    78.6  interrupt/jump@0.30/knockdown_f  strap_02 78.6 deg/frame at 0.560 in knockdown_back frame 13.5
+    67.5  interrupt/deploy@0.60/knockup  Beacon 67.5 deg/frame at 0.160 in knockup_start frame 1.5
+    67.5  interrupt/deploy@0.60/dash  Beacon 67.5 deg/frame at 0.160 in dash_r frame 1.5
+    63.9  interrupt/deploy@0.60/knockdown_b  Beacon 63.9 deg/frame at 0.160 in knockdown_front frame 1.5
+    63.9  interrupt/deploy@0.60/knockdown_f  Beacon 63.9 deg/frame at 0.160 in knockdown_back frame 1.5
+    63.9  interrupt/deploy@0.60/death_f  Beacon 63.9 deg/frame at 0.160 in death_front frame 1.5
+    63.9  interrupt/deploy@0.60/death_b  Beacon 63.9 deg/frame at 0.160 in death_back frame 1.5
+    62.1  rate/melee@1.5x  lowerarm_twist_02_r 62.1 deg/frame at 0.250 in melee_1 frame 11.3
+    61.5  interrupt/deploy@1.20/knockup  Beacon 61.5 deg/frame at 0.160 in knockup_start frame 1.5
+    61.5  interrupt/deploy@1.20/dash  Beacon 61.5 deg/frame at 0.160 in dash_r frame 1.5
+    61.0  interrupt/prone_back@0.30/death_b  hair_01 61.0 deg/frame at 0.193 in death_front frame 23.5
+    61.0  interrupt/prone_back@0.30/death_f  hair_01 61.0 deg/frame at 0.193 in death_front frame 23.5
+    59.4  interrupt/jump@0.55/knockup  strap_02 59.4 deg/frame at 1.493 in knockdown_back frame 12.0
+    59.2  interrupt/jump@0.30/knockup  strap_02 59.2 deg/frame at 1.543 in knockdown_back frame 12.0
+    58.6  terrain/run/steps_down  calf_l t=1.117
+    58.1  interrupt/deploy@1.20/knockdown_b  Beacon 58.1 deg/frame at 0.160 in knockdown_front frame 1.5
+    58.1  interrupt/deploy@1.20/death_b  Beacon 58.1 deg/frame at 0.160 in death_back frame 1.5
+    58.1  interrupt/deploy@1.20/death_f  Beacon 58.1 deg/frame at 0.160 in death_front frame 1.5
+    58.1  interrupt/deploy@1.20/knockdown_f  Beacon 58.1 deg/frame at 0.160 in knockdown_back frame 1.5
+    56.9  interrupt/jump@0.02/knockup  strap_02 56.9 deg/frame at 1.493 in knockdown_back frame 12.0
+    56.9  interrupt/reload@0.70/knockup  Cell 56.9 deg/frame at 0.160 in knockup_start frame 1.5
+    56.8  interrupt/deploy@0.60/jump  Beacon 56.8 deg/frame at 0.160 in jump_start frame 1.5
+    56.6  interrupt/idle@0.40/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/hit  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/jump  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/stun  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/stun@0.10/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/knockdown_f  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/run@0.30/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/knockdown_b  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/interrupt  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/knockup  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/sleep@0.20/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/channel_start@0.10/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/channel_loop@0.05/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/channel_start@0.40/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/move  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/knockup@0.10/dash  strap_02 56.6 deg/frame at 0.810 in knockdown_back frame 12.0
+    56.6  interrupt/charge_start@0.20/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0
+    56.6  interrupt/ranged_burst@0.20/knockup  strap_02 56.6 deg/frame at 1.377 in knockdown_back frame 12.0

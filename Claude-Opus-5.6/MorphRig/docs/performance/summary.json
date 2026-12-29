@@ -1,0 +1,20 @@
+{
+  "instances_1": {
+    "frames": 10342, "seconds": 20.00, "average_fps": 517.1, "frames_over_16_67_ms": 0,
+    "resolution": [1920, 1080], "warm_up_seconds": 8,
+    "frame_ms": {"mean": 1.934, "median": 1.825, "p95": 2.641, "p99": 4.609, "max": 8.562},
+    "game_thread_ms": {"mean": 1.338, "median": 1.245, "p95": 1.954, "p99": 3.676, "max": 7.570},
+    "render_thread_ms": {"mean": 1.494, "median": 1.449, "p95": 1.918, "p99": 2.329, "max": 5.049},
+    "gpu_ms": {"mean": 1.669, "median": 1.667, "p95": 1.719, "p99": 1.750, "max": 2.009},
+    "process_ram_mib": 1862, "frame_generation": false
+  },
+  "instances_10": {
+    "frames": 8042, "seconds": 20.00, "average_fps": 402.1, "frames_over_16_67_ms": 0,
+    "resolution": [1920, 1080], "warm_up_seconds": 8,
+    "frame_ms": {"mean": 2.487, "median": 2.387, "p95": 3.558, "p99": 5.146, "max": 8.573},
+    "game_thread_ms": {"mean": 1.915, "median": 1.829, "p95": 2.642, "p99": 4.513, "max": 7.925},
+    "render_thread_ms": {"mean": 1.732, "median": 1.703, "p95": 2.187, "p99": 2.601, "max": 7.442},
+    "gpu_ms": {"mean": 2.238, "median": 2.235, "p95": 2.322, "p99": 2.397, "max": 2.808},
+    "process_ram_mib": 1867, "frame_generation": false
+  }
+}

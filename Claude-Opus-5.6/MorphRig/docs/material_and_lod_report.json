@@ -1,0 +1,299 @@
+{
+ "asset": "/Game/MorphRig/Character/SK_Operative",
+ "measured_in": "Unreal Engine 5.8.3, packaged Linux client (textures) and imported asset (geometry)",
+ "height_cm": 180.0,
+ "lowest_point_cm": -0.0,
+ "import_scale": 1.0,
+ "lods": [
+  {
+   "lod": 0,
+   "triangles": 76868,
+   "limit": 80000,
+   "within_limit": true,
+   "vertices_after_import": 54194,
+   "material_slots": 5,
+   "max_bone_influences": 7,
+   "weighted_bones": 91,
+   "screen_size": 1.0,
+   "source": "export/Operative.fbx"
+  },
+  {
+   "lod": 1,
+   "triangles": 35609,
+   "limit": 40000,
+   "within_limit": true,
+   "vertices_after_import": 29513,
+   "material_slots": 5,
+   "max_bone_influences": 7,
+   "weighted_bones": 91,
+   "screen_size": 0.32,
+   "source": "export/Operative_LOD1.fbx"
+  },
+  {
+   "lod": 2,
+   "triangles": 18928,
+   "limit": 20000,
+   "within_limit": true,
+   "vertices_after_import": 17379,
+   "material_slots": 5,
+   "max_bone_influences": 7,
+   "weighted_bones": 91,
+   "screen_size": 0.13,
+   "source": "export/Operative_LOD2.fbx"
+  }
+ ],
+ "material_slots": {
+  "count": 5,
+  "limit": 8,
+  "slots": [
+   {
+    "slot": "Skin",
+    "material": "/Game/MorphRig/Materials/M_Operative_Skin",
+    "team_variants": [
+     "MI_Operative_Skin_TeamA",
+     "MI_Operative_Skin_TeamB"
+    ],
+    "textures": [
+     "T_Operative_Skin_BaseColor",
+     "T_Operative_Skin_Normal",
+     "T_Operative_Skin_ORM"
+    ],
+    "note": "subsurface profile, inlay glow from ORM alpha; the roughness map doubles as a mask: enamel and nails scatter little light, the mouth cavity has no highlights"
+   },
+   {
+    "slot": "Eyes",
+    "material": "/Game/MorphRig/Materials/M_Operative_Eyes",
+    "team_variants": [
+     "MI_Operative_Eyes_TeamA",
+     "MI_Operative_Eyes_TeamB"
+    ],
+    "textures": [
+     "T_Operative_Eyes_BaseColor",
+     "T_Operative_Eyes_Normal",
+     "T_Operative_Eyes_ORM"
+    ],
+    "note": "default lit, iris ring glow from ORM alpha"
+   },
+   {
+    "slot": "Hair",
+    "material": "/Game/MorphRig/Materials/M_Operative_Hair",
+    "team_variants": [
+     "MI_Operative_Hair_TeamA",
+     "MI_Operative_Hair_TeamB"
+    ],
+    "textures": [
+     "T_Operative_Hair_BaseColor",
+     "T_Operative_Hair_Normal",
+     "T_Operative_Hair_ORM"
+    ],
+    "note": "masked, two-sided strands"
+   },
+   {
+    "slot": "Suit",
+    "material": "/Game/MorphRig/Materials/M_Operative_Suit",
+    "team_variants": [
+     "MI_Operative_Suit_TeamA",
+     "MI_Operative_Suit_TeamB"
+    ],
+    "textures": [
+     "T_Operative_Suit_BaseColor",
+     "T_Operative_Suit_Normal",
+     "T_Operative_Suit_ORM",
+     "T_Operative_Suit_Mask"
+    ],
+    "note": "team accent, icon and glow from the mask texture"
+   },
+   {
+    "slot": "Armor",
+    "material": "/Game/MorphRig/Materials/M_Operative_Armor",
+    "team_variants": [
+     "MI_Operative_Armor_TeamA",
+     "MI_Operative_Armor_TeamB"
+    ],
+    "textures": [
+     "T_Operative_Armor_BaseColor",
+     "T_Operative_Armor_Normal",
+     "T_Operative_Armor_ORM",
+     "T_Operative_Armor_Mask"
+    ],
+    "note": "team accent, icon and glow from the mask texture; also cyber arm, emitter, cell, blade and beacon"
+   }
+  ]
+ },
+ "props_in_the_same_slots": [
+  "wrist emitter",
+  "forearm blade",
+  "power cell",
+  "beacon"
+ ],
+ "bones": {
+  "total": 93,
+  "weighted_lod0": 91,
+  "roots": 1,
+  "effective_influence_limit": 8
+ },
+ "morph_targets": 43,
+ "sockets": 20,
+ "textures": {
+  "largest_side_px": 4096,
+  "limit_px": 4096,
+  "gpu_total_mib": 254.7,
+  "list": [
+   {
+    "name": "T_Operative_Skin_BaseColor",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Skin_Normal",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC5",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Skin_ORM",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Eyes_BaseColor",
+    "size": [
+     1024,
+     1024
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 1.34
+   },
+   {
+    "name": "T_Operative_Eyes_Normal",
+    "size": [
+     1024,
+     1024
+    ],
+    "gpu_format": "PF_BC5",
+    "gpu_mib": 1.34
+   },
+   {
+    "name": "T_Operative_Eyes_ORM",
+    "size": [
+     1024,
+     1024
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 1.34
+   },
+   {
+    "name": "T_Operative_Hair_BaseColor",
+    "size": [
+     2048,
+     2048
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 5.34
+   },
+   {
+    "name": "T_Operative_Hair_Normal",
+    "size": [
+     2048,
+     2048
+    ],
+    "gpu_format": "PF_BC5",
+    "gpu_mib": 5.34
+   },
+   {
+    "name": "T_Operative_Hair_ORM",
+    "size": [
+     2048,
+     2048
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 5.34
+   },
+   {
+    "name": "T_Operative_Suit_BaseColor",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Suit_Normal",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC5",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Suit_ORM",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Suit_Mask",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Armor_BaseColor",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Armor_Normal",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC5",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Armor_ORM",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   },
+   {
+    "name": "T_Operative_Armor_Mask",
+    "size": [
+     4096,
+     4096
+    ],
+    "gpu_format": "PF_BC7",
+    "gpu_mib": 21.34
+   }
+  ],
+  "note": "GPU size with all mips in the cooked format, shared by all instances and both teams"
+ },
+ "lod_method": "Soft parts: LOD0 is the subdivided cage, LOD1 keeps the subdivision only in selected regions, LOD2 is the plain cage. Hard parts are decimated, the hair has fewer strips. All LODs share skeleton, UV layout, materials and morph names."
+}

@@ -1,0 +1,30 @@
+{
+  "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+  "cpu_cores": 16, "cpu_threads": 32,
+  "ram_gib": 91.9,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "driver": "595.71",
+  "rhi": "Vulkan",
+  "os": "nixos26.05",
+  "build": "Development",
+  "character_texture_bytes_all_mips": 267075072,
+  "textures": [
+    {"name": "T_Operative_Skin_BaseColor", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Skin_Normal", "size": [4096, 4096], "format": "PF_BC5", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Skin_ORM", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Eyes_BaseColor", "size": [1024, 1024], "format": "PF_BC7", "gpu_bytes": 1400320},
+    {"name": "T_Operative_Eyes_Normal", "size": [1024, 1024], "format": "PF_BC5", "gpu_bytes": 1400320},
+    {"name": "T_Operative_Eyes_ORM", "size": [1024, 1024], "format": "PF_BC7", "gpu_bytes": 1400320},
+    {"name": "T_Operative_Hair_BaseColor", "size": [2048, 2048], "format": "PF_BC7", "gpu_bytes": 5594624},
+    {"name": "T_Operative_Hair_Normal", "size": [2048, 2048], "format": "PF_BC5", "gpu_bytes": 5594624},
+    {"name": "T_Operative_Hair_ORM", "size": [2048, 2048], "format": "PF_BC7", "gpu_bytes": 5594624},
+    {"name": "T_Operative_Suit_BaseColor", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Suit_Normal", "size": [4096, 4096], "format": "PF_BC5", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Suit_ORM", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Suit_Mask", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Armor_BaseColor", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Armor_Normal", "size": [4096, 4096], "format": "PF_BC5", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Armor_ORM", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840},
+    {"name": "T_Operative_Armor_Mask", "size": [4096, 4096], "format": "PF_BC7", "gpu_bytes": 22371840}
+  ]
+}

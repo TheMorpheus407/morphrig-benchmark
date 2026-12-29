@@ -1,0 +1,720 @@
+[   0.000] SHOWCASE  begin, 199 steps, fixed step 1/60 s
+[   1.317] STATE     idle -> greet  input
+[   1.967] EVENT     salute_peak  clip=greet frame=20 loop=0 play=2
+[   3.250] STATE     greet -> idle  finished
+[   3.417] STATE     idle -> move  travel
+[   3.567] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=4
+[   3.967] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=4
+[   4.067] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=4
+[   4.450] FOOT      foot_contact_l  clip=walk_fr frame=0 loop=1 play=4
+[   4.550] FOOT      foot_off_r  clip=walk_fr frame=3 loop=1 play=4
+[   4.917] FOOT      foot_contact_r  clip=walk_fr frame=14 loop=1 play=4
+[   5.017] FOOT      foot_off_l  clip=walk_fr frame=17 loop=1 play=4
+[   5.367] FOOT      foot_contact_l  clip=walk_r frame=0 loop=2 play=4
+[   5.467] FOOT      foot_off_r  clip=walk_r frame=3 loop=2 play=4
+[   5.800] FOOT      foot_contact_r  clip=walk_r frame=13 loop=2 play=4
+[   5.900] FOOT      foot_off_l  clip=walk_r frame=16 loop=2 play=4
+[   6.233] FOOT      foot_contact_l  clip=walk_br frame=0 loop=3 play=4
+[   6.333] FOOT      foot_off_r  clip=walk_br frame=3 loop=3 play=4
+[   6.700] FOOT      foot_contact_r  clip=walk_br frame=14 loop=3 play=4
+[   6.800] FOOT      foot_off_l  clip=walk_br frame=17 loop=3 play=4
+[   7.183] FOOT      foot_contact_l  clip=walk_b frame=0 loop=4 play=4
+[   7.283] FOOT      foot_off_r  clip=walk_b frame=3 loop=4 play=4
+[   7.683] FOOT      foot_contact_r  clip=walk_b frame=15 loop=4 play=4
+[   7.783] FOOT      foot_off_l  clip=walk_b frame=18 loop=4 play=4
+[   8.150] FOOT      foot_contact_l  clip=walk_bl frame=0 loop=5 play=4
+[   8.250] FOOT      foot_off_r  clip=walk_bl frame=3 loop=5 play=4
+[   8.617] FOOT      foot_contact_r  clip=walk_bl frame=14 loop=5 play=4
+[   8.717] FOOT      foot_off_l  clip=walk_l frame=16 loop=5 play=4
+[   9.050] FOOT      foot_contact_l  clip=walk_l frame=0 loop=6 play=4
+[   9.150] FOOT      foot_off_r  clip=walk_l frame=3 loop=6 play=4
+[   9.483] FOOT      foot_contact_r  clip=walk_l frame=13 loop=6 play=4
+[   9.583] FOOT      foot_off_l  clip=walk_fl frame=17 loop=6 play=4
+[   9.933] FOOT      foot_contact_l  clip=walk_fl frame=0 loop=7 play=4
+[  10.033] FOOT      foot_off_r  clip=walk_fl frame=3 loop=7 play=4
+[  10.417] FOOT      foot_contact_r  clip=walk_fl frame=14 loop=7 play=4
+[  10.517] STATE     move -> idle  stopped
+[  10.900] STATE     idle -> start_f  run start
+[  11.183] FOOT      foot_contact_r  clip=start_f frame=9 loop=0 play=6
+[  11.217] FOOT      foot_off_l  clip=start_f frame=10 loop=0 play=6
+[  11.483] STATE     start_f -> move  start done
+[  11.683] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=7
+[  11.817] FOOT      foot_contact_r  clip=run_fr frame=10 loop=0 play=7
+[  12.017] FOOT      foot_off_r  clip=run_fr frame=16 loop=0 play=7
+[  12.150] FOOT      foot_contact_l  clip=run_fr frame=0 loop=1 play=7
+[  12.333] FOOT      foot_off_l  clip=run_fr frame=6 loop=1 play=7
+[  12.350] FOOT      foot_off_l  clip=run_r frame=6 loop=1 play=7
+[  12.450] FOOT      foot_contact_r  clip=run_r frame=9 loop=1 play=7
+[  12.650] FOOT      foot_off_r  clip=run_r frame=15 loop=1 play=7
+[  12.733] FOOT      foot_contact_l  clip=run_r frame=0 loop=2 play=7
+[  12.783] FOOT      foot_off_r  clip=walk_r frame=3 loop=2 play=7
+[  12.917] FOOT      foot_contact_r  clip=walk_r frame=13 loop=2 play=7
+[  12.950] FOOT      foot_off_l  clip=walk_br frame=17 loop=2 play=7
+[  13.033] FOOT      foot_off_r  clip=run_br frame=16 loop=2 play=7
+[  13.150] FOOT      foot_contact_l  clip=run_br frame=0 loop=3 play=7
+[  13.350] FOOT      foot_off_l  clip=run_b frame=6 loop=3 play=7
+[  13.483] FOOT      foot_contact_r  clip=run_b frame=10 loop=3 play=7
+[  13.683] FOOT      foot_off_r  clip=run_b frame=16 loop=3 play=7
+[  13.817] FOOT      foot_contact_l  clip=run_b frame=0 loop=4 play=7
+[  14.017] FOOT      foot_off_l  clip=run_b frame=6 loop=4 play=7
+[  14.150] FOOT      foot_contact_r  clip=run_b frame=10 loop=4 play=7
+[  14.350] FOOT      foot_off_r  clip=run_bl frame=16 loop=4 play=7
+[  14.467] FOOT      foot_contact_l  clip=run_bl frame=0 loop=5 play=7
+[  14.667] FOOT      foot_off_l  clip=run_bl frame=6 loop=5 play=7
+[  14.800] FOOT      foot_contact_r  clip=run_bl frame=10 loop=5 play=7
+[  15.000] FOOT      foot_off_r  clip=run_l frame=15 loop=5 play=7
+[  15.100] FOOT      foot_contact_l  clip=run_l frame=0 loop=6 play=7
+[  15.300] FOOT      foot_off_l  clip=run_l frame=6 loop=6 play=7
+[  15.400] FOOT      foot_contact_r  clip=run_l frame=9 loop=6 play=7
+[  15.583] FOOT      foot_off_r  clip=run_fl frame=16 loop=6 play=7
+[  15.717] FOOT      foot_contact_l  clip=run_fl frame=0 loop=7 play=7
+[  15.900] FOOT      foot_off_l  clip=run_fl frame=6 loop=7 play=7
+[  16.050] FOOT      foot_contact_r  clip=run_fl frame=10 loop=7 play=7
+[  16.117] FOOT      foot_off_l  clip=walk_fl frame=17 loop=7 play=7
+[  16.400] STATE     move -> idle  stopped
+[  16.450] STATE     idle -> start_f  run start
+[  16.733] FOOT      foot_contact_r  clip=start_f frame=9 loop=0 play=9
+[  16.767] FOOT      foot_off_l  clip=start_f frame=10 loop=0 play=9
+[  17.033] STATE     start_f -> move  start done
+[  17.233] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=10
+[  17.367] FOOT      foot_contact_r  clip=run_f frame=10 loop=0 play=10
+[  17.567] FOOT      foot_off_r  clip=run_f frame=16 loop=0 play=10
+[  17.700] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=10
+[  17.900] FOOT      foot_off_l  clip=run_f frame=6 loop=1 play=10
+[  18.033] FOOT      foot_contact_r  clip=run_f frame=10 loop=1 play=10
+[  18.183] FOOT      foot_off_r  clip=sprint_f frame=12 loop=1 play=10
+[  18.333] FOOT      foot_contact_l  clip=sprint_f frame=0 loop=2 play=10
+[  18.467] FOOT      foot_off_l  clip=sprint_f frame=4 loop=2 play=10
+[  18.600] FOOT      foot_contact_r  clip=sprint_f frame=8 loop=2 play=10
+[  18.733] FOOT      foot_off_r  clip=sprint_f frame=12 loop=2 play=10
+[  18.867] FOOT      foot_contact_l  clip=sprint_f frame=0 loop=3 play=10
+[  19.000] FOOT      foot_off_l  clip=sprint_f frame=4 loop=3 play=10
+[  19.133] FOOT      foot_contact_r  clip=sprint_f frame=8 loop=3 play=10
+[  19.267] FOOT      foot_off_r  clip=sprint_f frame=12 loop=3 play=10
+[  19.400] FOOT      foot_contact_l  clip=run_f frame=0 loop=4 play=10
+[  19.600] FOOT      foot_off_l  clip=run_f frame=6 loop=4 play=10
+[  19.733] FOOT      foot_contact_r  clip=run_f frame=10 loop=4 play=10
+[  19.933] FOOT      foot_off_r  clip=run_f frame=16 loop=4 play=10
+[  20.017] STATE     move -> stop_f  brake
+[  20.017] FOOT      foot_contact_l  clip=stop_f frame=0 loop=0 play=11
+[  20.233] FOOT      foot_contact_r  clip=stop_f frame=7 loop=0 play=11
+[  20.500] FOOT      foot_contact_l  clip=stop_f frame=15 loop=0 play=11
+[  20.667] STATE     stop_f -> idle  finished
+[  20.750] STATE     idle -> turn_l90  -90 degrees
+[  21.050] FOOT      foot_contact_l  clip=turn_l90 frame=9 loop=0 play=13
+[  21.350] FOOT      foot_contact_r  clip=turn_l90 frame=18 loop=0 play=13
+[  21.500] STATE     turn_l90 -> idle  finished
+[  21.867] STATE     idle -> turn_r90  90 degrees
+[  22.167] FOOT      foot_contact_r  clip=turn_r90 frame=9 loop=0 play=15
+[  22.466] FOOT      foot_contact_l  clip=turn_r90 frame=18 loop=0 play=15
+[  22.616] STATE     turn_r90 -> idle  finished
+[  23.083] STATE     idle -> start_f  run start
+[  23.366] FOOT      foot_contact_r  clip=start_f frame=9 loop=0 play=17
+[  23.400] FOOT      foot_off_l  clip=start_f frame=10 loop=0 play=17
+[  23.666] STATE     start_f -> move  start done
+[  23.866] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=18
+[  24.000] FOOT      foot_contact_r  clip=run_f frame=10 loop=0 play=18
+[  24.216] FOOT      foot_off_r  clip=run_f frame=16 loop=0 play=18
+[  24.350] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=18
+[  24.716] FOOT      foot_contact_r  clip=walk_br frame=14 loop=1 play=18
+[  24.883] FOOT      foot_off_l  clip=walk_f frame=18 loop=1 play=18
+[  25.050] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=18
+[  25.183] FOOT      foot_contact_l  clip=run_f frame=0 loop=2 play=18
+[  25.383] FOOT      foot_off_l  clip=run_f frame=6 loop=2 play=18
+[  25.516] FOOT      foot_contact_r  clip=run_f frame=10 loop=2 play=18
+[  25.716] FOOT      foot_off_r  clip=run_f frame=16 loop=2 play=18
+[  25.850] FOOT      foot_contact_l  clip=run_f frame=0 loop=3 play=18
+[  26.050] FOOT      foot_off_l  clip=run_f frame=6 loop=3 play=18
+[  26.183] FOOT      foot_contact_r  clip=run_f frame=10 loop=3 play=18
+[  26.266] FOOT      foot_off_l  clip=walk_f frame=18 loop=3 play=18
+[  26.500] STATE     move -> idle  stopped
+[  26.550] STATE     idle -> jump_start  input
+[  26.800] EVENT     takeoff  clip=jump_start frame=8 loop=0 play=20
+[  26.933] STATE     jump_start -> jump_air  sustain
+[  27.700] LAND      impact 458 cm/s
+[  27.700] STATE     jump_air -> jump_land  soft landing
+[  27.716] EVENT     land  clip=jump_land frame=0 loop=0 play=22
+[  27.733] FOOT      foot_contact_l  clip=jump_land frame=1 loop=0 play=22
+[  27.733] FOOT      foot_contact_r  clip=jump_land frame=1 loop=0 play=22
+[  28.033] EVENT     recovery  clip=jump_land frame=10 loop=0 play=22
+[  28.300] STATE     jump_land -> idle  finished
+[  28.316] STANCE    idle_combat
+[  28.366] STATE     idle -> move  travel
+[  28.516] FOOT      foot_off_l  clip=walk_l frame=16 loop=0 play=24
+[  28.633] FOOT      foot_off_r  clip=run_fl frame=16 loop=0 play=24
+[  28.766] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=24
+[  28.950] FOOT      foot_off_l  clip=run_f frame=6 loop=1 play=24
+[  29.083] FOOT      foot_contact_r  clip=run_f frame=10 loop=1 play=24
+[  29.283] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=24
+[  29.383] STATE     move -> jump_start  input
+[  29.500] EVENT     takeoff  clip=jump_start frame=8 loop=0 play=25
+[  29.633] STATE     jump_start -> jump_air  sustain
+[  30.400] LAND      impact 458 cm/s
+[  30.400] STATE     jump_air -> move  landed in motion
+[  30.600] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=27
+[  30.750] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=27
+[  30.833] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=27
+[  31.033] STATE     move -> idle  stopped
+[  31.083] STATE     idle -> move  travel
+[  31.233] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=29
+[  31.633] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=29
+[  31.733] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=29
+[  32.133] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=29
+[  32.150] AIR       left the ground
+[  32.150] STATE     move -> jump_air  no floor
+[  32.666] STATE     jump_air -> fall  long fall
+[  32.966] LAND      impact 882 cm/s
+[  32.966] STATE     fall -> land_heavy  hard impact
+[  32.983] EVENT     land  clip=land_heavy frame=0 loop=0 play=32
+[  33.000] FOOT      foot_contact_l  clip=land_heavy frame=1 loop=0 play=32
+[  33.000] FOOT      foot_contact_r  clip=land_heavy frame=1 loop=0 play=32
+[  33.133] EVENT     hand_contact_l  clip=land_heavy frame=5 loop=0 play=32
+[  33.566] EVENT     recovery  clip=land_heavy frame=18 loop=0 play=32
+[  34.050] STATE     land_heavy -> idle  finished
+[  34.850] STATE     idle -> dash_f  input
+[  34.900] EVENT     dash_begin  clip=dash_f frame=2 loop=0 play=34
+[  35.133] FOOT      foot_contact_l  clip=dash_f frame=9 loop=0 play=34
+[  35.200] EVENT     dash_end  clip=dash_f frame=11 loop=0 play=34
+[  35.233] FOOT      foot_contact_r  clip=dash_f frame=12 loop=0 play=34
+[  35.300] STATE     dash_f -> idle  finished
+[  35.583] STATE     idle -> dash_b  input
+[  35.633] EVENT     dash_begin  clip=dash_b frame=2 loop=0 play=36
+[  35.866] FOOT      foot_contact_r  clip=dash_b frame=9 loop=0 play=36
+[  35.933] EVENT     dash_end  clip=dash_b frame=11 loop=0 play=36
+[  35.966] FOOT      foot_contact_l  clip=dash_b frame=12 loop=0 play=36
+[  36.033] STATE     dash_b -> idle  finished
+[  36.316] STATE     idle -> dash_l  input
+[  36.366] EVENT     dash_begin  clip=dash_l frame=2 loop=0 play=38
+[  36.600] FOOT      foot_contact_l  clip=dash_l frame=9 loop=0 play=38
+[  36.666] EVENT     dash_end  clip=dash_l frame=11 loop=0 play=38
+[  36.700] FOOT      foot_contact_r  clip=dash_l frame=12 loop=0 play=38
+[  36.766] STATE     dash_l -> idle  finished
+[  37.050] STATE     idle -> dash_r  input
+[  37.100] EVENT     dash_begin  clip=dash_r frame=2 loop=0 play=40
+[  37.333] FOOT      foot_contact_r  clip=dash_r frame=9 loop=0 play=40
+[  37.400] EVENT     dash_end  clip=dash_r frame=11 loop=0 play=40
+[  37.433] FOOT      foot_contact_l  clip=dash_r frame=12 loop=0 play=40
+[  37.500] STATE     dash_r -> idle  finished
+[  37.916] STATE     idle -> blink_out  input
+[  38.033] EVENT     dissolve_begin  clip=blink_out frame=4 loop=0 play=42
+[  38.233] EVENT     blink_teleport  clip=blink_out frame=10 loop=0 play=42
+[  38.233] TELEPORT  420 cm
+[  38.300] STATE     blink_out -> blink_in  sustain
+[  38.316] EVENT     dissolve_end_begin  clip=blink_in frame=0 loop=0 play=43
+[  38.400] FOOT      foot_contact_l  clip=blink_in frame=3 loop=0 play=43
+[  38.400] FOOT      foot_contact_r  clip=blink_in frame=3 loop=0 play=43
+[  38.600] EVENT     recovery  clip=blink_in frame=9 loop=0 play=43
+[  38.833] STATE     blink_in -> idle  finished
+[  43.816] STATE     idle -> move  travel
+[  43.966] FOOT      foot_off_r  clip=walk_r frame=3 loop=0 play=45
+[  44.216] LAYER     ranged_fire over move
+[  44.233] EVENT     aim_ready  clip=ranged_fire frame=4 loop=0 play=46
+[  44.266] EVENT     muzzle_1  clip=ranged_fire frame=5 loop=0 play=46
+[  44.283] FOOT      foot_contact_r  clip=walk_r frame=13 loop=0 play=45
+[  44.383] FOOT      foot_off_l  clip=walk_r frame=16 loop=0 play=45
+[  44.433] EVENT     recovery  clip=ranged_fire frame=10 loop=0 play=46
+[  44.599] LAYER     ranged_fire ends at frame 15.0: finished
+[  44.699] FOOT      foot_contact_l  clip=walk_r frame=0 loop=1 play=45
+[  44.799] FOOT      foot_off_r  clip=walk_r frame=3 loop=1 play=45
+[  44.816] LAYER     ranged_fire over move
+[  44.833] EVENT     aim_ready  clip=ranged_fire frame=4 loop=0 play=47
+[  44.866] EVENT     muzzle_1  clip=ranged_fire frame=5 loop=0 play=47
+[  45.033] EVENT     recovery  clip=ranged_fire frame=10 loop=0 play=47
+[  45.116] FOOT      foot_contact_r  clip=walk_br frame=14 loop=1 play=45
+[  45.199] FOOT      foot_off_l  clip=walk_br frame=17 loop=1 play=45
+[  45.199] LAYER     ranged_fire ends at frame 15.0: finished
+[  45.416] LAYER     ranged_fire over move
+[  45.433] EVENT     aim_ready  clip=ranged_fire frame=4 loop=0 play=48
+[  45.466] EVENT     muzzle_1  clip=ranged_fire frame=5 loop=0 play=48
+[  45.599] FOOT      foot_contact_l  clip=run_fl frame=0 loop=2 play=45
+[  45.633] EVENT     recovery  clip=ranged_fire frame=10 loop=0 play=48
+[  45.799] FOOT      foot_off_l  clip=run_l frame=6 loop=2 play=45
+[  45.799] LAYER     ranged_fire ends at frame 15.0: finished
+[  45.899] FOOT      foot_contact_r  clip=run_l frame=9 loop=2 play=45
+[  46.016] LAYER     ranged_burst over move
+[  46.033] EVENT     aim_ready  clip=ranged_burst frame=4 loop=0 play=49
+[  46.066] EVENT     muzzle_1  clip=ranged_burst frame=5 loop=0 play=49
+[  46.083] FOOT      foot_off_r  clip=run_l frame=15 loop=2 play=45
+[  46.183] FOOT      foot_contact_l  clip=run_l frame=0 loop=3 play=45
+[  46.199] EVENT     muzzle_2  clip=ranged_burst frame=9 loop=0 play=49
+[  46.333] EVENT     muzzle_3  clip=ranged_burst frame=13 loop=0 play=49
+[  46.383] FOOT      foot_off_l  clip=run_l frame=6 loop=3 play=45
+[  46.466] EVENT     recovery  clip=ranged_burst frame=17 loop=0 play=49
+[  46.483] FOOT      foot_contact_r  clip=run_l frame=9 loop=3 play=45
+[  46.566] FOOT      foot_off_l  clip=walk_l frame=16 loop=3 play=45
+[  46.716] LAYER     ranged_burst ends at frame 24.0: finished
+[  46.866] FOOT      foot_contact_l  clip=walk_br frame=0 loop=4 play=45
+[  47.066] FOOT      foot_off_l  clip=run_br frame=6 loop=4 play=45
+[  47.199] FOOT      foot_contact_r  clip=run_br frame=10 loop=4 play=45
+[  47.216] LAYER     reload over move
+[  47.499] EVENT     cell_grab  clip=reload frame=9 loop=0 play=50
+[  47.566] FOOT      foot_contact_l  clip=walk_r frame=0 loop=5 play=45
+[  47.599] EVENT     cell_detach  clip=reload frame=12 loop=0 play=50
+[  47.666] FOOT      foot_off_r  clip=walk_r frame=3 loop=5 play=45
+[  47.999] FOOT      foot_contact_r  clip=walk_r frame=13 loop=5 play=45
+[  48.049] EVENT     cell_swap  clip=reload frame=25 loop=0 play=50
+[  48.099] FOOT      foot_off_l  clip=walk_r frame=16 loop=5 play=45
+[  48.433] FOOT      foot_contact_l  clip=walk_r frame=0 loop=6 play=45
+[  48.533] FOOT      foot_off_r  clip=walk_r frame=3 loop=6 play=45
+[  48.583] EVENT     cell_insert  clip=reload frame=41 loop=0 play=50
+[  48.683] EVENT     reload_complete  clip=reload frame=44 loop=0 play=50
+[  48.866] FOOT      foot_contact_r  clip=walk_r frame=13 loop=6 play=45
+[  48.966] FOOT      foot_off_l  clip=walk_r frame=16 loop=6 play=45
+[  49.083] LAYER     reload ends at frame 56.0: finished
+[  49.316] FOOT      foot_contact_l  clip=walk_r frame=0 loop=7 play=45
+[  49.399] STATE     move -> idle  stopped
+[  49.433] LAYER     cast_directional over idle
+[  49.433] STATE     idle -> move  travel
+[  49.549] EVENT     cast_gather  clip=cast_directional frame=4 loop=0 play=52
+[  49.583] FOOT      foot_off_r  clip=walk_r frame=3 loop=0 play=53
+[  49.816] EVENT     cast_release  clip=cast_directional frame=12 loop=0 play=52
+[  49.916] FOOT      foot_contact_r  clip=walk_r frame=13 loop=0 play=53
+[  49.983] EVENT     recovery  clip=cast_directional frame=17 loop=0 play=52
+[  50.016] FOOT      foot_off_l  clip=walk_r frame=16 loop=0 play=53
+[  50.299] LAYER     cast_directional ends at frame 26.0: finished
+[  50.333] FOOT      foot_contact_l  clip=walk_r frame=0 loop=1 play=53
+[  50.433] FOOT      foot_off_r  clip=walk_r frame=3 loop=1 play=53
+[  50.616] STATE     move -> idle  stopped
+[  50.849] STATE     idle -> cast_ground  input
+[  50.999] EVENT     cast_gather  clip=cast_ground frame=5 loop=0 play=55
+[  51.366] EVENT     cast_release  clip=cast_ground frame=16 loop=0 play=55
+[  51.616] EVENT     recovery  clip=cast_ground frame=23 loop=0 play=55
+[  51.983] STATE     cast_ground -> idle  finished
+[  52.116] STATE     idle -> cast_self  input
+[  52.199] EVENT     cast_gather  clip=cast_self frame=3 loop=0 play=57
+[  52.533] EVENT     cast_release  clip=cast_self frame=13 loop=0 play=57
+[  52.733] EVENT     recovery  clip=cast_self frame=19 loop=0 play=57
+[  53.049] STATE     cast_self -> idle  finished
+[  53.116] STATE     idle -> channel_start  input
+[  53.433] FOOT      foot_contact_l  clip=channel_start frame=10 loop=0 play=59
+[  53.533] EVENT     channel_ready  clip=channel_start frame=13 loop=0 play=59
+[  53.633] EVENT     channel_begin  clip=channel_start frame=16 loop=0 play=59
+[  53.633] STATE     channel_start -> channel_loop  sustain
+[  53.649] EVENT     channel_tick  clip=channel_loop frame=0 loop=0 play=60
+[  54.233] EVENT     channel_tick  clip=channel_loop frame=18 loop=0 play=60
+[  54.483] INTERRUPT channel_loop at frame 25.0 loop 0: user interrupt
+[  54.483] STATE     channel_loop -> channel_interrupt  user interrupt
+[  54.483] EVENT     channel_break  clip=channel_interrupt frame=0 loop=0 play=61
+[  54.733] EVENT     recovery  clip=channel_interrupt frame=8 loop=0 play=61
+[  54.999] STATE     channel_interrupt -> idle  finished
+[  55.249] STATE     idle -> channel_start  input
+[  55.566] FOOT      foot_contact_l  clip=channel_start frame=10 loop=0 play=63
+[  55.666] EVENT     channel_ready  clip=channel_start frame=13 loop=0 play=63
+[  55.766] EVENT     channel_begin  clip=channel_start frame=16 loop=0 play=63
+[  55.766] STATE     channel_start -> channel_loop  sustain
+[  55.783] EVENT     channel_tick  clip=channel_loop frame=0 loop=0 play=64
+[  56.366] EVENT     channel_tick  clip=channel_loop frame=18 loop=0 play=64
+[  56.983] EVENT     channel_tick  clip=channel_loop frame=0 loop=1 play=64
+[  57.583] EVENT     channel_tick  clip=channel_loop frame=18 loop=1 play=64
+[  58.166] STATE     channel_loop -> channel_end  completed
+[  58.333] EVENT     channel_release  clip=channel_end frame=5 loop=0 play=65
+[  58.566] EVENT     recovery  clip=channel_end frame=12 loop=0 play=65
+[  58.833] STATE     channel_end -> idle  finished
+[  58.899] STATE     idle -> charge_start  input
+[  59.083] EVENT     charge_begin  clip=charge_start frame=6 loop=0 play=67
+[  59.549] EVENT     charge_full  clip=charge_start frame=20 loop=0 play=67
+[  59.549] STATE     charge_start -> charge_hold  sustain
+[  59.566] EVENT     charge_pulse  clip=charge_hold frame=0 loop=0 play=68
+[  60.049] EVENT     charge_pulse  clip=charge_hold frame=15 loop=0 play=68
+[  60.416] STATE     charge_hold -> charge_release  released
+[  60.599] EVENT     charge_release  clip=charge_release frame=6 loop=0 play=69
+[  60.866] EVENT     recovery  clip=charge_release frame=14 loop=0 play=69
+[  61.066] FOOT      foot_contact_r  clip=charge_release frame=20 loop=0 play=69
+[  61.216] STATE     charge_release -> idle  finished
+[  61.533] STATE     idle -> charge_start  input
+[  61.716] EVENT     charge_begin  clip=charge_start frame=6 loop=0 play=71
+[  62.183] EVENT     charge_full  clip=charge_start frame=20 loop=0 play=71
+[  62.183] STATE     charge_start -> charge_hold  sustain
+[  62.199] EVENT     charge_pulse  clip=charge_hold frame=0 loop=0 play=72
+[  62.599] INTERRUPT charge_hold at frame 12.0 loop 0: cancelled
+[  62.599] STATE     charge_hold -> charge_cancel  cancelled
+[  62.716] EVENT     charge_vent  clip=charge_cancel frame=4 loop=0 play=73
+[  62.916] EVENT     recovery  clip=charge_cancel frame=10 loop=0 play=73
+[  63.183] STATE     charge_cancel -> idle  finished
+[  63.249] STATE     idle -> melee_1  input
+[  63.333] EVENT     blade_extend  clip=melee_1 frame=3 loop=0 play=75
+[  63.533] EVENT     hit_window_begin  clip=melee_1 frame=9 loop=0 play=75
+[  63.616] CONTACT   melee_1 struck OperativeTarget_2147482368 once in window 1, frame 11.5
+[  63.683] QUEUE     combo
+[  63.699] EVENT     hit_window_end  clip=melee_1 frame=14 loop=0 play=75
+[  63.766] EVENT     combo_window  clip=melee_1 frame=16 loop=0 play=75
+[  63.766] STATE     melee_1 -> melee_2  combo
+[  63.866] EVENT     blade_extend  clip=melee_2 frame=3 loop=0 play=76
+[  64.066] EVENT     hit_window_begin  clip=melee_2 frame=9 loop=0 play=76
+[  64.116] CONTACT   melee_2 struck OperativeTarget_2147482368 once in window 1, frame 10.5
+[  64.233] QUEUE     combo
+[  64.233] EVENT     hit_window_end  clip=melee_2 frame=14 loop=0 play=76
+[  64.299] EVENT     combo_window  clip=melee_2 frame=16 loop=0 play=76
+[  64.299] STATE     melee_2 -> melee_3  combo
+[  64.466] EVENT     blade_extend  clip=melee_3 frame=5 loop=0 play=77
+[  64.733] EVENT     hit_window_begin  clip=melee_3 frame=13 loop=0 play=77
+[  64.766] FOOT      foot_contact_r  clip=melee_3 frame=14 loop=0 play=77
+[  64.799] CONTACT   melee_3 struck OperativeTarget_2147482368 once in window 1, frame 15.0
+[  64.899] EVENT     hit_window_end  clip=melee_3 frame=18 loop=0 play=77
+[  65.116] EVENT     recovery  clip=melee_3 frame=24 loop=0 play=77
+[  65.249] EVENT     blade_retract  clip=melee_3 frame=28 loop=0 play=77
+[  65.316] FOOT      foot_contact_r  clip=melee_3 frame=30 loop=0 play=77
+[  65.450] STATE     melee_3 -> idle  finished
+[  65.516] STATE     idle -> melee_1  input
+[  65.700] EVENT     blade_extend  clip=melee_1 frame=3 loop=0 play=79
+[  66.100] EVENT     hit_window_begin  clip=melee_1 frame=9 loop=0 play=79
+[  66.233] CONTACT   melee_1 struck OperativeTarget_2147482368 once in window 1, frame 11.0
+[  66.383] QUEUE     combo
+[  66.450] EVENT     hit_window_end  clip=melee_1 frame=14 loop=0 play=79
+[  66.583] EVENT     combo_window  clip=melee_1 frame=16 loop=0 play=79
+[  66.583] STATE     melee_1 -> melee_2  combo
+[  66.783] EVENT     blade_extend  clip=melee_2 frame=3 loop=0 play=80
+[  67.183] EVENT     hit_window_begin  clip=melee_2 frame=9 loop=0 play=80
+[  67.267] CONTACT   melee_2 struck OperativeTarget_2147482368 once in window 1, frame 10.2
+[  67.500] QUEUE     combo
+[  67.533] EVENT     hit_window_end  clip=melee_2 frame=14 loop=0 play=80
+[  67.667] EVENT     combo_window  clip=melee_2 frame=16 loop=0 play=80
+[  67.667] STATE     melee_2 -> melee_3  combo
+[  68.000] EVENT     blade_extend  clip=melee_3 frame=5 loop=0 play=81
+[  68.550] EVENT     hit_window_begin  clip=melee_3 frame=13 loop=0 play=81
+[  68.617] FOOT      foot_contact_r  clip=melee_3 frame=14 loop=0 play=81
+[  68.634] CONTACT   melee_3 struck OperativeTarget_2147482368 once in window 1, frame 14.5
+[  68.884] EVENT     hit_window_end  clip=melee_3 frame=18 loop=0 play=81
+[  69.284] EVENT     recovery  clip=melee_3 frame=24 loop=0 play=81
+[  69.550] EVENT     blade_retract  clip=melee_3 frame=28 loop=0 play=81
+[  69.684] FOOT      foot_contact_r  clip=melee_3 frame=30 loop=0 play=81
+[  69.950] STATE     melee_3 -> idle  finished
+[  70.017] STATE     idle -> melee_1  input
+[  70.067] EVENT     blade_extend  clip=melee_1 frame=3 loop=0 play=83
+[  70.201] EVENT     hit_window_begin  clip=melee_1 frame=9 loop=0 play=83
+[  70.267] CONTACT   melee_1 struck OperativeTarget_2147482368 once in window 1, frame 12.0
+[  70.301] QUEUE     combo
+[  70.317] EVENT     hit_window_end  clip=melee_1 frame=14 loop=0 play=83
+[  70.367] EVENT     combo_window  clip=melee_1 frame=16 loop=0 play=83
+[  70.367] STATE     melee_1 -> melee_2  combo
+[  70.434] EVENT     blade_extend  clip=melee_2 frame=3 loop=0 play=84
+[  70.567] EVENT     hit_window_begin  clip=melee_2 frame=9 loop=0 play=84
+[  70.617] CONTACT   melee_2 struck OperativeTarget_2147482368 once in window 1, frame 11.3
+[  70.667] QUEUE     combo
+[  70.684] EVENT     hit_window_end  clip=melee_2 frame=14 loop=0 play=84
+[  70.734] EVENT     combo_window  clip=melee_2 frame=16 loop=0 play=84
+[  70.734] STATE     melee_2 -> melee_3  combo
+[  70.851] EVENT     blade_extend  clip=melee_3 frame=5 loop=0 play=85
+[  71.034] EVENT     hit_window_begin  clip=melee_3 frame=13 loop=0 play=85
+[  71.051] FOOT      foot_contact_r  clip=melee_3 frame=14 loop=0 play=85
+[  71.067] CONTACT   melee_3 struck OperativeTarget_2147482368 once in window 1, frame 15.0
+[  71.151] EVENT     hit_window_end  clip=melee_3 frame=18 loop=0 play=85
+[  71.284] EVENT     recovery  clip=melee_3 frame=24 loop=0 play=85
+[  71.367] EVENT     blade_retract  clip=melee_3 frame=28 loop=0 play=85
+[  71.417] FOOT      foot_contact_r  clip=melee_3 frame=30 loop=0 play=85
+[  71.501] STATE     melee_3 -> idle  finished
+[  71.567] STATE     idle -> deploy  input
+[  71.851] EVENT     beacon_grab  clip=deploy frame=9 loop=0 play=87
+[  71.918] EVENT     beacon_attach  clip=deploy frame=11 loop=0 play=87
+[  72.468] EVENT     beacon_contact  clip=deploy frame=27 loop=0 play=87
+[  72.601] EVENT     beacon_release  clip=deploy frame=31 loop=0 play=87
+[  72.601] PROP      beacon released on the ground
+[  72.901] EVENT     recovery  clip=deploy frame=40 loop=0 play=87
+[  73.234] STATE     deploy -> idle  finished
+[  73.301] STATE     idle -> uplink_start  input
+[  73.751] EVENT     uplink_open  clip=uplink_start frame=14 loop=0 play=89
+[  74.035] EVENT     uplink_ready  clip=uplink_start frame=22 loop=0 play=89
+[  74.035] STATE     uplink_start -> uplink_loop  sustain
+[  74.235] EVENT     uplink_tap  clip=uplink_loop frame=6 loop=0 play=90
+[  74.468] EVENT     uplink_tap  clip=uplink_loop frame=13 loop=0 play=90
+[  74.701] EVENT     uplink_tap  clip=uplink_loop frame=20 loop=0 play=90
+[  74.918] INTERRUPT uplink_loop at frame 26.0 loop 0: movement input
+[  74.918] STATE     uplink_loop -> uplink_cancel  movement input
+[  75.002] EVENT     uplink_break  clip=uplink_cancel frame=3 loop=0 play=91
+[  75.202] EVENT     recovery  clip=uplink_cancel frame=9 loop=0 play=91
+[  75.218] CANCEL    uplink_cancel recovery by movement
+[  75.218] STATE     uplink_cancel -> move  moved out of recovery
+[  75.368] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=92
+[  75.752] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=92
+[  75.902] STATE     move -> idle  stopped
+[  76.085] STATE     idle -> uplink_start  input
+[  76.535] EVENT     uplink_open  clip=uplink_start frame=14 loop=0 play=94
+[  76.819] EVENT     uplink_ready  clip=uplink_start frame=22 loop=0 play=94
+[  76.819] STATE     uplink_start -> uplink_loop  sustain
+[  77.019] EVENT     uplink_tap  clip=uplink_loop frame=6 loop=0 play=95
+[  77.252] EVENT     uplink_tap  clip=uplink_loop frame=13 loop=0 play=95
+[  77.485] EVENT     uplink_tap  clip=uplink_loop frame=20 loop=0 play=95
+[  78.436] EVENT     uplink_tap  clip=uplink_loop frame=6 loop=1 play=95
+[  78.669] EVENT     uplink_tap  clip=uplink_loop frame=13 loop=1 play=95
+[  78.902] EVENT     uplink_tap  clip=uplink_loop frame=20 loop=1 play=95
+[  79.619] STATE     uplink_loop -> uplink_end  completed
+[  79.786] EVENT     uplink_confirm  clip=uplink_end frame=5 loop=0 play=96
+[  79.953] EVENT     uplink_complete  clip=uplink_end frame=10 loop=0 play=96
+[  80.086] EVENT     recovery  clip=uplink_end frame=14 loop=0 play=96
+[  80.136] STATE     uplink_end -> blink_out  input
+[  80.253] EVENT     dissolve_begin  clip=blink_out frame=4 loop=0 play=97
+[  80.453] EVENT     blink_teleport  clip=blink_out frame=10 loop=0 play=97
+[  80.453] TELEPORT  420 cm
+[  80.519] STATE     blink_out -> blink_in  sustain
+[  80.536] EVENT     dissolve_end_begin  clip=blink_in frame=0 loop=0 play=98
+[  80.619] FOOT      foot_contact_l  clip=blink_in frame=3 loop=0 play=98
+[  80.619] FOOT      foot_contact_r  clip=blink_in frame=3 loop=0 play=98
+[  80.819] EVENT     recovery  clip=blink_in frame=9 loop=0 play=98
+[  81.053] STATE     blink_in -> idle  finished
+[  81.120] HIT       hit_f additive over idle
+[  81.670] HIT       hit_b additive over idle
+[  82.220] HIT       hit_l additive over idle
+[  82.770] HIT       hit_r additive over idle
+[  83.270] STATE     idle -> start_f  run start
+[  83.553] FOOT      foot_contact_r  clip=start_f frame=9 loop=0 play=100
+[  83.587] FOOT      foot_off_l  clip=start_f frame=10 loop=0 play=100
+[  83.720] HIT       hit_f additive over start_f
+[  83.853] STATE     start_f -> move  start done
+[  84.053] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=101
+[  84.170] HIT       hit_r additive over move
+[  84.187] FOOT      foot_contact_r  clip=run_f frame=10 loop=0 play=101
+[  84.404] FOOT      foot_off_r  clip=run_f frame=16 loop=0 play=101
+[  84.537] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=101
+[  84.620] HIT       hit_b additive over move
+[  84.737] FOOT      foot_off_l  clip=run_f frame=6 loop=1 play=101
+[  84.870] FOOT      foot_contact_r  clip=run_f frame=10 loop=1 play=101
+[  85.070] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=101
+[  85.154] STATE     move -> stop_f  brake
+[  85.154] FOOT      foot_contact_l  clip=stop_f frame=0 loop=0 play=102
+[  85.370] FOOT      foot_contact_r  clip=stop_f frame=7 loop=0 play=102
+[  85.637] FOOT      foot_contact_l  clip=stop_f frame=15 loop=0 play=102
+[  85.804] STATE     stop_f -> idle  finished
+[  85.837] STANCE    idle_wounded
+[  87.454] STATE     idle -> move  travel
+[  87.621] FOOT      foot_off_r  clip=walk_l frame=3 loop=0 play=104
+[  88.088] FOOT      foot_contact_r  clip=walk_l frame=13 loop=0 play=104
+[  88.238] FOOT      foot_off_l  clip=walk_l frame=16 loop=0 play=104
+[  88.721] FOOT      foot_contact_l  clip=walk_l frame=0 loop=1 play=104
+[  88.854] FOOT      foot_off_r  clip=walk_l frame=3 loop=1 play=104
+[  89.188] STATE     move -> idle  stopped
+[  89.205] STANCE    idle_combat
+[  89.221] EFFECT    root 1.8s
+[  89.571] LAYER     ranged_fire over idle
+[  89.688] EVENT     aim_ready  clip=ranged_fire frame=4 loop=0 play=106
+[  89.721] EVENT     muzzle_1  clip=ranged_fire frame=5 loop=0 play=106
+[  89.888] EVENT     recovery  clip=ranged_fire frame=10 loop=0 play=106
+[  90.055] LAYER     ranged_fire ends at frame 15.0: finished
+[  90.271] LAYER     ranged_burst over idle
+[  90.388] EVENT     aim_ready  clip=ranged_burst frame=4 loop=0 play=107
+[  90.422] EVENT     muzzle_1  clip=ranged_burst frame=5 loop=0 play=107
+[  90.555] EVENT     muzzle_2  clip=ranged_burst frame=9 loop=0 play=107
+[  90.688] EVENT     muzzle_3  clip=ranged_burst frame=13 loop=0 play=107
+[  90.822] EVENT     recovery  clip=ranged_burst frame=17 loop=0 play=107
+[  91.022] EFFECT    root ended
+[  91.022] STATE     idle -> move  travel
+[  91.072] LAYER     ranged_burst ends at frame 24.0: finished
+[  91.172] STATE     move -> idle  stopped
+[  91.388] EFFECT    silence 1.0s
+[  91.388] REJECT    cast_self in idle: silenced
+[  92.305] STATE     idle -> move  travel
+[  92.389] EFFECT    silence ended
+[  92.455] FOOT      foot_off_l  clip=walk_fr frame=17 loop=0 play=110
+[  92.589] FOOT      foot_off_r  clip=run_f frame=16 loop=0 play=110
+[  92.722] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=110
+[  92.922] FOOT      foot_off_l  clip=run_f frame=6 loop=1 play=110
+[  93.055] FOOT      foot_contact_r  clip=run_f frame=10 loop=1 play=110
+[  93.255] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=110
+[  93.322] EFFECT    stasis 1.2s
+[  94.522] EFFECT    stasis ended
+[  94.706] FOOT      foot_contact_l  clip=walk_f frame=0 loop=2 play=110
+[  94.922] FOOT      foot_off_l  clip=run_f frame=6 loop=2 play=110
+[  95.056] FOOT      foot_contact_r  clip=run_f frame=10 loop=2 play=110
+[  95.139] FOOT      foot_off_l  clip=walk_f frame=18 loop=2 play=110
+[  95.373] STATE     move -> idle  stopped
+[  95.423] EFFECT    fear 1.0s
+[  95.423] STATE     idle -> move  travel
+[  95.556] FOOT      foot_off_l  clip=walk_bl frame=17 loop=0 play=112
+[  95.823] FOOT      foot_contact_l  clip=run_f frame=0 loop=1 play=112
+[  96.006] FOOT      foot_off_l  clip=run_f frame=6 loop=1 play=112
+[  96.139] FOOT      foot_contact_r  clip=run_f frame=10 loop=1 play=112
+[  96.339] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=112
+[  96.423] EFFECT    fear ended
+[  96.423] STATE     move -> stop_f  brake
+[  96.423] FOOT      foot_contact_l  clip=stop_f frame=0 loop=0 play=113
+[  96.539] EFFECT    charm 1.3s
+[  96.556] STATE     stop_f -> move  travel resumed
+[  96.623] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=114
+[  97.090] FOOT      foot_contact_r  clip=walk_fr frame=14 loop=0 play=114
+[  97.173] FOOT      foot_off_l  clip=walk_fr frame=17 loop=0 play=114
+[  97.556] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=114
+[  97.656] FOOT      foot_off_r  clip=walk_f frame=3 loop=1 play=114
+[  97.840] EFFECT    charm ended
+[  97.956] EFFECT    taunt 1.0s
+[  98.106] FOOT      foot_contact_r  clip=walk_f frame=15 loop=1 play=114
+[  98.323] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=114
+[  98.457] FOOT      foot_contact_l  clip=run_f frame=0 loop=2 play=114
+[  98.657] FOOT      foot_off_l  clip=run_f frame=6 loop=2 play=114
+[  98.790] FOOT      foot_contact_r  clip=run_f frame=10 loop=2 play=114
+[  98.957] EFFECT    taunt ended
+[  98.973] FOOT      foot_off_r  clip=run_f frame=16 loop=2 play=114
+[  99.057] FOOT      foot_contact_l  clip=walk_f frame=0 loop=3 play=114
+[  99.090] FOOT      foot_off_r  clip=walk_f frame=3 loop=3 play=114
+[  99.323] STATE     move -> idle  stopped
+[  99.340] STANCE    idle_relaxed
+[  99.373] STATE     idle -> stun_start  stun
+[  99.457] EVENT     stun_impact  clip=stun_start frame=3 loop=0 play=116
+[ 100.174] EVENT     stun_loop  clip=stun_start frame=24 loop=0 play=116
+[ 100.174] STATE     stun_start -> stun_loop  sustain
+[ 101.274] EFFECT    stun ended
+[ 101.274] STATE     stun_loop -> stun_end  expired
+[ 101.874] EVENT     recovery  clip=stun_end frame=18 loop=0 play=118
+[ 102.157] STATE     stun_end -> idle  finished
+[ 102.174] STANCE    idle_combat
+[ 102.224] STATE     idle -> sleep_start  sleep
+[ 103.191] EVENT     knee_contact_l  clip=sleep_start frame=29 loop=0 play=120
+[ 103.191] EVENT     knee_contact_r  clip=sleep_start frame=29 loop=0 play=120
+[ 103.824] EVENT     sleep_loop  clip=sleep_start frame=48 loop=0 play=120
+[ 103.824] STATE     sleep_start -> sleep_loop  sustain
+[ 105.641] INTERRUPT woken by a hit
+[ 105.641] STATE     sleep_loop -> sleep_end  damage
+[ 105.758] EVENT     awake  clip=sleep_end frame=4 loop=0 play=122
+[ 106.225] FOOT      foot_contact_l  clip=sleep_end frame=18 loop=0 play=122
+[ 106.675] FOOT      foot_contact_r  clip=sleep_end frame=31 loop=0 play=122
+[ 106.708] EVENT     recovery  clip=sleep_end frame=32 loop=0 play=122
+[ 106.975] STATE     sleep_end -> idle  finished
+[ 107.042] STATE     idle -> knockback  forced travel
+[ 107.058] EVENT     forced_travel_begin  clip=knockback frame=1 loop=0 play=124
+[ 107.625] EVENT     forced_travel_end  clip=knockback frame=18 loop=0 play=124
+[ 107.692] EVENT     recovery  clip=knockback frame=20 loop=0 play=124
+[ 107.975] STATE     knockback -> idle  finished
+[ 108.042] STATE     idle -> knockup_start  forced launch
+[ 108.059] EVENT     launch  clip=knockup_start frame=1 loop=0 play=126
+[ 108.125] FOOT      foot_off_l  clip=knockup_start frame=3 loop=0 play=126
+[ 108.125] FOOT      foot_off_r  clip=knockup_start frame=3 loop=0 play=126
+[ 108.492] STATE     knockup_start -> knockup_air  sustain
+[ 109.192] STATE     knockup_air -> knockdown_back  ground contact
+[ 109.326] EVENT     body_contact  clip=knockdown_back frame=13 loop=0 play=128
+[ 109.392] EVENT     hand_contact_l  clip=knockdown_back frame=15 loop=0 play=128
+[ 109.392] EVENT     hand_contact_r  clip=knockdown_back frame=15 loop=0 play=128
+[ 109.592] FOOT      foot_contact_l  clip=knockdown_back frame=21 loop=0 play=128
+[ 109.976] EVENT     prone  clip=knockdown_back frame=32 loop=0 play=128
+[ 109.976] STATE     knockdown_back -> prone_back  sustain
+[ 111.076] STATE     prone_back -> getup_back  recover
+[ 111.343] EVENT     elbow_contact_r  clip=getup_back frame=8 loop=0 play=130
+[ 111.643] EVENT     hand_contact_l  clip=getup_back frame=17 loop=0 play=130
+[ 111.643] FOOT      foot_contact_r  clip=getup_back frame=17 loop=0 play=130
+[ 111.643] FOOT      foot_contact_l  clip=getup_back frame=17 loop=0 play=130
+[ 112.693] EVENT     recovery  clip=getup_back frame=48 loop=0 play=130
+[ 113.026] STATE     getup_back -> idle  finished
+[ 113.143] STATE     idle -> start_f  run start
+[ 113.426] FOOT      foot_contact_r  clip=start_f frame=9 loop=0 play=132
+[ 113.460] FOOT      foot_off_l  clip=start_f frame=10 loop=0 play=132
+[ 113.726] STATE     start_f -> move  start done
+[ 113.927] FOOT      foot_off_l  clip=run_f frame=6 loop=0 play=133
+[ 114.060] STATE     move -> knockdown_front  impact from behind: falls onto the front
+[ 114.110] EVENT     impact  clip=knockdown_front frame=2 loop=0 play=134
+[ 114.477] EVENT     hand_contact_l  clip=knockdown_front frame=13 loop=0 play=134
+[ 114.477] EVENT     hand_contact_r  clip=knockdown_front frame=13 loop=0 play=134
+[ 114.610] EVENT     body_contact  clip=knockdown_front frame=17 loop=0 play=134
+[ 115.127] EVENT     prone  clip=knockdown_front frame=32 loop=0 play=134
+[ 115.127] STATE     knockdown_front -> prone_front  sustain
+[ 116.027] STATE     prone_front -> getup_front  recover
+[ 116.294] EVENT     hand_contact_l  clip=getup_front frame=8 loop=0 play=136
+[ 116.294] EVENT     hand_contact_r  clip=getup_front frame=8 loop=0 play=136
+[ 116.777] EVENT     knee_contact_r  clip=getup_front frame=22 loop=0 play=136
+[ 117.044] FOOT      foot_contact_l  clip=getup_front frame=30 loop=0 play=136
+[ 117.444] EVENT     recovery  clip=getup_front frame=42 loop=0 play=136
+[ 117.511] FOOT      foot_contact_r  clip=getup_front frame=44 loop=0 play=136
+[ 117.777] STATE     getup_front -> idle  finished
+[ 117.844] STATE     idle -> move  travel
+[ 117.994] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=138
+[ 118.394] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=138
+[ 118.494] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=138
+[ 118.861] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=138
+[ 118.944] FOOT      foot_off_r  clip=walk_f frame=3 loop=1 play=138
+[ 119.261] FOOT      foot_contact_r  clip=walk_f frame=15 loop=1 play=138
+[ 119.328] FOOT      foot_off_l  clip=walk_f frame=18 loop=1 play=138
+[ 119.644] FOOT      foot_contact_l  clip=walk_f frame=0 loop=2 play=138
+[ 119.711] FOOT      foot_off_r  clip=walk_f frame=3 loop=2 play=138
+[ 120.011] FOOT      foot_contact_r  clip=walk_f frame=15 loop=2 play=138
+[ 120.095] FOOT      foot_off_l  clip=walk_f frame=18 loop=2 play=138
+[ 120.378] STATE     move -> idle  stopped
+[ 121.528] STATE     idle -> move  travel
+[ 121.662] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=140
+[ 121.995] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=140
+[ 122.062] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=140
+[ 122.395] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=140
+[ 122.495] FOOT      foot_off_r  clip=walk_f frame=3 loop=1 play=140
+[ 122.895] FOOT      foot_contact_r  clip=walk_f frame=15 loop=1 play=140
+[ 122.995] FOOT      foot_off_l  clip=walk_f frame=18 loop=1 play=140
+[ 123.345] FOOT      foot_contact_l  clip=walk_f frame=0 loop=2 play=140
+[ 123.429] FOOT      foot_off_r  clip=walk_f frame=3 loop=2 play=140
+[ 123.779] FOOT      foot_contact_r  clip=walk_f frame=15 loop=2 play=140
+[ 123.862] FOOT      foot_off_l  clip=walk_f frame=18 loop=2 play=140
+[ 124.195] FOOT      foot_contact_l  clip=walk_f frame=0 loop=3 play=140
+[ 124.279] FOOT      foot_off_r  clip=walk_f frame=3 loop=3 play=140
+[ 124.612] FOOT      foot_contact_r  clip=walk_f frame=15 loop=3 play=140
+[ 124.695] FOOT      foot_off_l  clip=walk_f frame=18 loop=3 play=140
+[ 124.745] STATE     move -> idle  stopped
+[ 124.762] STANCE    idle_relaxed
+[ 125.862] STATE     idle -> move  travel
+[ 125.996] FOOT      foot_off_l  clip=walk_l frame=16 loop=0 play=142
+[ 126.262] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=142
+[ 126.346] FOOT      foot_off_r  clip=walk_f frame=3 loop=1 play=142
+[ 126.696] FOOT      foot_contact_r  clip=walk_f frame=15 loop=1 play=142
+[ 126.729] STATE     move -> idle  stopped
+[ 127.846] STATE     idle -> move  travel
+[ 127.996] FOOT      foot_off_r  clip=walk_f frame=3 loop=0 play=144
+[ 128.396] FOOT      foot_contact_r  clip=walk_f frame=15 loop=0 play=144
+[ 128.496] FOOT      foot_off_l  clip=walk_f frame=18 loop=0 play=144
+[ 128.896] FOOT      foot_contact_l  clip=walk_f frame=0 loop=1 play=144
+[ 128.996] FOOT      foot_off_r  clip=walk_f frame=3 loop=1 play=144
+[ 129.396] FOOT      foot_contact_r  clip=walk_f frame=15 loop=1 play=144
+[ 129.463] FOOT      foot_off_l  clip=walk_f frame=18 loop=1 play=144
+[ 129.579] FOOT      foot_off_r  clip=run_f frame=16 loop=1 play=144
+[ 129.679] FOOT      foot_contact_l  clip=run_f frame=0 loop=2 play=144
+[ 129.829] FOOT      foot_off_l  clip=run_f frame=6 loop=2 play=144
+[ 129.946] FOOT      foot_contact_r  clip=run_f frame=10 loop=2 play=144
+[ 130.096] FOOT      foot_off_r  clip=run_f frame=16 loop=2 play=144
+[ 130.196] FOOT      foot_contact_l  clip=run_f frame=0 loop=3 play=144
+[ 130.362] FOOT      foot_off_l  clip=run_f frame=6 loop=3 play=144
+[ 130.479] FOOT      foot_contact_r  clip=run_f frame=10 loop=3 play=144
+[ 130.679] FOOT      foot_off_r  clip=run_f frame=16 loop=3 play=144
+[ 130.762] STATE     move -> stop_f  brake
+[ 130.762] FOOT      foot_contact_l  clip=stop_f frame=0 loop=0 play=145
+[ 130.979] FOOT      foot_contact_r  clip=stop_f frame=7 loop=0 play=145
+[ 131.245] FOOT      foot_contact_l  clip=stop_f frame=15 loop=0 play=145
+[ 131.412] STATE     stop_f -> idle  finished
+[ 131.445] STATE     idle -> jump_start  input
+[ 131.695] EVENT     takeoff  clip=jump_start frame=8 loop=0 play=147
+[ 131.829] STATE     jump_start -> jump_air  sustain
+[ 131.895] STATE     jump_air -> death_front  impact from the front
+[ 131.912] EVENT     death  clip=death_front frame=1 loop=0 play=149
+[ 132.179] FOOT      foot_contact_r  clip=death_front frame=9 loop=0 play=149
+[ 132.195] REJECT    death ignored: already dead
+[ 132.878] EVENT     body_contact  clip=death_front frame=21 loop=0 play=149
+[ 133.845] EVENT     dead  clip=death_front frame=50 loop=0 play=149
+[ 133.845] STATE     death_front -> dead_front  sustain
+[ 134.411] STATE     dead_front -> idle  reset
+[ 134.411] STATE     idle -> respawn  reconstruct
+[ 134.528] EVENT     respawn_begin  clip=respawn frame=4 loop=0 play=152
+[ 135.144] EVENT     respawn_solid  clip=respawn frame=22 loop=0 play=152
+[ 135.944] EVENT     recovery  clip=respawn frame=46 loop=0 play=152
+[ 136.344] STATE     respawn -> idle  finished
+[ 136.361] STANCE    idle_combat
+[ 136.411] STATE     idle -> channel_start  input
+[ 136.727] FOOT      foot_contact_l  clip=channel_start frame=10 loop=0 play=154
+[ 136.827] EVENT     channel_ready  clip=channel_start frame=13 loop=0 play=154
+[ 136.927] EVENT     channel_begin  clip=channel_start frame=16 loop=0 play=154
+[ 136.927] STATE     channel_start -> channel_loop  sustain
+[ 136.944] EVENT     channel_tick  clip=channel_loop frame=0 loop=0 play=155
+[ 137.427] INTERRUPT channel_loop at frame 14.5 loop 0: death
+[ 137.427] STATE     channel_loop -> death_back  impact from behind
+[ 137.444] EVENT     death  clip=death_back frame=1 loop=0 play=156
+[ 137.744] FOOT      foot_contact_l  clip=death_back frame=10 loop=0 play=156
+[ 138.010] EVENT     knee_contact_l  clip=death_back frame=18 loop=0 play=156
+[ 138.010] EVENT     knee_contact_r  clip=death_back frame=18 loop=0 play=156
+[ 138.627] EVENT     body_contact  clip=death_back frame=36 loop=0 play=156
+[ 139.227] EVENT     dead  clip=death_back frame=54 loop=0 play=156
+[ 139.227] STATE     death_back -> dead_back  sustain
+[ 140.043] STATE     dead_back -> idle  reset
+[ 140.043] STATE     idle -> respawn  reconstruct
+[ 140.160] EVENT     respawn_begin  clip=respawn frame=4 loop=0 play=159
+[ 140.776] EVENT     respawn_solid  clip=respawn frame=22 loop=0 play=159
+[ 141.576] EVENT     recovery  clip=respawn frame=46 loop=0 play=159
+[ 141.976] STATE     respawn -> idle  finished
+[ 145.275] STATE     idle -> victory  input
+[ 145.759] EVENT     fist_peak  clip=victory frame=15 loop=0 play=161
+[ 146.808] EVENT     fist_on_chest  clip=victory frame=46 loop=0 play=161
+[ 148.075] STATE     victory -> idle  finished
+[ 148.091] STANCE    idle_relaxed
+[ 148.141] STATE     idle -> defeat  input
+[ 150.807] STATE     defeat -> idle  finished
+[ 150.874] SCENE     10 simultaneous Operatives
+[ 156.872] SCENE     1 simultaneous Operatives
+[ 156.872] SHOWCASE  end
