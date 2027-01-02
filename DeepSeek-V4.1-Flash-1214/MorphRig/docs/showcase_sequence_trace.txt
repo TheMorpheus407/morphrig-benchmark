@@ -1,0 +1,152 @@
+[seq 0.40 step 0] SEQ_START deterministic showcase | state=Idle / idle_combat clip=idle_combat t=0.00
+[seq 0.40] EVENT idle_combat :: ready_breath @0.00s
+[seq 1.00 step 1] COMBINED move forward + aim_left while walking | state=Idle / idle_combat clip=idle_combat t=0.60
+[seq 1.00] EVENT walk_f :: foot_L_contact @0.00s
+[seq 1.40 step 1] COMBINED move forward + aim_left while walking | state=Aim / left(+60) level(0) over walk_f clip=aim_level_left t=0.40
+[seq 1.40] EVENT walk_f :: foot_R_contact @0.40s
+[seq 1.80] EVENT walk_f :: foot_L_contact @0.00s
+[seq 2.20 step 2] ACTION ranged_burst | state=UpperLayer / ranged_burst over ranged_burst clip=ranged_burst t=0.00
+[seq 2.20 step 2] COMBINED moving ranged_burst over locomotion | state=UpperLayer / ranged_burst over ranged_burst clip=ranged_burst t=0.00
+[seq 2.20] EVENT walk_f :: foot_R_contact @0.40s
+[seq 2.60 step 2] ACTION ranged_burst | state=UpperLayer / ranged_burst over ranged_burst clip=ranged_burst t=0.40
+[seq 2.60 step 2] COMBINED moving ranged_burst over locomotion | state=UpperLayer / ranged_burst over ranged_burst clip=ranged_burst t=0.40
+[seq 2.60] EVENT walk_f :: foot_L_contact @0.00s
+[seq 2.60] EVENT ranged_burst :: muzzle_fire_1 @0.10s
+[seq 2.60] TRACER fired at target 0
+[seq 2.60] EVENT ranged_burst :: muzzle_fire_2 @0.27s
+[seq 2.60] TRACER fired at target 1
+[seq 2.86] EVENT ranged_burst :: muzzle_fire_3 @0.43s
+[seq 2.86] TRACER fired at target 2
+[seq 3.26 step 3] ACTION melee_1 | state=Action / melee_1 clip=melee_1 t=0.00
+[seq 3.26 step 3] melee_1 full-body action | state=Action / melee_1 clip=melee_1 t=0.00
+[seq 3.66 step 3] ACTION melee_1 | state=Action / melee_1 clip=melee_1 t=0.00
+[seq 3.66 step 3] melee_1 full-body action | state=Action / melee_1 clip=melee_1 t=0.00
+[seq 4.06] EVENT melee_1 :: blade_extend @0.13s
+[seq 4.06] EVENT melee_1 :: hit_window_start @0.30s
+[seq 4.46 step 4] ACTION reload | state=UpperLayer / reload over reload clip=reload t=0.00
+[seq 4.46 step 4] reload cell manipulation | state=UpperLayer / reload over reload clip=reload t=0.00
+[seq 4.46] EVENT idle_combat :: ready_breath @0.00s
+[seq 4.86 step 4] ACTION reload | state=UpperLayer / reload over reload clip=reload t=0.40
+[seq 4.86 step 4] reload cell manipulation | state=UpperLayer / reload over reload clip=reload t=0.40
+[seq 4.86] EVENT reload :: reload_handoff_grab @0.37s
+[seq 5.26] EVENT reload :: reload_cell_pull @0.47s
+[seq 6.06] EVENT reload :: reload_handoff_insert @1.33s
+[seq 6.22] EVENT reload :: reload_complete @1.73s
+[seq 6.48 step 5] ACTION channel_start | state=Channel / channel_start clip=channel_start t=0.00
+[seq 6.48 step 5] channel start -> loop | state=Channel / channel_start clip=channel_start t=0.00
+[seq 6.60 step 5] ACTION channel_end | state=Channel / channel_end clip=channel_end t=0.00
+[seq 6.60 step 5] channel start -> loop | state=Channel / channel_end clip=channel_end t=0.00
+[seq 6.91] EVENT idle_combat :: ready_breath @0.00s
+[seq 6.91] EVENT channel_end :: channel_release_complete @0.27s
+[seq 7.15] EVENT channel_end :: channel_end @0.50s
+[seq 7.42 step 6] channel interrupted midway (valid arbitrary point) | state=Idle / idle_combat clip=idle_combat t=0.56
+[seq 7.56 step 6] channel interrupted midway (valid arbitrary point) | state=Idle / idle_combat clip=idle_combat t=0.71
+[seq 8.00 step 7] ACTION charge_start | state=Charge / charge_start clip=charge_start t=0.00
+[seq 8.00 step 7] charge_start -> charge_hold | state=Charge / charge_start clip=charge_start t=0.00
+[seq 8.40 step 7] charge_start -> charge_hold | state=Charge / charge_start clip=charge_start t=0.40
+[seq 8.40] EVENT charge_start :: charge_begin @0.10s
+[seq 8.74] EVENT charge_hold :: charge_hold_tick @0.00s
+[seq 9.18 step 8] ACTION charge_release | state=Charge / charge_release clip=charge_release t=0.00
+[seq 9.18 step 8] charge_release with weight transfer | state=Charge / charge_release clip=charge_release t=0.00
+[seq 9.55 step 8] ACTION charge_release | state=Charge / charge_release clip=charge_release t=0.38
+[seq 9.55 step 8] charge_release with weight transfer | state=Charge / charge_release clip=charge_release t=0.38
+[seq 9.55] EVENT idle_combat :: ready_breath @0.00s
+[seq 9.55] EVENT charge_release :: charge_release_fire @0.13s
+[seq 9.55] EVENT charge_release :: charge_weight_transfer @0.23s
+[seq 9.95] EVENT charge_release :: charge_release_recover @0.47s
+[seq 10.35 step 9] ACTION uplink_start | state=Uplink / uplink_start clip=uplink_start t=0.00
+[seq 10.35 step 9] uplink_start -> uplink_loop | state=Uplink / uplink_start clip=uplink_start t=0.00
+[seq 10.51 step 9] ACTION uplink_end | state=Uplink / uplink_end clip=uplink_end t=0.00
+[seq 10.51 step 9] uplink_start -> uplink_loop | state=Uplink / uplink_end clip=uplink_end t=0.00
+[seq 10.91] EVENT uplink_end :: uplink_complete @0.23s
+[seq 11.27 step 10] uplink_end completion | state=Uplink / uplink_end clip=uplink_end t=0.50
+[seq 11.27] EVENT uplink_end :: uplink_end @0.50s
+[seq 11.36 step 10] ACTION uplink_start | state=Uplink / uplink_start clip=uplink_start t=0.00
+[seq 11.36 step 10] uplink_end completion | state=Uplink / uplink_start clip=uplink_start t=0.00
+[seq 11.69] EVENT idle_combat :: ready_breath @0.00s
+[seq 11.69] EVENT uplink_start :: uplink_begin @0.27s
+[seq 11.99 step 11] ACTION deploy | state=Action / deploy clip=deploy t=0.00
+[seq 11.99 step 11] deploy beacon prop | state=Action / deploy clip=deploy t=0.00
+[seq 11.99] EVENT uplink_start :: uplink_ready @0.60s
+[seq 12.39 step 11] ACTION deploy | state=Action / deploy clip=deploy t=0.00
+[seq 12.39 step 11] deploy beacon prop | state=Action / deploy clip=deploy t=0.00
+[seq 12.79] EVENT deploy :: deploy_grab @0.30s
+[seq 13.32] EVENT deploy :: deploy_attach_release @0.67s
+[seq 13.32] EVENT deploy :: deploy_placed @0.77s
+[seq 13.71 step 12] ACTION blink_out | state=Action / blink_out clip=blink_out t=0.00
+[seq 13.71 step 12] blink_out -> teleport event -> blink_in | state=Action / blink_out clip=blink_out t=0.00
+[seq 13.85 step 12] ACTION blink_out | state=Action / blink_out clip=blink_out t=0.00
+[seq 13.85 step 12] blink_out -> teleport event -> blink_in | state=Action / blink_out clip=blink_out t=0.00
+[seq 14.17] EVENT blink_out :: blink_anticipation @0.13s
+[seq 14.57] EVENT blink_in :: blink_appear @0.00s
+[seq 14.97 step 13] ACTION jump_start | state=Action / jump_start clip=jump_start t=0.00
+[seq 14.97 step 13] jump_start -> jump_air -> jump_land | state=Action / jump_start clip=jump_start t=0.00
+[seq 15.21 step 13] ACTION jump_start | state=Action / jump_start clip=jump_start t=0.00
+[seq 15.21 step 13] jump_start -> jump_air -> jump_land | state=Action / jump_start clip=jump_start t=0.00
+[seq 15.61] EVENT jump_start :: crouch @0.23s
+[seq 16.01] EVENT jump_air :: apex_wobble @0.00s
+[seq 16.41 step 14] ACTION dash_f root_motion=(200,-0)cm | state=Action / dash_f clip=dash_f t=0.00
+[seq 16.41 step 14] dash_f root_motion 2m drives actor/capsule | state=Action / dash_f clip=dash_f t=0.00
+[seq 16.41] EVENT dash_f :: dash_start @0.00s
+[seq 16.81 step 14] ACTION dash_f root_motion=(200,-0)cm | state=Action / dash_f clip=dash_f t=0.00
+[seq 16.81 step 14] dash_f root_motion 2m drives actor/capsule | state=Action / dash_f clip=dash_f t=0.00
+[seq 16.81] EVENT dash_f :: dash_start @0.00s
+[seq 16.98] EVENT dash_f :: dash_burst @0.13s
+[seq 17.14 step 15] ACTION stun_start | state=Stun / stun_start clip=stun_start t=0.00
+[seq 17.14 step 15] stun_start -> stun_loop | state=Stun / stun_start clip=stun_start t=0.00
+[seq 17.29 step 15] ACTION stun_end | state=Action / stun_end clip=stun_end t=0.00
+[seq 17.29 step 15] stun_start -> stun_loop | state=Action / stun_end clip=stun_end t=0.00
+[seq 17.56] EVENT stun_end :: stun_shake @0.23s
+[seq 18.13 step 16] ACTION stun_start | state=Stun / stun_start clip=stun_start t=0.00
+[seq 18.13 step 16] stun_end | state=Stun / stun_start clip=stun_start t=0.00
+[seq 18.53 step 16] ACTION stun_end | state=Action / stun_end clip=stun_end t=0.00
+[seq 18.53 step 16] stun_end | state=Action / stun_end clip=stun_end t=0.00
+[seq 18.93] EVENT stun_end :: stun_shake @0.23s
+[seq 19.01 step 17] ACTION knockdown_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 19.01 step 17] knockdown_front -> prone_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 19.08 step 17] ACTION knockdown_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 19.08 step 17] knockdown_front -> prone_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 19.29] EVENT knockdown_front :: knockdown_hit @0.13s
+[seq 19.77] EVENT knockdown_front :: knockdown_knees @0.33s
+[seq 20.17 step 18] ACTION knockdown_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 20.17 step 18] getup_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 20.57 step 18] ACTION knockdown_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 20.57 step 18] getup_front | state=Prone / knockdown_front clip=knockdown_front t=0.00
+[seq 20.97] EVENT knockdown_front :: knockdown_hit @0.13s
+[seq 20.97] EVENT knockdown_front :: knockdown_knees @0.33s
+[seq 21.37] EVENT knockdown_front :: knockdown_floor @0.80s
+[seq 21.77 step 19] ACTION death_back [death override] | state=Dead / death_back clip=death_back t=0.00
+[seq 21.77 step 19] death_back override -> dead_back | state=Dead / death_back clip=death_back t=0.00
+[seq 22.17 step 19] death_back override -> dead_back | state=Dead / death_back clip=death_back t=0.40
+[seq 22.17] EVENT death_back :: death_back_impact @0.13s
+[seq 22.57] EVENT death_back :: death_back_stagger @0.43s
+[seq 22.97] EVENT death_back :: death_back_floor @1.03s
+[seq 23.37] EVENT death_back :: death_back_still @1.30s
+[seq 23.77 step 20] ACTION respawn | state=Action / respawn clip=respawn t=0.00
+[seq 23.77 step 20] respawn restore ready stance | state=Action / respawn clip=respawn t=0.00
+[seq 24.17 step 20] ACTION respawn | state=Action / respawn clip=respawn t=0.00
+[seq 24.17 step 20] respawn restore ready stance | state=Action / respawn clip=respawn t=0.00
+[seq 24.57] EVENT respawn :: respawn_activate @0.13s
+[seq 24.57] EVENT respawn :: respawn_unfold @0.40s
+[seq 25.37] EVENT respawn :: respawn_stand @0.93s
+[seq 25.69 step 21] ACTION dialogue | state=Dialogue / dialogue clip=dialogue t=0.00
+[seq 25.69 step 21] dialogue speech performance 15.2s + audio + visemes | state=Dialogue / dialogue clip=dialogue t=0.00
+[seq 25.69] EVENT dialogue :: dialogue_audio_start @0.00s
+[seq 25.69] EVENT dialogue :: phrase_1_start @0.00s
+[seq 25.88 step 21] ACTION dialogue | state=Dialogue / dialogue clip=dialogue t=0.00
+[seq 25.88 step 21] dialogue speech performance 15.2s + audio + visemes | state=Dialogue / dialogue clip=dialogue t=0.00
+[seq 25.88] EVENT dialogue :: dialogue_audio_start @0.00s
+[seq 25.88] EVENT dialogue :: phrase_1_start @0.00s
+[seq 28.85] EVENT dialogue :: phrase_2_start @2.77s
+[seq 30.85] EVENT dialogue :: phrase_3_start @4.87s
+[seq 35.11] EVENT dialogue :: phrase_4_start @9.00s
+[seq 35.11] EVENT dialogue :: gesture_reach_console @9.00s
+[seq 37.51] EVENT dialogue :: phrase_5_start @11.50s
+[seq 37.51] EVENT dialogue :: emotion_shift_to_confidence @11.50s
+[seq 39.68] EVENT dialogue :: phrase_6_start @13.50s
+[seq 40.06] EVENT dialogue :: gesture_guard_palm @14.00s
+[seq 41.07 step 22] SEQ_END reset ready state | state=Idle / idle_combat clip=idle_combat t=0.00
+[seq 41.07] EVENT idle_combat :: ready_breath @0.00s
+[seq 41.12 step 22] SEQ_END reset ready state | state=Idle / idle_combat clip=idle_combat t=0.00
+[seq 41.12] EVENT idle_combat :: ready_breath @0.00s
+SEQUENCE_COMPLETE

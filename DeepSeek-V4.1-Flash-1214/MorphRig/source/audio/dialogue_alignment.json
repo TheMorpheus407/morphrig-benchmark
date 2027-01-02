@@ -1,0 +1,1057 @@
+{
+  "audio": "dialogue.wav",
+  "text": "Operative Vex Seven online. I am holding this lane. Grid traffic is unstable, but I have the relay locked. Rerouting power, now. Network stabilized. Nothing gets through me.",
+  "sample_rate": 48000,
+  "source_sample_rate": 22050,
+  "duration_s": 15.245,
+  "fps": 30,
+  "voice": {
+    "engine": "eSpeak NG 1.52",
+    "voice": "en-us+f3",
+    "speed_wpm": 132,
+    "pitch": 46,
+    "license_note": "Synthetic formant speech generated locally; no human voice clone."
+  },
+  "words": [
+    {
+      "word": "Operative",
+      "start": 0.01,
+      "end": 0.709,
+      "phonemes": "'0p3r@t,Iv",
+      "visemes": [
+        "viseme_OH",
+        "viseme_PP",
+        "viseme_RR",
+        "viseme_RR",
+        "viseme_UH",
+        "viseme_NN",
+        "viseme_IH",
+        "viseme_FF"
+      ]
+    },
+    {
+      "word": "Vex",
+      "start": 0.721,
+      "end": 1.219,
+      "phonemes": "v'Eks",
+      "visemes": [
+        "viseme_FF",
+        "viseme_AE",
+        "viseme_CH",
+        "viseme_SS"
+      ]
+    },
+    {
+      "word": "Seven",
+      "start": 1.231,
+      "end": 1.82,
+      "phonemes": "s'Ev@n",
+      "visemes": [
+        "viseme_SS",
+        "viseme_AE",
+        "viseme_FF",
+        "viseme_UH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "online",
+      "start": 1.832,
+      "end": 2.446,
+      "phonemes": "'0nlaIn",
+      "visemes": [
+        "viseme_OH",
+        "viseme_NN",
+        "viseme_LL",
+        "viseme_AA",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "I",
+      "start": 2.766,
+      "end": 3.054,
+      "phonemes": "'aI",
+      "visemes": [
+        "viseme_AA"
+      ]
+    },
+    {
+      "word": "am",
+      "start": 3.066,
+      "end": 3.388,
+      "phonemes": "'am",
+      "visemes": [
+        "viseme_AE",
+        "viseme_MM"
+      ]
+    },
+    {
+      "word": "holding",
+      "start": 3.4,
+      "end": 3.849,
+      "phonemes": "h'oUldIN",
+      "visemes": [
+        "viseme_AA",
+        "viseme_OH",
+        "viseme_UH",
+        "viseme_LL",
+        "viseme_NN",
+        "viseme_IH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "this",
+      "start": 3.861,
+      "end": 4.136,
+      "phonemes": "D'Is",
+      "visemes": [
+        "viseme_TH",
+        "viseme_IH",
+        "viseme_SS"
+      ]
+    },
+    {
+      "word": "lane",
+      "start": 4.148,
+      "end": 4.514,
+      "phonemes": "l'eIn",
+      "visemes": [
+        "viseme_LL",
+        "viseme_AE",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "Grid",
+      "start": 4.874,
+      "end": 5.17,
+      "phonemes": "gr'Id",
+      "visemes": [
+        "viseme_CH",
+        "viseme_RR",
+        "viseme_IH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "traffic",
+      "start": 5.182,
+      "end": 5.615,
+      "phonemes": "tr'afIk",
+      "visemes": [
+        "viseme_NN",
+        "viseme_RR",
+        "viseme_AE",
+        "viseme_FF",
+        "viseme_IH",
+        "viseme_CH"
+      ]
+    },
+    {
+      "word": "is",
+      "start": 5.627,
+      "end": 5.951,
+      "phonemes": "'Iz",
+      "visemes": [
+        "viseme_IH",
+        "viseme_SS"
+      ]
+    },
+    {
+      "word": "unstable",
+      "start": 5.963,
+      "end": 6.526,
+      "phonemes": "Vnst'eIb@L",
+      "visemes": [
+        "viseme_UH",
+        "viseme_NN",
+        "viseme_SS",
+        "viseme_NN",
+        "viseme_AE",
+        "viseme_PP",
+        "viseme_UH",
+        "viseme_LL"
+      ]
+    },
+    {
+      "word": "but",
+      "start": 6.538,
+      "end": 6.807,
+      "phonemes": "b'Vt",
+      "visemes": [
+        "viseme_PP",
+        "viseme_UH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "I",
+      "start": 6.819,
+      "end": 7.156,
+      "phonemes": "'aI",
+      "visemes": [
+        "viseme_AA"
+      ]
+    },
+    {
+      "word": "have",
+      "start": 7.168,
+      "end": 7.522,
+      "phonemes": "h'av",
+      "visemes": [
+        "viseme_AA",
+        "viseme_AE",
+        "viseme_FF"
+      ]
+    },
+    {
+      "word": "the",
+      "start": 7.534,
+      "end": 7.84,
+      "phonemes": "D'@2",
+      "visemes": [
+        "viseme_TH",
+        "viseme_UH",
+        "viseme_AE"
+      ]
+    },
+    {
+      "word": "relay",
+      "start": 7.852,
+      "end": 8.25,
+      "phonemes": "r'i:leI",
+      "visemes": [
+        "viseme_RR",
+        "viseme_EE",
+        "viseme_LL",
+        "viseme_AE"
+      ]
+    },
+    {
+      "word": "locked",
+      "start": 8.262,
+      "end": 8.619,
+      "phonemes": "l'0kt",
+      "visemes": [
+        "viseme_LL",
+        "viseme_OH",
+        "viseme_CH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "Rerouting",
+      "start": 8.999,
+      "end": 9.774,
+      "phonemes": "rI#r'aUt#IN",
+      "visemes": [
+        "viseme_RR",
+        "viseme_IH",
+        "viseme_UH",
+        "viseme_RR",
+        "viseme_AA",
+        "viseme_NN",
+        "viseme_UH",
+        "viseme_IH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "power",
+      "start": 9.786,
+      "end": 10.354,
+      "phonemes": "p'aU3",
+      "visemes": [
+        "viseme_PP",
+        "viseme_AA",
+        "viseme_RR"
+      ]
+    },
+    {
+      "word": "now",
+      "start": 10.366,
+      "end": 11.005,
+      "phonemes": "n'aU",
+      "visemes": [
+        "viseme_NN",
+        "viseme_AA"
+      ]
+    },
+    {
+      "word": "Network",
+      "start": 11.505,
+      "end": 12.202,
+      "phonemes": "n'Etw3:k",
+      "visemes": [
+        "viseme_NN",
+        "viseme_AE",
+        "viseme_NN",
+        "viseme_OO",
+        "viseme_RR",
+        "viseme_CH"
+      ]
+    },
+    {
+      "word": "stabilized",
+      "start": 12.214,
+      "end": 13.06,
+      "phonemes": "st'eIbI2l,aIzd",
+      "visemes": [
+        "viseme_SS",
+        "viseme_NN",
+        "viseme_AE",
+        "viseme_PP",
+        "viseme_EE",
+        "viseme_LL",
+        "viseme_AA",
+        "viseme_SS",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "Nothing",
+      "start": 13.5,
+      "end": 14.012,
+      "phonemes": "n'VTIN",
+      "visemes": [
+        "viseme_NN",
+        "viseme_UH",
+        "viseme_TH",
+        "viseme_IH",
+        "viseme_NN"
+      ]
+    },
+    {
+      "word": "gets",
+      "start": 14.024,
+      "end": 14.385,
+      "phonemes": "g'Ets",
+      "visemes": [
+        "viseme_CH",
+        "viseme_AE",
+        "viseme_NN",
+        "viseme_SS"
+      ]
+    },
+    {
+      "word": "through",
+      "start": 14.397,
+      "end": 14.815,
+      "phonemes": "Tr'u:",
+      "visemes": [
+        "viseme_TH",
+        "viseme_RR",
+        "viseme_OO"
+      ]
+    },
+    {
+      "word": "me",
+      "start": 14.827,
+      "end": 15.235,
+      "phonemes": "m'i:",
+      "visemes": [
+        "viseme_MM",
+        "viseme_EE"
+      ]
+    }
+  ],
+  "visemes": [
+    {
+      "start": 0.01,
+      "end": 0.13,
+      "viseme": "viseme_OH"
+    },
+    {
+      "start": 0.13,
+      "end": 0.188,
+      "viseme": "viseme_PP"
+    },
+    {
+      "start": 0.188,
+      "end": 0.282,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 0.282,
+      "end": 0.375,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 0.375,
+      "end": 0.455,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 0.455,
+      "end": 0.535,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 0.535,
+      "end": 0.616,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 0.616,
+      "end": 0.709,
+      "viseme": "viseme_FF"
+    },
+    {
+      "start": 0.721,
+      "end": 0.837,
+      "viseme": "viseme_FF"
+    },
+    {
+      "start": 0.837,
+      "end": 0.987,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 0.987,
+      "end": 1.103,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 1.103,
+      "end": 1.219,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 1.231,
+      "end": 1.349,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 1.349,
+      "end": 1.5,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 1.5,
+      "end": 1.618,
+      "viseme": "viseme_FF"
+    },
+    {
+      "start": 1.618,
+      "end": 1.719,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 1.719,
+      "end": 1.82,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 1.832,
+      "end": 1.981,
+      "viseme": "viseme_OH"
+    },
+    {
+      "start": 1.981,
+      "end": 2.08,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 2.08,
+      "end": 2.197,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 2.197,
+      "end": 2.346,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 2.346,
+      "end": 2.446,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 2.766,
+      "end": 3.054,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 3.066,
+      "end": 3.284,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 3.284,
+      "end": 3.388,
+      "viseme": "viseme_MM"
+    },
+    {
+      "start": 3.4,
+      "end": 3.483,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 3.483,
+      "end": 3.565,
+      "viseme": "viseme_OH"
+    },
+    {
+      "start": 3.565,
+      "end": 3.62,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 3.62,
+      "end": 3.684,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 3.684,
+      "end": 3.739,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 3.739,
+      "end": 3.794,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 3.794,
+      "end": 3.849,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 3.861,
+      "end": 3.958,
+      "viseme": "viseme_TH"
+    },
+    {
+      "start": 3.958,
+      "end": 4.04,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 4.04,
+      "end": 4.136,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 4.148,
+      "end": 4.264,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 4.264,
+      "end": 4.414,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 4.414,
+      "end": 4.514,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 4.874,
+      "end": 4.954,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 4.954,
+      "end": 5.033,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 5.033,
+      "end": 5.102,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 5.102,
+      "end": 5.17,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 5.182,
+      "end": 5.244,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 5.244,
+      "end": 5.316,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 5.316,
+      "end": 5.409,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 5.409,
+      "end": 5.481,
+      "viseme": "viseme_FF"
+    },
+    {
+      "start": 5.481,
+      "end": 5.543,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 5.543,
+      "end": 5.615,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 5.627,
+      "end": 5.777,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 5.777,
+      "end": 5.951,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 5.963,
+      "end": 6.029,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 6.029,
+      "end": 6.095,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 6.095,
+      "end": 6.172,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 6.172,
+      "end": 6.237,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 6.237,
+      "end": 6.336,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 6.336,
+      "end": 6.384,
+      "viseme": "viseme_PP"
+    },
+    {
+      "start": 6.384,
+      "end": 6.45,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 6.45,
+      "end": 6.526,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 6.538,
+      "end": 6.61,
+      "viseme": "viseme_PP"
+    },
+    {
+      "start": 6.61,
+      "end": 6.708,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 6.708,
+      "end": 6.807,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 6.819,
+      "end": 7.156,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 7.168,
+      "end": 7.295,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 7.295,
+      "end": 7.423,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 7.423,
+      "end": 7.522,
+      "viseme": "viseme_FF"
+    },
+    {
+      "start": 7.534,
+      "end": 7.632,
+      "viseme": "viseme_TH"
+    },
+    {
+      "start": 7.632,
+      "end": 7.715,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 7.715,
+      "end": 7.84,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 7.852,
+      "end": 7.939,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 7.939,
+      "end": 8.051,
+      "viseme": "viseme_EE"
+    },
+    {
+      "start": 8.051,
+      "end": 8.138,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 8.138,
+      "end": 8.25,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 8.262,
+      "end": 8.348,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 8.348,
+      "end": 8.459,
+      "viseme": "viseme_OH"
+    },
+    {
+      "start": 8.459,
+      "end": 8.545,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 8.545,
+      "end": 8.619,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 8.999,
+      "end": 9.091,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 9.091,
+      "end": 9.17,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 9.17,
+      "end": 9.249,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 9.249,
+      "end": 9.341,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 9.341,
+      "end": 9.459,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 9.459,
+      "end": 9.538,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 9.538,
+      "end": 9.616,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 9.616,
+      "end": 9.695,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 9.695,
+      "end": 9.774,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 9.786,
+      "end": 9.907,
+      "viseme": "viseme_PP"
+    },
+    {
+      "start": 9.907,
+      "end": 10.158,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 10.158,
+      "end": 10.354,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 10.366,
+      "end": 10.622,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 10.622,
+      "end": 11.005,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 11.505,
+      "end": 11.6,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 11.6,
+      "end": 11.743,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 11.743,
+      "end": 11.838,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 11.838,
+      "end": 11.981,
+      "viseme": "viseme_OO"
+    },
+    {
+      "start": 11.981,
+      "end": 12.092,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 12.092,
+      "end": 12.202,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 12.214,
+      "end": 12.306,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 12.306,
+      "end": 12.385,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 12.385,
+      "end": 12.503,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 12.503,
+      "end": 12.56,
+      "viseme": "viseme_PP"
+    },
+    {
+      "start": 12.56,
+      "end": 12.679,
+      "viseme": "viseme_EE"
+    },
+    {
+      "start": 12.679,
+      "end": 12.771,
+      "viseme": "viseme_LL"
+    },
+    {
+      "start": 12.771,
+      "end": 12.889,
+      "viseme": "viseme_AA"
+    },
+    {
+      "start": 12.889,
+      "end": 12.981,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 12.981,
+      "end": 13.06,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 13.5,
+      "end": 13.599,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 13.599,
+      "end": 13.698,
+      "viseme": "viseme_UH"
+    },
+    {
+      "start": 13.698,
+      "end": 13.814,
+      "viseme": "viseme_TH"
+    },
+    {
+      "start": 13.814,
+      "end": 13.913,
+      "viseme": "viseme_IH"
+    },
+    {
+      "start": 13.913,
+      "end": 14.012,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 14.024,
+      "end": 14.111,
+      "viseme": "viseme_CH"
+    },
+    {
+      "start": 14.111,
+      "end": 14.223,
+      "viseme": "viseme_AE"
+    },
+    {
+      "start": 14.223,
+      "end": 14.298,
+      "viseme": "viseme_NN"
+    },
+    {
+      "start": 14.298,
+      "end": 14.385,
+      "viseme": "viseme_SS"
+    },
+    {
+      "start": 14.397,
+      "end": 14.525,
+      "viseme": "viseme_TH"
+    },
+    {
+      "start": 14.525,
+      "end": 14.652,
+      "viseme": "viseme_RR"
+    },
+    {
+      "start": 14.652,
+      "end": 14.815,
+      "viseme": "viseme_OO"
+    },
+    {
+      "start": 14.827,
+      "end": 14.96,
+      "viseme": "viseme_MM"
+    },
+    {
+      "start": 14.96,
+      "end": 15.235,
+      "viseme": "viseme_EE"
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Operative Vex Seven online.",
+      "start": 0.0,
+      "end": 2.456
+    },
+    {
+      "text": "I am holding this lane.",
+      "start": 2.756,
+      "end": 4.524
+    },
+    {
+      "text": "Grid traffic is unstable, but I have the relay locked.",
+      "start": 4.864,
+      "end": 8.629
+    },
+    {
+      "text": "Rerouting power, now.",
+      "start": 8.989,
+      "end": 11.015
+    },
+    {
+      "text": "Network stabilized.",
+      "start": 11.495,
+      "end": 13.07
+    },
+    {
+      "text": "Nothing gets through me.",
+      "start": 13.49,
+      "end": 15.245
+    }
+  ],
+  "performance_cues": [
+    {
+      "time": 0.0,
+      "type": "expression",
+      "preset": "focus",
+      "blend": 0.3
+    },
+    {
+      "time": 0.0,
+      "type": "gaze",
+      "target": "camera",
+      "blend": 0.3
+    },
+    {
+      "time": 4.864,
+      "type": "expression",
+      "preset": "concern_sadness",
+      "blend": 0.35
+    },
+    {
+      "time": 6.064,
+      "type": "gaze",
+      "target": "console_left",
+      "blend": 0.25
+    },
+    {
+      "time": 8.989,
+      "type": "expression",
+      "preset": "anger",
+      "blend": 0.3
+    },
+    {
+      "time": 8.989,
+      "type": "gesture",
+      "name": "reach_console",
+      "blend": 0.35
+    },
+    {
+      "time": 11.495,
+      "type": "expression",
+      "preset": "joy_confidence",
+      "blend": 0.45
+    },
+    {
+      "time": 11.495,
+      "type": "gaze",
+      "target": "camera",
+      "blend": 0.3
+    },
+    {
+      "time": 13.49,
+      "type": "expression",
+      "preset": "focus",
+      "blend": 0.3
+    },
+    {
+      "time": 13.99,
+      "type": "gesture",
+      "name": "open_palm_guard",
+      "blend": 0.35
+    },
+    {
+      "time": 14.445,
+      "type": "expression",
+      "preset": "joy_confidence",
+      "blend": 0.4
+    }
+  ]
+}

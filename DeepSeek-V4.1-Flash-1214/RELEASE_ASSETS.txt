@@ -1,0 +1,13 @@
+Parts of this run that are not stored in git (the packaged build) are attached to the release
+https://github.com/TheMorpheus407/morphrig-benchmark/releases/tag/deepseek-v4.1-flash-1214
+
+name      MorphRig-build.tar.zst
+contents  MorphRig/build/Linux/ (packaged Linux build)
+size      448798199 bytes
+sha256    182498e8f475b2b8857b3478aa624676757de6464d6bd1ca1a9655c5a79c773a
+download  https://github.com/TheMorpheus407/morphrig-benchmark/releases/download/deepseek-v4.1-flash-1214/MorphRig-build.tar.zst
+
+Unpack an archive inside this folder:  zstd -d < NAME | tar -x
+Unreal runtime folders (Saved/, Intermediate/, DerivedDataCache/) and Unreal Binaries/
+outside the packaged build are not included.
+Blender backup files (.blend1) are not included.

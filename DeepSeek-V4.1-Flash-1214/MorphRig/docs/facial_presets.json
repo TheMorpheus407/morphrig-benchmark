@@ -1,0 +1,251 @@
+{
+  "presets": {
+    "neutral": {},
+    "joy_confidence": {
+      "mouth_smile_L": 0.95,
+      "mouth_smile_R": 0.95,
+      "cheek_raise_L": 0.75,
+      "cheek_raise_R": 0.75,
+      "squint_L": 0.3,
+      "squint_R": 0.3,
+      "brow_raise_L": 0.35,
+      "brow_raise_R": 0.35,
+      "mouth_wide": 0.15
+    },
+    "anger": {
+      "brow_lower_L": 1.0,
+      "brow_lower_R": 1.0,
+      "squint_L": 0.55,
+      "squint_R": 0.55,
+      "mouth_frown_L": 0.75,
+      "mouth_frown_R": 0.75,
+      "mouth_close": 0.35,
+      "jaw_open": 0.18,
+      "cheek_raise_L": 0.25,
+      "cheek_raise_R": 0.25
+    },
+    "concern_sadness": {
+      "brow_raise_L": 0.55,
+      "brow_raise_R": 0.55,
+      "brow_lower_L": 0.0,
+      "brow_lower_R": 0.0,
+      "mouth_frown_L": 0.8,
+      "mouth_frown_R": 0.8,
+      "mouth_close": 0.25,
+      "cheek_raise_L": 0.1,
+      "cheek_raise_R": 0.1,
+      "squint_L": 0.15,
+      "squint_R": 0.15
+    },
+    "surprise": {
+      "brow_raise_L": 1.0,
+      "brow_raise_R": 1.0,
+      "jaw_open": 0.55,
+      "mouth_funnel": 0.2,
+      "cheek_raise_L": 0.1,
+      "cheek_raise_R": 0.1,
+      "mouth_wide": 0.05
+    },
+    "pain": {
+      "squint_L": 0.95,
+      "squint_R": 0.95,
+      "brow_lower_L": 0.8,
+      "brow_lower_R": 0.8,
+      "mouth_wide": 0.35,
+      "jaw_open": 0.35,
+      "mouth_frown_L": 0.5,
+      "mouth_frown_R": 0.5,
+      "cheek_raise_L": 0.4,
+      "cheek_raise_R": 0.4
+    },
+    "focus": {
+      "squint_L": 0.35,
+      "squint_R": 0.35,
+      "brow_lower_L": 0.55,
+      "brow_lower_R": 0.55,
+      "mouth_close": 0.4,
+      "mouth_frown_L": 0.15,
+      "mouth_frown_R": 0.15
+    }
+  },
+  "visemes": {
+    "viseme_SIL": {
+      "shape_key": "viseme_SIL",
+      "phoneme_params": {}
+    },
+    "viseme_AA": {
+      "shape_key": "viseme_AA",
+      "phoneme_params": {
+        "jaw": 1.0,
+        "wide": 0.32
+      }
+    },
+    "viseme_AE": {
+      "shape_key": "viseme_AE",
+      "phoneme_params": {
+        "jaw": 0.72,
+        "wide": 0.5,
+        "smile": 0.15
+      }
+    },
+    "viseme_EE": {
+      "shape_key": "viseme_EE",
+      "phoneme_params": {
+        "jaw": 0.42,
+        "wide": 0.82,
+        "smile": 0.22
+      }
+    },
+    "viseme_IH": {
+      "shape_key": "viseme_IH",
+      "phoneme_params": {
+        "jaw": 0.34,
+        "wide": 0.52,
+        "smile": 0.1
+      }
+    },
+    "viseme_OH": {
+      "shape_key": "viseme_OH",
+      "phoneme_params": {
+        "jaw": 0.72,
+        "pucker": 0.32,
+        "funnel": 0.35,
+        "wide": 0.05
+      }
+    },
+    "viseme_OO": {
+      "shape_key": "viseme_OO",
+      "phoneme_params": {
+        "jaw": 0.42,
+        "pucker": 0.78,
+        "funnel": 0.6
+      }
+    },
+    "viseme_UH": {
+      "shape_key": "viseme_UH",
+      "phoneme_params": {
+        "jaw": 0.38,
+        "pucker": 0.48,
+        "funnel": 0.28,
+        "wide": 0.05
+      }
+    },
+    "viseme_PP": {
+      "shape_key": "viseme_PP",
+      "phoneme_params": {
+        "close": 1.0,
+        "pucker": 0.18
+      }
+    },
+    "viseme_MM": {
+      "shape_key": "viseme_MM",
+      "phoneme_params": {
+        "close": 0.85,
+        "pucker": 0.12
+      }
+    },
+    "viseme_FF": {
+      "shape_key": "viseme_FF",
+      "phoneme_params": {
+        "jaw": 0.1,
+        "lower_raise": 1.0,
+        "close": 0.35,
+        "wide": 0.15
+      }
+    },
+    "viseme_TH": {
+      "shape_key": "viseme_TH",
+      "phoneme_params": {
+        "jaw": 0.18,
+        "wide": 0.15,
+        "tongue_out": 0.85,
+        "tongue_raise": 0.25
+      }
+    },
+    "viseme_SS": {
+      "shape_key": "viseme_SS",
+      "phoneme_params": {
+        "jaw": 0.1,
+        "wide": 0.68,
+        "smile": 0.1
+      }
+    },
+    "viseme_CH": {
+      "shape_key": "viseme_CH",
+      "phoneme_params": {
+        "jaw": 0.2,
+        "wide": 0.2,
+        "pucker": 0.35,
+        "funnel": 0.18
+      }
+    },
+    "viseme_RR": {
+      "shape_key": "viseme_RR",
+      "phoneme_params": {
+        "jaw": 0.3,
+        "pucker": 0.52,
+        "wide": 0.08
+      }
+    },
+    "viseme_LL": {
+      "shape_key": "viseme_LL",
+      "phoneme_params": {
+        "jaw": 0.42,
+        "wide": 0.22,
+        "tongue_raise": 0.85,
+        "tongue_out": 0.15
+      }
+    },
+    "viseme_NN": {
+      "shape_key": "viseme_NN",
+      "phoneme_params": {
+        "jaw": 0.18,
+        "wide": 0.24,
+        "close": 0.1,
+        "tongue_raise": 0.35
+      }
+    }
+  },
+  "shape_keys": [
+    "blink_L",
+    "blink_R",
+    "squint_L",
+    "squint_R",
+    "brow_raise_L",
+    "brow_raise_R",
+    "brow_lower_L",
+    "brow_lower_R",
+    "cheek_raise_L",
+    "cheek_raise_R",
+    "mouth_smile_L",
+    "mouth_smile_R",
+    "mouth_frown_L",
+    "mouth_frown_R",
+    "mouth_wide",
+    "mouth_pucker",
+    "mouth_funnel",
+    "mouth_close",
+    "lip_upper_raise",
+    "lip_lower_raise",
+    "tongue_raise",
+    "tongue_out",
+    "jaw_open",
+    "viseme_SIL",
+    "viseme_AA",
+    "viseme_AE",
+    "viseme_EE",
+    "viseme_IH",
+    "viseme_OH",
+    "viseme_OO",
+    "viseme_UH",
+    "viseme_PP",
+    "viseme_MM",
+    "viseme_FF",
+    "viseme_TH",
+    "viseme_SS",
+    "viseme_CH",
+    "viseme_RR",
+    "viseme_LL",
+    "viseme_NN"
+  ]
+}

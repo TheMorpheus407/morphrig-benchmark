@@ -1,0 +1,470 @@
+{
+  "blender": "5.1.1",
+  "character_total_material_slots": 8,
+  "material_slots_lod0": [
+    "M_Skin",
+    "M_Suit",
+    "M_Armor",
+    "M_CyberMetal",
+    "M_Accent_Cyan",
+    "M_Hair",
+    "M_EyeTeeth",
+    "M_Mouth"
+  ],
+  "material_variants": [
+    "M_Accent_Cyan",
+    "M_Accent_Amber"
+  ],
+  "team_accent_secondary_indicator": "HUD team icon (diamond outline for Cyan, upward chevron for Amber) and an optional in-world floating team icon above the head (O key / ToggleOutline) plus custom-depth stencil values 1/2; team accent never relies on colour alone.",
+  "lod_stats": [
+    {
+      "lod": 0,
+      "export_mesh": "Operative",
+      "vertices": 20223,
+      "triangles": 39036,
+      "material_slots": [
+        "M_Skin",
+        "M_Suit",
+        "M_Armor",
+        "M_CyberMetal",
+        "M_Accent_Cyan",
+        "M_Hair",
+        "M_EyeTeeth",
+        "M_Mouth"
+      ],
+      "max_bone_influences": 5,
+      "shape_keys": 41
+    },
+    {
+      "lod": 1,
+      "export_mesh": "Operative_LOD1.001",
+      "vertices": 10984,
+      "triangles": 20748,
+      "material_slots": [
+        "M_Skin",
+        "M_Suit",
+        "M_Armor",
+        "M_CyberMetal",
+        "M_Accent_Cyan",
+        "M_Hair",
+        "M_EyeTeeth",
+        "M_Mouth"
+      ],
+      "max_bone_influences": 5,
+      "shape_keys": 41
+    },
+    {
+      "lod": 2,
+      "export_mesh": "Operative_LOD2.001",
+      "vertices": 6160,
+      "triangles": 11223,
+      "material_slots": [
+        "M_Skin",
+        "M_Suit",
+        "M_Armor",
+        "M_CyberMetal",
+        "M_Accent_Cyan",
+        "M_Hair",
+        "M_EyeTeeth",
+        "M_Mouth"
+      ],
+      "max_bone_influences": 6,
+      "shape_keys": 41
+    }
+  ],
+  "lod_limits": {
+    "LOD0": 80000,
+    "LOD1": 40000,
+    "LOD2": 20000
+  },
+  "texture_max_dimension": 1024,
+  "textures": [
+    {
+      "file": "export/textures/T_Accent_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 114965,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Accent_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 132770,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Accent_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 99929,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Accent_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 81331,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Accent_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 64548,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Armor_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 310629,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Armor_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Armor_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 939939,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Armor_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 344928,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Armor_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 213774,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_CyberMetal_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 460871,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_CyberMetal_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_CyberMetal_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 88948,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_CyberMetal_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 281905,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_CyberMetal_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 220782,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_EyeTeeth_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 48030,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_EyeTeeth_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_EyeTeeth_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 86434,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_EyeTeeth_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 111147,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_EyeTeeth_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 89700,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Hair_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 194048,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Hair_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Hair_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 627034,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Hair_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 280675,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Hair_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 199154,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Mouth_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 135638,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Mouth_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Mouth_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 122299,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Mouth_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 132034,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Mouth_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 106269,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Skin_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 96776,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Skin_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Skin_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 752611,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Skin_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 265423,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Skin_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 212386,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Suit_BaseColor.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 666060,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Suit_Emissive.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 3129,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Suit_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 1693631,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Suit_ORM.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 486760,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    },
+    {
+      "file": "export/textures/T_Suit_Roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG RGBA8/RGB8",
+      "disk_bytes": 328113,
+      "estimated_compressed_mip_bytes_uncompressed_rgba8": 5592684
+    }
+  ],
+  "texture_memory_estimate_bytes": 223707360,
+  "texture_memory_estimate_mib": 213.34,
+  "deformation_bone_count": 67,
+  "total_bones_including_controls": 84,
+  "height_m": 1.8,
+  "source_units": "meters (Blender unit scale 1.0); Unreal import centimeters via standard FBX unit conversion, verified 180 cm bounds, no manual scale repair",
+  "forward_up_convention": "Blender: -Y forward, +Z up, +X character-left. FBX/Unreal import: +Y forward (bounds-verified), +Z up, cm units; showcase actor rotates mesh component yaw -90 deg so actor forward is standard Unreal +X.",
+  "shape_keys": [
+    "blink_L",
+    "blink_R",
+    "squint_L",
+    "squint_R",
+    "brow_raise_L",
+    "brow_raise_R",
+    "brow_lower_L",
+    "brow_lower_R",
+    "cheek_raise_L",
+    "cheek_raise_R",
+    "mouth_smile_L",
+    "mouth_smile_R",
+    "mouth_frown_L",
+    "mouth_frown_R",
+    "mouth_wide",
+    "mouth_pucker",
+    "mouth_funnel",
+    "mouth_close",
+    "lip_upper_raise",
+    "lip_lower_raise",
+    "tongue_raise",
+    "tongue_out",
+    "jaw_open",
+    "viseme_SIL",
+    "viseme_AA",
+    "viseme_AE",
+    "viseme_EE",
+    "viseme_IH",
+    "viseme_OH",
+    "viseme_OO",
+    "viseme_UH",
+    "viseme_PP",
+    "viseme_MM",
+    "viseme_FF",
+    "viseme_TH",
+    "viseme_SS",
+    "viseme_CH",
+    "viseme_RR",
+    "viseme_LL",
+    "viseme_NN"
+  ],
+  "face_deformation": "hybrid: jaw and eye bones plus 41 facial/viseme morph targets",
+  "fps": 30,
+  "animation_entry_count": 96,
+  "unreal_import": {
+    "engine": "5.8.3",
+    "materials_imported": 12,
+    "textures_imported": 40,
+    "material_usage_flags_set": [
+      "used_with_morph_targets",
+      "used_with_skeletal_mesh",
+      "used_with_static_mesh"
+    ],
+    "morph_targets_on_operative": 39,
+    "skeletal_lods": 3,
+    "character_material_slots": 8,
+    "note": "M_Skin/M_Hair/M_EyeTeeth/M_Mouth require used_with_morph_targets=True in UE; set in tools/ue_import_assets.py and applied by the material fix pass."
+  },
+  "texture_format_notes": "PNG source textures (BaseColor, Normal, ORM, Emissive where relevant), max 1024x1024, imported as Texture2D assets under /Game/Operative/Textures."
+}

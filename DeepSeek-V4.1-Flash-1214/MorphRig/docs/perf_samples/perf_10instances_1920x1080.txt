@@ -1,0 +1,1 @@
+MORPHRIG_PERF engine=5.8.3 resolution=1920x1080 windowed=1 instances=10 frames=110 avg_fps=13.7 avg_ms=73.162 min_ms=49.475 max_ms=182.425 p95_ms=113.509 p99_ms=130.602 cpu=AMD Ryzen 9 9950X 16-Core Processor ram_used_mb=1854

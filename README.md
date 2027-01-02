@@ -42,6 +42,7 @@ at the end of its run, including its own copy of the inputs above.
 | [`GPT-6.3-Astra/`](GPT-6.3-Astra/) | GPT-6.3 Astra | 2026-12-12 |
 | [`Claude-Opus-5.6/`](Claude-Opus-5.6/) | Claude Opus 5.6 | 2026-12-22 |
 | [`Claude-Sonnet-5.6/`](Claude-Sonnet-5.6/) | Claude Sonnet 5.6 | 2026-12-22 |
+| [`DeepSeek-V4.1-Flash-1214/`](DeepSeek-V4.1-Flash-1214/) | DeepSeek V4.1 Flash 1214 | 2026-12-28 |
 
 When a run includes `RELEASE_ASSETS.txt`, it lists the packaged build or other
 large files available as GitHub release assets, including sizes and SHA-256
